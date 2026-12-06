@@ -15,6 +15,7 @@ from typing import Any, Callable
 import numpy as np
 from PIL import Image, ImageOps
 from sie_sdk import SIEClient
+from sie_sdk.client.errors import ServerError, SIEConnectionError
 from sie_sdk.types import Item
 
 MODELS = {
@@ -60,11 +61,18 @@ class SIE:
     def _run(self, op: str, fn: Callable[[], Any], summarize: Callable[[Any], str]) -> Any:
         model = MODELS[op]
         t = time.perf_counter()
-        try:
-            out = fn()
-        except Exception as e:  # noqa: BLE001 - logged, then re-raised to the caller
-            self.trace.add(Call(op, model, int((time.perf_counter() - t) * 1000), False, str(e)[:160]))
-            raise
+        for attempt in (1, 2):
+            try:
+                out = fn()
+                break
+            except (ServerError, SIEConnectionError) as e:  # SIE says these are safe to retry
+                self.trace.add(Call(op, model, int((time.perf_counter() - t) * 1000), False, str(e)[:160]))
+                if attempt == 2:
+                    raise
+                t = time.perf_counter()
+            except Exception as e:  # noqa: BLE001 - logged, then re-raised to the caller
+                self.trace.add(Call(op, model, int((time.perf_counter() - t) * 1000), False, str(e)[:160]))
+                raise
         self.trace.add(Call(op, model, int((time.perf_counter() - t) * 1000), True, summarize(out)))
         return out
 
