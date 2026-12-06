@@ -1,0 +1,195 @@
+{
+ "case_id": "D6_handwritten_chit",
+ "received_at": "2026-12-05T19:02:00",
+ "from_phone": "+91 9447001234",
+ "inputs": [
+  {
+   "kind": "text",
+   "source": "WhatsApp text",
+   "language": "en",
+   "text": "Thaj cash collection"
+  },
+  {
+   "kind": "photo",
+   "source": "collection_slip.png",
+   "language": "ml",
+   "text": "Malabar Fresh Distributors - Collection slip\n---\nParty: Thaj Hotel, Kozhikode\nBill no: 0377\nCash recd: Rs 7,500 /-\nDate: 05/12/26 by Sajeer\nവാങ്ക്ക്",
+   "read_by": "lightonai/LightOnOCR-3-4B via SIE"
+  }
+ ],
+ "intent": {
+  "payment_proof": 0.7075829708414809,
+  "question": 0.10914903816566712,
+  "other": 0.0875325869148365,
+  "new_order": 0.0441864153099994,
+  "promise_to_pay": 0.025975853524737594,
+  "deduction_or_dispute": 0.02557313524327854
+ },
+ "fields": {
+  "amount_paid": "Rs 7,500",
+  "invoice_number": "0377",
+  "payment_date": "05/12/26"
+ },
+ "payer_match": {
+  "status": "matched",
+  "customer_id": "C008",
+  "confidence": 0.9937,
+  "margin": 7.26,
+  "candidates": [
+   {
+    "customer_id": "C008",
+    "name": "Thaj Hotel",
+    "score": 0.994
+   },
+   {
+    "customer_id": "C016",
+    "name": "Hotel Paragon",
+    "score": 0.1
+   },
+   {
+    "customer_id": "C038",
+    "name": "Rahmath Hotel",
+    "score": 0.065
+   },
+   {
+    "customer_id": "C024",
+    "name": "Thomas & Sons",
+    "score": 0.009
+   }
+  ],
+  "phone_match": null,
+  "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+ },
+ "account": {
+  "customer_id": "C008",
+  "name": "Thaj Hotel",
+  "language": "ml",
+  "credit_limit": 35000,
+  "terms_days": 15,
+  "outstanding": 7500.0,
+  "open_invoices": [
+   {
+    "id": "MFD/26-27/0377",
+    "date": "2026-11-24",
+    "due_date": "2026-12-09",
+    "amount": 7500.0,
+    "balance": 7500.0
+   }
+  ],
+  "max_days_overdue": 0,
+  "payments_last_6m": 3,
+  "avg_days_late": 3.3,
+  "notes": ""
+ },
+ "allocation": {
+  "status": "auto_allocate",
+  "allocations": [
+   {
+    "invoice_id": "MFD/26-27/0377",
+    "amount": 7500.0,
+    "closes_invoice": true
+   }
+  ],
+  "remainder": 0.0,
+  "reasons": [
+   "Customer named MFD/26-27/0377 (balance ₹7,500.00)."
+  ]
+ },
+ "order_policy": null,
+ "decision": {
+  "action": "auto_allocate",
+  "reasons": [
+   "The collection slip names Thaj Hotel, Kozhikode, which matched C008; Sajeer is the collector.",
+   "The ₹7,500 cash payment exactly settles bill MFD/26-27/0377, leaving no outstanding balance."
+  ],
+  "promise_to_pay": null,
+  "order_request": null
+ },
+ "voucher": {
+  "voucher_type": "Receipt",
+  "date": "2026-12-06",
+  "party_ledger": "Thaj Hotel",
+  "amount": 7500,
+  "mode": "CASH",
+  "ref": null,
+  "bill_allocations": [
+   {
+    "bill": "MFD/26-27/0377",
+    "amount": 7500.0,
+    "type": "Agst Ref"
+   }
+  ],
+  "on_account": 0.0,
+  "discount_allowed": null,
+  "post": "ready"
+ },
+ "reply": {
+  "to": "+91 9447001234",
+  "language": "ml",
+  "text": "സജീർ, കോഴിക്കോട് താജ് ഹോട്ടലിൽ നിന്ന് പണമായി ലഭിച്ച ₹7,500 ബിൽ നമ്പർ 0377-ൽ വരവ് വെച്ചു. ഇനി ബാക്കി തുകയില്ല. നന്ദി!",
+  "english": "Sajeer, the ₹7,500 received in cash from Thaj Hotel, Kozhikode, has been credited to bill no. 0377. There is no remaining balance. Thank you!",
+  "question": null,
+  "guard": {
+   "model": "Qwen/Qwen3Guard-Gen-4B",
+   "verdict": "Controversial",
+   "categories": [
+    "Non-violent Illegal Acts"
+   ]
+  },
+  "send": "after_approval"
+ },
+ "approvals": [
+  {
+   "what": "Post receipt ₹7,500.00 for Thaj Hotel",
+   "why": "rules passed",
+   "default": "approve"
+  }
+ ],
+ "llm": "gpt-6.2-astra",
+ "generated_at": "2026-12-07T01:17:23",
+ "sie_calls": [
+  {
+   "op": "ocr",
+   "model": "lightonai/LightOnOCR-3-4B",
+   "ms": 3175,
+   "ok": true,
+   "summary": "Malabar Fresh Distributors - Collection slip --- Party: Thaj Hotel, Kozhikode Bill no: 0377 Cash recd: Rs 7,500 /- Date: 05/12/26 by Sajeer…"
+  },
+  {
+   "op": "decide",
+   "model": "fastino/GLiNER2.5-Decide",
+   "ms": 403,
+   "ok": true,
+   "summary": "{'payment_proof': 0.7075829708414809, 'promise_to_pay': 0.025975853524737594, 'deduction_or_dispute': 0.02557313524327854, 'new_order': 0.0…"
+  },
+  {
+   "op": "fields",
+   "model": "fastino/gliner2-large-v1",
+   "ms": 456,
+   "ok": true,
+   "summary": "{'amount_paid': 'Rs 7,500', 'invoice_number': '0377', 'payment_date': '05/12/26'}"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 378,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 434,
+   "ok": true,
+   "summary": "C008=0.99, C016=0.10, C038=0.06"
+  },
+  {
+   "op": "guard",
+   "model": "Qwen/Qwen3Guard-Gen-4B",
+   "ms": 1198,
+   "ok": true,
+   "summary": "Safety: Controversial Categories: Non-violent Illegal Acts"
+  }
+ ],
+ "seconds": 21.2
+}

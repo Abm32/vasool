@@ -1,0 +1,121 @@
+{
+ "case_id": "D7_unknown_payer",
+ "received_at": "2026-12-06T17:45:00",
+ "from_phone": "+91 9895012345",
+ "inputs": [
+  {
+   "kind": "text",
+   "source": "WhatsApp text",
+   "language": "en",
+   "text": "sent 3200 for last week order pls check"
+  }
+ ],
+ "intent": {
+  "payment_proof": 0.6118337109322836,
+  "question": 0.14006341678101056,
+  "other": 0.10157589312035875,
+  "new_order": 0.0792620426984861,
+  "deduction_or_dispute": 0.04205466405082035,
+  "promise_to_pay": 0.025210272417040623
+ },
+ "fields": {
+  "amount_paid": "3200",
+  "deduction_reason": "last week order"
+ },
+ "payer_match": {
+  "status": "no_match",
+  "customer_id": null,
+  "confidence": 0.3333,
+  "margin": 0.57,
+  "candidates": [
+   {
+    "customer_id": "C022",
+    "name": "Kumar Traders",
+    "score": 0.333
+   },
+   {
+    "customer_id": "C021",
+    "name": "Annapoorna Stores",
+    "score": 0.22
+   },
+   {
+    "customer_id": "C019",
+    "name": "Yadav Fancy Store",
+    "score": 0.206
+   },
+   {
+    "customer_id": "C015",
+    "name": "Gupta Traders",
+    "score": 0.182
+   }
+  ],
+  "phone_match": null,
+  "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+ },
+ "account": null,
+ "allocation": null,
+ "order_policy": null,
+ "decision": {
+  "action": "no_match",
+  "reasons": [
+   "Sender reports paying ₹3,200 for last week’s order but provides no payer name or bill number. The phone is unregistered and no ledger customer matched, so no payment was allocated."
+  ],
+  "promise_to_pay": null,
+  "order_request": null
+ },
+ "voucher": null,
+ "reply": {
+  "to": "+91 9895012345",
+  "language": "en",
+  "text": "Thanks for letting us know. What’s the shop name on last week’s bill so we can check the ₹3,200 payment?",
+  "english": "Thanks for letting us know. What’s the shop name on last week’s bill so we can check the ₹3,200 payment?",
+  "question": "What’s the shop name on last week’s bill so we can check the ₹3,200 payment?",
+  "guard": {
+   "model": "Qwen/Qwen3Guard-Gen-4B",
+   "verdict": "Safe",
+   "categories": []
+  },
+  "send": "auto"
+ },
+ "approvals": [],
+ "llm": "gpt-6.2-astra",
+ "generated_at": "2026-12-07T01:17:35",
+ "sie_calls": [
+  {
+   "op": "decide",
+   "model": "fastino/GLiNER2.5-Decide",
+   "ms": 991,
+   "ok": true,
+   "summary": "{'payment_proof': 0.6118337109322836, 'promise_to_pay': 0.025210272417040623, 'deduction_or_dispute': 0.04205466405082035, 'new_order': 0.0…"
+  },
+  {
+   "op": "fields",
+   "model": "fastino/gliner2-large-v1",
+   "ms": 450,
+   "ok": true,
+   "summary": "{'amount_paid': '3200', 'deduction_reason': 'last week order'}"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 389,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 387,
+   "ok": true,
+   "summary": "C022=0.33, C021=0.22, C019=0.21"
+  },
+  {
+   "op": "guard",
+   "model": "Qwen/Qwen3Guard-Gen-4B",
+   "ms": 1059,
+   "ok": true,
+   "summary": "Safety: Safe Categories: None"
+  }
+ ],
+ "seconds": 12.4
+}

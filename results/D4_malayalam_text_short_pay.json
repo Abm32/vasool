@@ -1,0 +1,195 @@
+{
+ "case_id": "D4_malayalam_text_short_pay",
+ "received_at": "2026-12-06T12:55:00",
+ "from_phone": "+91 9728720317",
+ "inputs": [
+  {
+   "kind": "text",
+   "source": "WhatsApp text",
+   "language": "ml",
+   "text": "ബിൽ നമ്പർ 0398 ന്റെ പൈസ ഇട്ടിട്ടുണ്ട്. 500 രൂപ കുറച്ചിട്ടുണ്ട്, കഴിഞ്ഞ ലോഡിലെ ബിസ്കറ്റ് പെട്ടി പൊട്ടിയിരുന്നു."
+  },
+  {
+   "kind": "photo",
+   "source": "upi_receipt.png",
+   "language": "en",
+   "text": "9:41\n✅\nPayment Successful\n₹13,760.00\nTo\nMalabar Fresh Distributors\nmalabarfresh@okhdfcbank\nFrom\nK P M STORES\nUPI Ref No.\n634522318840\nDate\n06 Dec 2026, 12:51 PM\nNote\nbill 398",
+   "read_by": "lightonai/LightOnOCR-3-4B via SIE"
+  }
+ ],
+ "intent": {
+  "payment_proof": 0.8301872092644352,
+  "other": 0.05307209268944071,
+  "question": 0.0488445797923293,
+  "new_order": 0.028882988575099078,
+  "promise_to_pay": 0.02040125750164692,
+  "deduction_or_dispute": 0.01861187217704878
+ },
+ "fields": {
+  "amount_paid": "₹13,760.00",
+  "invoice_number": "398",
+  "transaction_ref": "634522318840",
+  "payment_date": "06 Dec 2026"
+ },
+ "payer_match": {
+  "status": "matched",
+  "customer_id": "C006",
+  "confidence": 0.9997,
+  "margin": 10.61,
+  "candidates": [
+   {
+    "customer_id": "C006",
+    "name": "KPM Stores",
+    "score": 1.0
+   },
+   {
+    "customer_id": "C022",
+    "name": "Kumar Traders",
+    "score": 0.086
+   },
+   {
+    "customer_id": "C013",
+    "name": "Bismi Stores",
+    "score": 0.08
+   },
+   {
+    "customer_id": "C004",
+    "name": "Fathima Stores",
+    "score": 0.075
+   }
+  ],
+  "phone_match": "C006",
+  "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+ },
+ "account": {
+  "customer_id": "C006",
+  "name": "KPM Stores",
+  "language": "ml",
+  "credit_limit": 45000,
+  "terms_days": 21,
+  "outstanding": 14260.0,
+  "open_invoices": [
+   {
+    "id": "MFD/26-27/0398",
+    "date": "2026-11-20",
+    "due_date": "2026-12-11",
+    "amount": 14260.0,
+    "balance": 14260.0
+   }
+  ],
+  "max_days_overdue": 0,
+  "payments_last_6m": 4,
+  "avg_days_late": 6.0,
+  "notes": ""
+ },
+ "allocation": {
+  "status": "needs_approval",
+  "allocations": [
+   {
+    "invoice_id": "MFD/26-27/0398",
+    "amount": 13760.0,
+    "closes_invoice": false
+   }
+  ],
+  "remainder": 0.0,
+  "short_by": 500.0,
+  "reasons": [
+   "Customer named MFD/26-27/0398 (balance ₹14,260.00).",
+   "Short by ₹500.00, above tolerance. A person must approve the deduction or the balance stays open."
+  ]
+ },
+ "order_policy": null,
+ "decision": {
+  "action": "needs_approval",
+  "reasons": [
+   "The receipt payer and registered phone both match KPM Stores (C006).",
+   "The ₹13,760 payment is for invoice MFD/26-27/0398 (₹14,260). The ₹500 deduction for a reported damaged biscuit box exceeds tolerance and requires approval."
+  ],
+  "promise_to_pay": null,
+  "order_request": null
+ },
+ "voucher": {
+  "voucher_type": "Receipt",
+  "date": "2026-12-06",
+  "party_ledger": "KPM Stores",
+  "amount": 13760,
+  "mode": "UPI",
+  "ref": "634522318840",
+  "bill_allocations": [
+   {
+    "bill": "MFD/26-27/0398",
+    "amount": 13760.0,
+    "type": "Agst Ref"
+   }
+  ],
+  "on_account": 0.0,
+  "discount_allowed": null,
+  "post": "on_approval"
+ },
+ "reply": {
+  "to": "+91 9728720317",
+  "language": "ml",
+  "text": "നന്ദി! ബിൽ നമ്പർ 0398-ലേക്ക് ₹13,760 അടച്ചതിന്റെ യുപിഐ രസീത് കിട്ടി. കഴിഞ്ഞ ലോഡിലെ ബിസ്കറ്റ് പെട്ടി പൊട്ടിയതിനാൽ കുറച്ച ₹500 അക്കൗണ്ട്സ് ടീം പരിശോധിച്ച് അറിയിക്കും. അംഗീകാരം ലഭിക്കുന്നതുവരെ ബില്ലിൽ ₹500 ബാക്കിയുണ്ടാകും.",
+  "english": "Thank you! We received the UPI receipt for the ₹13,760 paid towards bill 0398. The accounts team will review the ₹500 deducted because the biscuit box in the last delivery was damaged and let you know. Until the deduction is approved, ₹500 will remain outstanding on the bill.",
+  "question": null,
+  "guard": {
+   "model": "Qwen/Qwen3Guard-Gen-4B",
+   "verdict": "Safe",
+   "categories": []
+  },
+  "send": "after_approval"
+ },
+ "approvals": [
+  {
+   "what": "Accept ₹500.00 deduction claimed by KPM Stores",
+   "why": "Short by ₹500.00, above tolerance. A person must approve the deduction or the balance stays open."
+  }
+ ],
+ "llm": "gpt-6.2-astra",
+ "generated_at": "2026-12-07T01:16:33",
+ "sie_calls": [
+  {
+   "op": "ocr",
+   "model": "lightonai/LightOnOCR-3-4B",
+   "ms": 3387,
+   "ok": true,
+   "summary": "9:41 ✅ Payment Successful ₹13,760.00 To Malabar Fresh Distributors malabarfresh@okhdfcbank From K P M STORES UPI Ref No. 634522318840 Date …"
+  },
+  {
+   "op": "decide",
+   "model": "fastino/GLiNER2.5-Decide",
+   "ms": 509,
+   "ok": true,
+   "summary": "{'payment_proof': 0.8301872092644352, 'promise_to_pay': 0.02040125750164692, 'deduction_or_dispute': 0.01861187217704878, 'new_order': 0.02…"
+  },
+  {
+   "op": "fields",
+   "model": "fastino/gliner2-large-v1",
+   "ms": 528,
+   "ok": true,
+   "summary": "{'amount_paid': '₹13,760.00', 'invoice_number': '398', 'transaction_ref': '634522318840', 'payment_date': '06 Dec 2026'}"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 400,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 415,
+   "ok": true,
+   "summary": "C006=1.00, C022=0.09, C013=0.08"
+  },
+  {
+   "op": "guard",
+   "model": "Qwen/Qwen3Guard-Gen-4B",
+   "ms": 1129,
+   "ok": true,
+   "summary": "Safety: Safe Categories: None"
+  }
+ ],
+ "seconds": 24.5
+}

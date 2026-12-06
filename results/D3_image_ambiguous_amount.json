@@ -1,0 +1,176 @@
+{
+ "case_id": "D3_image_ambiguous_amount",
+ "received_at": "2026-12-06T11:40:00",
+ "from_phone": "+91 9192285142",
+ "inputs": [
+  {
+   "kind": "text",
+   "source": "WhatsApp text",
+   "language": "en",
+   "text": "payment done"
+  },
+  {
+   "kind": "photo",
+   "source": "upi_receipt.png",
+   "language": "en",
+   "text": "9:41\n✅\nPayment Successful\n₹4,850.00\nTo\nMalabar Fresh Distributors\nmalabarfresh@okhdfcbank\nFrom\nFATHIMA BAKERY\nUPI Ref No.\n634519870012\nDate\n06 Dec 2026, 11:38 AM",
+   "read_by": "lightonai/LightOnOCR-3-4B via SIE"
+  }
+ ],
+ "intent": {
+  "payment_proof": 0.7714875700688874,
+  "other": 0.07392904017101116,
+  "question": 0.06823977401393314,
+  "new_order": 0.035058285153858705,
+  "promise_to_pay": 0.03010430595604539,
+  "deduction_or_dispute": 0.021181024636264388
+ },
+ "fields": {
+  "payer": "Malabar Fresh Distributors",
+  "amount_paid": "₹4,850.00",
+  "transaction_ref": "UPI Ref No.\n634519870012",
+  "payment_date": "06 Dec 2026, 11:38 AM"
+ },
+ "payer_match": {
+  "status": "matched",
+  "customer_id": "C003",
+  "confidence": 0.9995,
+  "margin": 9.66,
+  "candidates": [
+   {
+    "customer_id": "C003",
+    "name": "Fathima Bakery",
+    "score": 1.0
+   },
+   {
+    "customer_id": "C004",
+    "name": "Fathima Stores",
+    "score": 0.123
+   },
+   {
+    "customer_id": "C023",
+    "name": "Zam Zam Bakery",
+    "score": 0.025
+   },
+   {
+    "customer_id": "C032",
+    "name": "Bharath Bakery",
+    "score": 0.01
+   }
+  ],
+  "phone_match": "C003",
+  "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+ },
+ "account": {
+  "customer_id": "C003",
+  "name": "Fathima Bakery",
+  "language": "ml",
+  "credit_limit": 50000,
+  "terms_days": 21,
+  "outstanding": 9700.0,
+  "open_invoices": [
+   {
+    "id": "MFD/26-27/0415",
+    "date": "2026-11-21",
+    "due_date": "2026-12-12",
+    "amount": 4850.0,
+    "balance": 4850.0
+   },
+   {
+    "id": "MFD/26-27/0429",
+    "date": "2026-11-25",
+    "due_date": "2026-12-16",
+    "amount": 4850.0,
+    "balance": 4850.0
+   }
+  ],
+  "max_days_overdue": 0,
+  "payments_last_6m": 4,
+  "avg_days_late": 1.2,
+  "notes": ""
+ },
+ "allocation": {
+  "status": "ask_clarification",
+  "allocations": [],
+  "remainder": 4850.0,
+  "candidates": [
+   "MFD/26-27/0415",
+   "MFD/26-27/0429"
+  ],
+  "reasons": [
+   "₹4,850.00 equals 2 open invoices (MFD/26-27/0415, MFD/26-27/0429) and the customer gave no bill number. Not guessing."
+  ]
+ },
+ "order_policy": null,
+ "decision": {
+  "action": "ask_clarification",
+  "reasons": [
+   "The receipt names Fathima Bakery as the payer and Malabar Fresh Distributors as the recipient. The payer match agrees with the registered phone.",
+   "Both open bills have a balance of ₹4,850. No bill number was given, so the payment remains unallocated."
+  ],
+  "promise_to_pay": null,
+  "order_request": null
+ },
+ "voucher": null,
+ "reply": {
+  "to": "+91 9192285142",
+  "language": "ml",
+  "text": "₹4,850 അയച്ചതിന്റെ UPI രസീത് ലഭിച്ചു, നന്ദി. രണ്ട് ബില്ലിലും ₹4,850 വീതം ബാക്കിയുണ്ട്. തുക ഏത് ബില്ലിൽ വരവ് വയ്ക്കണം — MFD/26-27/0415 ആണോ MFD/26-27/0429 ആണോ?",
+  "english": "Thank you, we received the UPI receipt for ₹4,850. Each of the two bills has ₹4,850 outstanding. Which bill should we credit: MFD/26-27/0415 or MFD/26-27/0429?",
+  "question": "തുക ഏത് ബില്ലിൽ വരവ് വയ്ക്കണം — MFD/26-27/0415 ആണോ MFD/26-27/0429 ആണോ?",
+  "guard": {
+   "model": "Qwen/Qwen3Guard-Gen-4B",
+   "verdict": "Safe",
+   "categories": []
+  },
+  "send": "auto"
+ },
+ "approvals": [],
+ "llm": "gpt-6.2-astra",
+ "generated_at": "2026-12-07T01:16:08",
+ "sie_calls": [
+  {
+   "op": "ocr",
+   "model": "lightonai/LightOnOCR-3-4B",
+   "ms": 3059,
+   "ok": true,
+   "summary": "9:41 ✅ Payment Successful ₹4,850.00 To Malabar Fresh Distributors malabarfresh@okhdfcbank From FATHIMA BAKERY UPI Ref No. 634519870012 Date…"
+  },
+  {
+   "op": "decide",
+   "model": "fastino/GLiNER2.5-Decide",
+   "ms": 382,
+   "ok": true,
+   "summary": "{'payment_proof': 0.7714875700688874, 'promise_to_pay': 0.03010430595604539, 'deduction_or_dispute': 0.021181024636264388, 'new_order': 0.0…"
+  },
+  {
+   "op": "fields",
+   "model": "fastino/gliner2-large-v1",
+   "ms": 512,
+   "ok": true,
+   "summary": "{'payer': 'Malabar Fresh Distributors', 'amount_paid': '₹4,850.00', 'transaction_ref': 'UPI Ref No.\\n634519870012', 'payment_date': '06 Dec…"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 421,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 413,
+   "ok": true,
+   "summary": "C003=1.00, C004=0.12, C023=0.02"
+  },
+  {
+   "op": "guard",
+   "model": "Qwen/Qwen3Guard-Gen-4B",
+   "ms": 1045,
+   "ok": true,
+   "summary": "Safety: Safe Categories: None"
+  }
+ ],
+ "seconds": 21.9
+}

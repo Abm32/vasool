@@ -1,0 +1,1394 @@
+{
+ "case_id": "D1_bank_messy_match",
+ "kind": "bank_statement",
+ "inputs": [
+  {
+   "kind": "bank_csv",
+   "source": "statement_2026-12-06.csv",
+   "rows": 21
+  }
+ ],
+ "rows": [
+  {
+   "narration": "UPI/CR/778619899923/JAISON/SIBL/sea_store@ybl/Payment",
+   "payer_query": "JAISON sea_store@ybl Payment",
+   "amount": 22475.86,
+   "ref": "778619899923",
+   "match": {
+    "status": "matched",
+    "customer_id": "C035",
+    "confidence": 0.9996,
+    "margin": 11.25,
+    "candidates": [
+     {
+      "customer_id": "C035",
+      "name": "Sea Shell Restaurant",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C024",
+      "name": "Thomas & Sons",
+      "score": 0.03
+     },
+     {
+      "customer_id": "C022",
+      "name": "Kumar Traders",
+      "score": 0.029
+     },
+     {
+      "customer_id": "C013",
+      "name": "Bismi Stores",
+      "score": 0.026
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0204",
+      "amount": 22475.86,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0204 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Sea Shell Restaurant"
+  },
+  {
+   "narration": "NEFT CR-ICIC0643049-GREEN VALLEY RESORT-MALABAR FRESH DISTRIBUTORS-338651692946",
+   "payer_query": "NEFT CR GREEN VALLEY RESORT",
+   "amount": 19018.77,
+   "ref": "338651692946",
+   "match": {
+    "status": "matched",
+    "customer_id": "C025",
+    "confidence": 0.9989,
+    "margin": 8.6,
+    "candidates": [
+     {
+      "customer_id": "C025",
+      "name": "Green Valley Resort",
+      "score": 0.999
+     },
+     {
+      "customer_id": "C024",
+      "name": "Thomas & Sons",
+      "score": 0.144
+     },
+     {
+      "customer_id": "C029",
+      "name": "Singh Dhaba Kerala",
+      "score": 0.08
+     },
+     {
+      "customer_id": "C021",
+      "name": "Annapoorna Stores",
+      "score": 0.063
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0173",
+      "amount": 19018.77,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0173 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Green Valley Resort"
+  },
+  {
+   "narration": "UPI/CR/627936984084/FATHIMA STRS/KSBK/fathima.store@oksbi/MFD",
+   "payer_query": "FATHIMA STRS fathima.store@oksbi MFD",
+   "amount": 18628.0,
+   "ref": "627936984084",
+   "match": {
+    "status": "matched",
+    "customer_id": "C004",
+    "confidence": 0.9998,
+    "margin": 7.97,
+    "candidates": [
+     {
+      "customer_id": "C004",
+      "name": "Fathima Stores",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C003",
+      "name": "Fathima Bakery",
+      "score": 0.672
+     },
+     {
+      "customer_id": "C013",
+      "name": "Bismi Stores",
+      "score": 0.307
+     },
+     {
+      "customer_id": "C031",
+      "name": "Ammu Stores",
+      "score": 0.097
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0113",
+      "amount": 18628.0,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0113 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Fathima Stores"
+  },
+  {
+   "narration": "NEFT CR-ICIC0212277-ANIL KUMAR-MALABAR FRESH DISTRIBUTORS-989829473382",
+   "payer_query": "NEFT CR ANIL KUMAR",
+   "amount": 8175.73,
+   "ref": "989829473382",
+   "match": {
+    "status": "matched",
+    "customer_id": "C022",
+    "confidence": 0.9985,
+    "margin": 8.7,
+    "candidates": [
+     {
+      "customer_id": "C022",
+      "name": "Kumar Traders",
+      "score": 0.998
+     },
+     {
+      "customer_id": "C010",
+      "name": "Al Ameen Hypermarket",
+      "score": 0.098
+     },
+     {
+      "customer_id": "C021",
+      "name": "Annapoorna Stores",
+      "score": 0.084
+     },
+     {
+      "customer_id": "C030",
+      "name": "City Mart",
+      "score": 0.063
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0163",
+      "amount": 8175.73,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0163 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Kumar Traders"
+  },
+  {
+   "narration": "UPI/CR/261393534473/AL AMEEN HYPERMKT/UTIB/al_store@paytm/MFD",
+   "payer_query": "AL AMEEN HYPERMKT al_store@paytm MFD",
+   "amount": 1200.0,
+   "ref": "261393534473",
+   "match": {
+    "status": "matched",
+    "customer_id": "C010",
+    "confidence": 0.9997,
+    "margin": 13.47,
+    "candidates": [
+     {
+      "customer_id": "C010",
+      "name": "Al Ameen Hypermarket",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C022",
+      "name": "Kumar Traders",
+      "score": 0.005
+     },
+     {
+      "customer_id": "C019",
+      "name": "Yadav Fancy Store",
+      "score": 0.005
+     },
+     {
+      "customer_id": "C013",
+      "name": "Bismi Stores",
+      "score": 0.004
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0131",
+      "amount": 1200.0,
+      "closes_invoice": false
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "No bill number and no exact match: applied oldest invoice first.",
+     "Part payment: the last invoice stays partly open."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Al Ameen Hypermarket"
+  },
+  {
+   "narration": "UPI/CR/829837175027/THOMAS AND SONS/SBIN/thomas.sul@okaxis/Payment",
+   "payer_query": "THOMAS AND SONS thomas.sul@okaxis Payment",
+   "amount": 20093.31,
+   "ref": "829837175027",
+   "match": {
+    "status": "matched",
+    "customer_id": "C024",
+    "confidence": 0.9999,
+    "margin": 14.14,
+    "candidates": [
+     {
+      "customer_id": "C024",
+      "name": "Thomas & Sons",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C022",
+      "name": "Kumar Traders",
+      "score": 0.007
+     },
+     {
+      "customer_id": "C015",
+      "name": "Gupta Traders",
+      "score": 0.005
+     },
+     {
+      "customer_id": "C014",
+      "name": "Lakshmi Provision Store",
+      "score": 0.003
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0168",
+      "amount": 20093.31,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0168 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Thomas & Sons"
+  },
+  {
+   "narration": "UPI/CR/634577710231/ANEESH T/SBIN/aneesh.t@ybl/Payment",
+   "payer_query": "ANEESH T aneesh.t@ybl Payment",
+   "amount": 1750.0,
+   "ref": "634577710231",
+   "match": {
+    "status": "no_match",
+    "customer_id": null,
+    "confidence": 0.0906,
+    "margin": 0.42,
+    "candidates": [
+     {
+      "customer_id": "C022",
+      "name": "Kumar Traders",
+      "score": 0.091
+     },
+     {
+      "customer_id": "C010",
+      "name": "Al Ameen Hypermarket",
+      "score": 0.061
+     },
+     {
+      "customer_id": "C024",
+      "name": "Thomas & Sons",
+      "score": 0.045
+     },
+     {
+      "customer_id": "C019",
+      "name": "Yadav Fancy Store",
+      "score": 0.034
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "action": "no_match"
+  },
+  {
+   "narration": "NEFT CR-CSBK0143095-SREE DURGA STRS-MALABAR FRESH DISTRIBUTORS-263737281768",
+   "payer_query": "NEFT CR SREE DURGA STRS",
+   "amount": 24181.45,
+   "ref": "263737281768",
+   "match": {
+    "status": "matched",
+    "customer_id": "C026",
+    "confidence": 0.9995,
+    "margin": 5.48,
+    "candidates": [
+     {
+      "customer_id": "C026",
+      "name": "Sree Durga Stores",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C031",
+      "name": "Ammu Stores",
+      "score": 0.893
+     },
+     {
+      "customer_id": "C001",
+      "name": "Sree Murugan Traders",
+      "score": 0.764
+     },
+     {
+      "customer_id": "C021",
+      "name": "Annapoorna Stores",
+      "score": 0.667
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0175",
+      "amount": 24181.45,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0175 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Sree Durga Stores"
+  },
+  {
+   "narration": "UPI/CR/516162630422/ANNAPOORNA STRS/KSBK/annapoorna_store@okaxis/MFD",
+   "payer_query": "ANNAPOORNA STRS annapoorna_store@okaxis MFD",
+   "amount": 22190.71,
+   "ref": "516162630422",
+   "match": {
+    "status": "matched",
+    "customer_id": "C021",
+    "confidence": 0.9999,
+    "margin": 11.65,
+    "candidates": [
+     {
+      "customer_id": "C021",
+      "name": "Annapoorna Stores",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C031",
+      "name": "Ammu Stores",
+      "score": 0.08
+     },
+     {
+      "customer_id": "C022",
+      "name": "Kumar Traders",
+      "score": 0.039
+     },
+     {
+      "customer_id": "C004",
+      "name": "Fathima Stores",
+      "score": 0.036
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0160",
+      "amount": 22190.71,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0160 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Annapoorna Stores"
+  },
+  {
+   "narration": "UPI/CR/314906561569/YADAV FANCY STR/ICIC/yadav.store@paytm/MFD",
+   "payer_query": "YADAV FANCY STR yadav.store@paytm MFD",
+   "amount": 15762.83,
+   "ref": "314906561569",
+   "match": {
+    "status": "matched",
+    "customer_id": "C019",
+    "confidence": 0.9999,
+    "margin": 13.91,
+    "candidates": [
+     {
+      "customer_id": "C019",
+      "name": "Yadav Fancy Store",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C033",
+      "name": "Mishra Kirana",
+      "score": 0.007
+     },
+     {
+      "customer_id": "C005",
+      "name": "Raju General Store",
+      "score": 0.006
+     },
+     {
+      "customer_id": "C039",
+      "name": "Vijaya Stores",
+      "score": 0.006
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0157",
+      "amount": 15762.83,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0157 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Yadav Fancy Store"
+  },
+  {
+   "narration": "UPI/CR/172400564853/RAHMATH HOTEL/CSBK/rahmathstore@oksbi/Payment",
+   "payer_query": "RAHMATH HOTEL rahmathstore@oksbi Payment",
+   "amount": 15697.8,
+   "ref": "172400564853",
+   "match": {
+    "status": "matched",
+    "customer_id": "C038",
+    "confidence": 0.9999,
+    "margin": 12.44,
+    "candidates": [
+     {
+      "customer_id": "C038",
+      "name": "Rahmath Hotel",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C004",
+      "name": "Fathima Stores",
+      "score": 0.038
+     },
+     {
+      "customer_id": "C013",
+      "name": "Bismi Stores",
+      "score": 0.028
+     },
+     {
+      "customer_id": "C029",
+      "name": "Singh Dhaba Kerala",
+      "score": 0.021
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0213",
+      "amount": 15697.8,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0213 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Rahmath Hotel"
+  },
+  {
+   "narration": "UPI/CR/501281367191/PANDIAN STRS/SIBL/pandian.60@okaxis/MFD",
+   "payer_query": "PANDIAN STRS pandian.60@okaxis MFD",
+   "amount": 3102.25,
+   "ref": "501281367191",
+   "match": {
+    "status": "matched",
+    "customer_id": "C027",
+    "confidence": 0.9999,
+    "margin": 9.64,
+    "candidates": [
+     {
+      "customer_id": "C027",
+      "name": "Pandian Stores",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C021",
+      "name": "Annapoorna Stores",
+      "score": 0.331
+     },
+     {
+      "customer_id": "C031",
+      "name": "Ammu Stores",
+      "score": 0.281
+     },
+     {
+      "customer_id": "C014",
+      "name": "Lakshmi Provision Store",
+      "score": 0.015
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0179",
+      "amount": 3102.25,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0179 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Pandian Stores"
+  },
+  {
+   "narration": "NEFT CR-HDFC0973501-THANGAM SUPERMKT-MALABAR FRESH DISTRIBUTORS-966235349386",
+   "payer_query": "NEFT CR THANGAM SUPERMKT",
+   "amount": 2800.0,
+   "ref": "966235349386",
+   "match": {
+    "status": "matched",
+    "customer_id": "C037",
+    "confidence": 0.9995,
+    "margin": 5.87,
+    "candidates": [
+     {
+      "customer_id": "C037",
+      "name": "Thangam Supermarket",
+      "score": 0.999
+     },
+     {
+      "customer_id": "C009",
+      "name": "Ponnus Supermarket",
+      "score": 0.848
+     },
+     {
+      "customer_id": "C020",
+      "name": "Safa Supermarket",
+      "score": 0.305
+     },
+     {
+      "customer_id": "C017",
+      "name": "Malabar Mart",
+      "score": 0.204
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0208",
+      "amount": 2800.0,
+      "closes_invoice": false
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "No bill number and no exact match: applied oldest invoice first.",
+     "Part payment: the last invoice stays partly open."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Thangam Supermarket"
+  },
+  {
+   "narration": "UPI/CR/634598120044/SHIBU K/FDRL/shibuk1987@oksbi/sent",
+   "payer_query": "SHIBU K shibuk1987@oksbi sent",
+   "amount": 3200.0,
+   "ref": "634598120044",
+   "match": {
+    "status": "no_match",
+    "customer_id": null,
+    "confidence": 0.0401,
+    "margin": 0.27,
+    "candidates": [
+     {
+      "customer_id": "C014",
+      "name": "Lakshmi Provision Store",
+      "score": 0.04
+     },
+     {
+      "customer_id": "C022",
+      "name": "Kumar Traders",
+      "score": 0.031
+     },
+     {
+      "customer_id": "C012",
+      "name": "Sharma Kirana",
+      "score": 0.03
+     },
+     {
+      "customer_id": "C013",
+      "name": "Bismi Stores",
+      "score": 0.03
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "action": "no_match"
+  },
+  {
+   "narration": "CHQ DEP 364274 SINGH DHABA KERALA CLG",
+   "payer_query": "CHQ DEP 364274 SINGH DHABA KERALA CLG",
+   "amount": 16604.76,
+   "ref": "597670539758",
+   "match": {
+    "status": "matched",
+    "customer_id": "C029",
+    "confidence": 0.9996,
+    "margin": 11.33,
+    "candidates": [
+     {
+      "customer_id": "C029",
+      "name": "Singh Dhaba Kerala",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C024",
+      "name": "Thomas & Sons",
+      "score": 0.027
+     },
+     {
+      "customer_id": "C021",
+      "name": "Annapoorna Stores",
+      "score": 0.026
+     },
+     {
+      "customer_id": "C012",
+      "name": "Sharma Kirana",
+      "score": 0.01
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0219",
+      "amount": 16604.76,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0219 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Singh Dhaba Kerala"
+  },
+  {
+   "narration": "UPI/CR/446747657267/NEW INDIA BAKRY/SBIN/new_kal@okaxis/bill",
+   "payer_query": "NEW INDIA BAKRY new_kal@okaxis bill",
+   "amount": 9182.94,
+   "ref": "446747657267",
+   "match": {
+    "status": "matched",
+    "customer_id": "C011",
+    "confidence": 0.9999,
+    "margin": 7.5,
+    "candidates": [
+     {
+      "customer_id": "C011",
+      "name": "New India Bakery",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C032",
+      "name": "Bharath Bakery",
+      "score": 0.806
+     },
+     {
+      "customer_id": "C023",
+      "name": "Zam Zam Bakery",
+      "score": 0.427
+     },
+     {
+      "customer_id": "C018",
+      "name": "Krishna Bakery",
+      "score": 0.356
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0134",
+      "amount": 9182.94,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0134 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "New India Bakery"
+  },
+  {
+   "narration": "UPI/CR/758804331387/NOORUDHEEN/KSBK/noor.tir@oksbi/Payment",
+   "payer_query": "noor.tir@oksbi Payment",
+   "amount": 21301.51,
+   "ref": "758804331387",
+   "match": {
+    "status": "matched",
+    "customer_id": "C028",
+    "confidence": 0.9998,
+    "margin": 9.0,
+    "candidates": [
+     {
+      "customer_id": "C028",
+      "name": "Noor Hotel",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C004",
+      "name": "Fathima Stores",
+      "score": 0.416
+     },
+     {
+      "customer_id": "C019",
+      "name": "Yadav Fancy Store",
+      "score": 0.37
+     },
+     {
+      "customer_id": "C022",
+      "name": "Kumar Traders",
+      "score": 0.125
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0218",
+      "amount": 21301.51,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0218 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Noor Hotel"
+  },
+  {
+   "narration": "UPI/CR/176989435373/SRI MURUGAN TRDRS/ICIC/sree.29@ibl/Payment",
+   "payer_query": "SRI MURUGAN TRDRS sree.29@ibl Payment",
+   "amount": 18640.5,
+   "ref": "176989435373",
+   "match": {
+    "status": "matched",
+    "customer_id": "C001",
+    "confidence": 0.9999,
+    "margin": 6.93,
+    "candidates": [
+     {
+      "customer_id": "C001",
+      "name": "Sree Murugan Traders",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C040",
+      "name": "Murali Traders",
+      "score": 0.891
+     },
+     {
+      "customer_id": "C026",
+      "name": "Sree Durga Stores",
+      "score": 0.758
+     },
+     {
+      "customer_id": "C022",
+      "name": "Kumar Traders",
+      "score": 0.134
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0421",
+      "amount": 18640.5,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0421 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Sree Murugan Traders"
+  },
+  {
+   "narration": "CHQ DEP 955246 KAIRALI STRS CLG",
+   "payer_query": "CHQ DEP 955246 KAIRALI STRS CLG",
+   "amount": 17250.87,
+   "ref": "452869219287",
+   "match": {
+    "status": "matched",
+    "customer_id": "C036",
+    "confidence": 0.9983,
+    "margin": 7.89,
+    "candidates": [
+     {
+      "customer_id": "C036",
+      "name": "Kairali Stores",
+      "score": 0.998
+     },
+     {
+      "customer_id": "C021",
+      "name": "Annapoorna Stores",
+      "score": 0.184
+     },
+     {
+      "customer_id": "C024",
+      "name": "Thomas & Sons",
+      "score": 0.183
+     },
+     {
+      "customer_id": "C022",
+      "name": "Kumar Traders",
+      "score": 0.066
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0205",
+      "amount": 17250.87,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0205 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Kairali Stores"
+  },
+  {
+   "narration": "NEFT CR-KSBK0959648-HOTEL PARAGON-MALABAR FRESH DISTRIBUTORS-775069026967",
+   "payer_query": "NEFT CR HOTEL PARAGON",
+   "amount": 27672.14,
+   "ref": "775069026967",
+   "match": {
+    "status": "matched",
+    "customer_id": "C016",
+    "confidence": 0.9995,
+    "margin": 8.84,
+    "candidates": [
+     {
+      "customer_id": "C016",
+      "name": "Hotel Paragon",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C028",
+      "name": "Noor Hotel",
+      "score": 0.225
+     },
+     {
+      "customer_id": "C008",
+      "name": "Thaj Hotel",
+      "score": 0.147
+     },
+     {
+      "customer_id": "C002",
+      "name": "Murugan Hotel",
+      "score": 0.089
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0148",
+      "amount": 27672.14,
+      "closes_invoice": true
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "Amount equals invoice MFD/26-27/0148 exactly."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Hotel Paragon"
+  },
+  {
+   "narration": "UPI/CR/823226158762/SHARMA KIRANA/SIBL/sharma_store@paytm/goods",
+   "payer_query": "SHARMA KIRANA sharma_store@paytm goods",
+   "amount": 5300.0,
+   "ref": "823226158762",
+   "match": {
+    "status": "matched",
+    "customer_id": "C012",
+    "confidence": 0.9998,
+    "margin": 10.75,
+    "candidates": [
+     {
+      "customer_id": "C012",
+      "name": "Sharma Kirana",
+      "score": 1.0
+     },
+     {
+      "customer_id": "C033",
+      "name": "Mishra Kirana",
+      "score": 0.098
+     },
+     {
+      "customer_id": "C019",
+      "name": "Yadav Fancy Store",
+      "score": 0.015
+     },
+     {
+      "customer_id": "C021",
+      "name": "Annapoorna Stores",
+      "score": 0.014
+     }
+    ],
+    "phone_match": null,
+    "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+   },
+   "allocation": {
+    "status": "auto_allocate",
+    "allocations": [
+     {
+      "invoice_id": "MFD/26-27/0138",
+      "amount": 5300.0,
+      "closes_invoice": false
+     }
+    ],
+    "remainder": 0.0,
+    "reasons": [
+     "No bill number and no exact match: applied oldest invoice first.",
+     "Part payment: the last invoice stays partly open."
+    ]
+   },
+   "action": "auto_allocate",
+   "customer": "Sharma Kirana"
+  }
+ ],
+ "summary": {
+  "auto_allocate": 19,
+  "ask_clarification": 0,
+  "needs_approval": 0,
+  "no_match": 2
+ },
+ "decision": {
+  "action": "statement",
+  "reasons": [
+   "19 of 21 credits matched and allocated; the rest wait for a person."
+  ]
+ },
+ "approvals": [
+  {
+   "what": "Post 19 receipts",
+   "default": "approve"
+  }
+ ],
+ "generated_at": "2026-12-07T01:15:22",
+ "sie_calls": [
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 1061,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 462,
+   "ok": true,
+   "summary": "C035=1.00, C024=0.03, C022=0.03"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 379,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 446,
+   "ok": true,
+   "summary": "C025=1.00, C024=0.14, C029=0.08"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 435,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 406,
+   "ok": true,
+   "summary": "C004=1.00, C003=0.67, C013=0.31"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 382,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 579,
+   "ok": true,
+   "summary": "C022=1.00, C010=0.10, C021=0.08"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 384,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 481,
+   "ok": true,
+   "summary": "C010=1.00, C022=0.00, C019=0.00"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 371,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 417,
+   "ok": true,
+   "summary": "C024=1.00, C022=0.01, C015=0.01"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 370,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 417,
+   "ok": true,
+   "summary": "C022=0.09, C010=0.06, C024=0.05"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 388,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 438,
+   "ok": true,
+   "summary": "C026=1.00, C031=0.89, C001=0.76"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 392,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 403,
+   "ok": true,
+   "summary": "C021=1.00, C031=0.08, C022=0.04"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 383,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 417,
+   "ok": true,
+   "summary": "C019=1.00, C033=0.01, C005=0.01"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 431,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 420,
+   "ok": true,
+   "summary": "C038=1.00, C004=0.04, C013=0.03"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 379,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 412,
+   "ok": true,
+   "summary": "C027=1.00, C021=0.33, C031=0.28"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 395,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 458,
+   "ok": true,
+   "summary": "C037=1.00, C009=0.85, C020=0.31"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 385,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 414,
+   "ok": true,
+   "summary": "C014=0.04, C022=0.03, C012=0.03"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 374,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 420,
+   "ok": true,
+   "summary": "C029=1.00, C024=0.03, C021=0.03"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 372,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 405,
+   "ok": true,
+   "summary": "C011=1.00, C032=0.81, C023=0.43"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 387,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 425,
+   "ok": true,
+   "summary": "C028=1.00, C004=0.42, C019=0.37"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 427,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 424,
+   "ok": true,
+   "summary": "C001=1.00, C040=0.89, C026=0.76"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 386,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 458,
+   "ok": true,
+   "summary": "C036=1.00, C021=0.18, C024=0.18"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 368,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 411,
+   "ok": true,
+   "summary": "C016=1.00, C028=0.22, C008=0.15"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 427,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 396,
+   "ok": true,
+   "summary": "C012=1.00, C033=0.10, C019=0.02"
+  }
+ ],
+ "seconds": 18.0
+}

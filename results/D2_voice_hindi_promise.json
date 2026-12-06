@@ -1,0 +1,205 @@
+{
+ "case_id": "D2_voice_hindi_promise",
+ "received_at": "2026-12-06T10:12:00",
+ "from_phone": "+91 9232931336",
+ "inputs": [
+  {
+   "kind": "voice",
+   "source": "voice_raju.mp3",
+   "language": "hi",
+   "text": "नमस्ते भाईया, राजु जेनरल स्टोर कोंडो टी से बोल रहा हूं। आज सुबाह जीपे से बारा हजार रुपए भेजे हैं। बाकी आठ हजार शनिवार तक दे दूंगा।",
+   "read_by": "openai/whisper-large-v3-turbo via SIE"
+  }
+ ],
+ "intent": {
+  "question": 0.25987787603913565,
+  "other": 0.19059546914048203,
+  "payment_proof": 0.17765451181827674,
+  "deduction_or_dispute": 0.1497462630175644,
+  "new_order": 0.1202070556195849,
+  "promise_to_pay": 0.1019188243649563
+ },
+ "fields": {},
+ "payer_match": {
+  "status": "matched",
+  "customer_id": "C005",
+  "confidence": 0.9994,
+  "margin": 7.6,
+  "candidates": [
+   {
+    "customer_id": "C005",
+    "name": "Raju General Store",
+    "score": 0.999
+   },
+   {
+    "customer_id": "C033",
+    "name": "Mishra Kirana",
+    "score": 0.477
+   },
+   {
+    "customer_id": "C003",
+    "name": "Fathima Bakery",
+    "score": 0.077
+   },
+   {
+    "customer_id": "C030",
+    "name": "City Mart",
+    "score": 0.035
+   }
+  ],
+  "phone_match": "C005",
+  "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B"
+ },
+ "account": {
+  "customer_id": "C005",
+  "name": "Raju General Store",
+  "language": "hi",
+  "credit_limit": 40000,
+  "terms_days": 30,
+  "outstanding": 20000.0,
+  "open_invoices": [
+   {
+    "id": "MFD/26-27/0402",
+    "date": "2026-10-28",
+    "due_date": "2026-11-27",
+    "amount": 8450.0,
+    "balance": 8450.0
+   },
+   {
+    "id": "MFD/26-27/0433",
+    "date": "2026-11-26",
+    "due_date": "2026-12-26",
+    "amount": 11550.0,
+    "balance": 11550.0
+   }
+  ],
+  "max_days_overdue": 9,
+  "payments_last_6m": 2,
+  "avg_days_late": 1.0,
+  "notes": ""
+ },
+ "allocation": {
+  "status": "auto_allocate",
+  "allocations": [
+   {
+    "invoice_id": "MFD/26-27/0402",
+    "amount": 8450.0,
+    "closes_invoice": true
+   },
+   {
+    "invoice_id": "MFD/26-27/0433",
+    "amount": 3550.0,
+    "closes_invoice": false
+   }
+  ],
+  "remainder": 0.0,
+  "reasons": [
+   "No bill number and no exact match: applied oldest invoice first.",
+   "Part payment: the last invoice stays partly open."
+  ]
+ },
+ "order_policy": null,
+ "decision": {
+  "action": "auto_allocate",
+  "reasons": [
+   "The payer name and location match the registered customer C005.",
+   "No bill was specified. Oldest-first allocation closes MFD/26-27/0402 with ₹8,450 and applies ₹3,550 to MFD/26-27/0433, leaving ₹8,000 due.",
+   "The sender promised the remaining ₹8,000 by Saturday, 12 December 2026."
+  ],
+  "promise_to_pay": {
+   "amount": 8000,
+   "by_date": "2026-12-12"
+  },
+  "order_request": null
+ },
+ "voucher": {
+  "voucher_type": "Receipt",
+  "date": "2026-12-06",
+  "party_ledger": "Raju General Store",
+  "amount": 12000,
+  "mode": "UPI",
+  "ref": null,
+  "bill_allocations": [
+   {
+    "bill": "MFD/26-27/0402",
+    "amount": 8450.0,
+    "type": "Agst Ref"
+   },
+   {
+    "bill": "MFD/26-27/0433",
+    "amount": 3550.0,
+    "type": "Agst Ref"
+   }
+  ],
+  "on_account": 0.0,
+  "discount_allowed": null,
+  "post": "ready"
+ },
+ "reply": {
+  "to": "+91 9232931336",
+  "language": "hi",
+  "text": "धन्यवाद, राजू जी! जीपे से भेजे गए ₹12,000 आपके खाते में दर्ज कर लिए हैं। इसमें से ₹8,450 से बिल MFD/26-27/0402 पूरा चुक गया है। बाकी ₹3,550 बिल MFD/26-27/0433 में दर्ज किए हैं। इस बिल के बचे ₹8,000 आप शनिवार, 12 दिसंबर तक देंगे, यह भी नोट कर लिया है।",
+  "english": "Thank you, Raju! We’ve recorded the ₹12,000 you sent via GPay in your account. Of that, ₹8,450 settled bill MFD/26-27/0402 in full. The other ₹3,550 was applied to bill MFD/26-27/0433. We’ve also noted that you’ll pay the ₹8,000 remaining on that bill by Saturday, 12 December.",
+  "question": null,
+  "guard": {
+   "model": "Qwen/Qwen3Guard-Gen-4B",
+   "verdict": "Safe",
+   "categories": []
+  },
+  "send": "auto"
+ },
+ "approvals": [
+  {
+   "what": "Post receipt ₹12,000.00 for Raju General Store",
+   "why": "rules passed",
+   "default": "approve"
+  }
+ ],
+ "llm": "gpt-6.2-astra",
+ "generated_at": "2026-12-07T01:15:46",
+ "sie_calls": [
+  {
+   "op": "transcribe",
+   "model": "openai/whisper-large-v3-turbo",
+   "ms": 3677,
+   "ok": true,
+   "summary": "नमस्ते भाईया, राजु जेनरल स्टोर कोंडो टी से बोल रहा हूं। आज सुबाह जीपे से बारा हजार रुपए भेजे हैं। बाकी आठ हजार शनिवार तक दे दूंगा।"
+  },
+  {
+   "op": "decide",
+   "model": "fastino/GLiNER2.5-Decide",
+   "ms": 368,
+   "ok": true,
+   "summary": "{'payment_proof': 0.17765451181827674, 'promise_to_pay': 0.1019188243649563, 'deduction_or_dispute': 0.1497462630175644, 'new_order': 0.120…"
+  },
+  {
+   "op": "fields",
+   "model": "fastino/gliner2-large-v1",
+   "ms": 476,
+   "ok": true,
+   "summary": "None"
+  },
+  {
+   "op": "embed",
+   "model": "Qwen/Qwen3-Embedding-4B",
+   "ms": 383,
+   "ok": true,
+   "summary": "1 vectors"
+  },
+  {
+   "op": "rerank",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "ms": 389,
+   "ok": true,
+   "summary": "C005=1.00, C033=0.48, C003=0.08"
+  },
+  {
+   "op": "guard",
+   "model": "Qwen/Qwen3Guard-Gen-4B",
+   "ms": 1133,
+   "ok": true,
+   "summary": "Safety: Safe Categories: None"
+  }
+ ],
+ "seconds": 24.3
+}
