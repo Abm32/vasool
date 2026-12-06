@@ -18,12 +18,19 @@ from .sie_layer import SIE
 
 SHORTLIST = 8
 MIN_SCORE = float(os.getenv("VASOOL_MIN_SCORE", "0.5"))  # reranker score below this: no match
-MIN_MARGIN = float(os.getenv("VASOOL_MIN_MARGIN", "0.15"))  # top-1 minus top-2 below this: ask
+# Reranker probabilities crowd near 1.0, so the margin is measured in log-odds: logit(top) - logit(second).
+# 3.0 = zero wrong picks on the eval set (eval/results.json threshold_sweep).
+MIN_MARGIN = float(os.getenv("VASOOL_MIN_MARGIN", "3.0"))  # below this: ask
 EMBED_INSTRUCTION = ("Given how a payer is written in a bank narration, UPI note or WhatsApp message, "
                      "retrieve the matching customer record of an Indian FMCG distributor")
 RERANK_INSTRUCTION = ("Does this customer record belong to the payer described in the query? Shop names may "
                       "be truncated, misspelt, transliterated (Malayalam/Hindi in Latin script), written as "
                       "the owner's name, or as a UPI handle. Different shops with similar names are NOT a match.")
+
+
+def logit(p: float) -> float:
+    p = min(max(p, 1e-4), 1 - 1e-4)
+    return float(np.log(p / (1 - p)))
 
 
 def profile(c: dict) -> str:
@@ -65,14 +72,15 @@ def match(sie: SIE, query: str, phone: str | None = None, use_rerank: bool = Tru
         ranked = [(cs[i]["id"], float(sims[i])) for i in order]
     top_id, top = ranked[0]
     second = ranked[1][1] if len(ranked) > 1 else 0.0
+    margin = logit(top) - logit(second) if use_rerank else top - second
     cands = [{"customer_id": cid, "name": ledger.customer(cid)["name"], "score": round(s, 3)} for cid, s in ranked[:4]]
-    status = "matched" if top >= MIN_SCORE and top - second >= MIN_MARGIN else (
+    status = "matched" if top >= MIN_SCORE and margin >= MIN_MARGIN else (
         "ambiguous" if top >= MIN_SCORE else "no_match")
     # A message from the customer's own registered phone that agrees with the text settles a close call.
     if status == "ambiguous" and by_phone and by_phone["id"] == top_id:
         status = "matched"
     return {"status": status, "customer_id": top_id if status == "matched" else None,
-            "confidence": round(top, 3), "margin": round(top - second, 3), "candidates": cands,
+            "confidence": round(top, 4), "margin": round(margin, 2), "candidates": cands,
             "phone_match": by_phone["id"] if by_phone else None,
             "via": "Qwen3-Embedding-4B shortlist + Qwen3-Reranker-4B" if use_rerank else "Qwen3-Embedding-4B only"}
 
