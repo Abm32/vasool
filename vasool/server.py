@@ -17,8 +17,9 @@ from .agent import run_case
 
 ROOT = Path(__file__).resolve().parent.parent
 INBOX = ledger.DATA / "inbox"
-RESULTS = ROOT / "runs" / "results"
+RESULTS = ROOT / "results"  # committed: example outputs judges can read
 APPROVALS = ROOT / "runs" / "approvals.jsonl"
+(ROOT / "runs").mkdir(exist_ok=True)
 RESULTS.mkdir(parents=True, exist_ok=True)
 
 app = FastAPI(title="Vasool")
