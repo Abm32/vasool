@@ -7,6 +7,8 @@
 
 Superlinked has permission to republish this project as an example.
 
+**Demo video:** https://youtu.be/GTI1u1XvsaY · **Deck:** https://abm32.github.io/vasool/deck/
+
 ---
 
 ## Why this problem
