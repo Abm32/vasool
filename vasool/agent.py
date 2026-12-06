@@ -271,6 +271,10 @@ def assemble(sie: SIE, msg: dict, ev, intent, fields, state, final: dict, emit) 
     # The rules, not the model, have the last word on the action.
     action = final["action"]
     m, alloc, pol = state["match"], state["alloc"], state["policy"]
+    # An order request from a matched customer always gets the credit check, even if the model skipped it.
+    if pol is None and final.get("order_request") and m and m["status"] == "matched":
+        pol = state["policy"] = rules.order_policy(m["customer_id"], final.get("amount_paid") or 0.0)
+        emit({"type": "rule", "name": "order_policy", "result": pol})
     if m and m["status"] != "matched" and action in ("auto_allocate", "needs_approval", "hold_by_rule"):
         action = "ask_clarification" if m["status"] == "ambiguous" else "no_match"
     elif pol and not pol["release"]:
