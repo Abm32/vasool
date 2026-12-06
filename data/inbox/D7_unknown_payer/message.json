@@ -1,0 +1,9 @@
+{
+ "case_id": "D7_unknown_payer",
+ "channel": "whatsapp",
+ "from_phone": "+91 9895012345",
+ "from_name_as_saved": null,
+ "received_at": "2026-12-06T17:45:00",
+ "text": "sent 3200 for last week order pls check",
+ "attachments": []
+}

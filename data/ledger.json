@@ -1,0 +1,5724 @@
+{
+ "company": {
+  "name": "Malabar Fresh Distributors",
+  "city": "Kozhikode, Kerala",
+  "gstin": "32ABCDM1234F1Z5 (synthetic)"
+ },
+ "customers": [
+  {
+   "id": "C001",
+   "name": "Sree Murugan Traders",
+   "owner": "Murugan K",
+   "city": "Feroke",
+   "language": "ml",
+   "segment": "kirana",
+   "phone": "+91 9151847156",
+   "credit_limit": 60000,
+   "terms_days": 21,
+   "aliases": [
+    "murugan feroke",
+    "sri murugan trdrs",
+    "ശ്രീ മുരുകൻ ട്രേഡേഴ്സ്"
+   ],
+   "bank_names": [
+    "SREE MURUGAN TRDRS",
+    "MURUGAN K"
+   ],
+   "upi_vpas": [
+    "sree.29@ibl"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C002",
+   "name": "Murugan Hotel",
+   "owner": "Rajan P",
+   "city": "Kannur",
+   "language": "ml",
+   "segment": "hotel",
+   "phone": "+91 9725763863",
+   "credit_limit": 40000,
+   "terms_days": 15,
+   "aliases": [
+    "hotel murugan kannur",
+    "മുരുകൻ ഹോട്ടൽ"
+   ],
+   "bank_names": [
+    "MURUGAN HOTEL",
+    "RAJAN P"
+   ],
+   "upi_vpas": [
+    "muruganstore@okhdfcbank"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C003",
+   "name": "Fathima Bakery",
+   "owner": "Abdul Rasheed",
+   "city": "Kondotty",
+   "language": "ml",
+   "segment": "bakery",
+   "phone": "+91 9192285142",
+   "credit_limit": 50000,
+   "terms_days": 21,
+   "aliases": [
+    "fathima bakes",
+    "fathimma bakery",
+    "ഫാത്തിമ ബേക്കറി"
+   ],
+   "bank_names": [
+    "FATHIMA BAKRY",
+    "ABDUL RASHEED"
+   ],
+   "upi_vpas": [
+    "fathimatrd@okaxis"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C004",
+   "name": "Fathima Stores",
+   "owner": "Fathima Beevi",
+   "city": "Tirur",
+   "language": "ml",
+   "segment": "kirana",
+   "phone": "+91 9197402358",
+   "credit_limit": 30000,
+   "terms_days": 21,
+   "aliases": [
+    "fathima store tirur",
+    "ഫാത്തിമ സ്റ്റോഴ്സ്"
+   ],
+   "bank_names": [
+    "FATHIMA STRS",
+    "FATHIMA BEEVI"
+   ],
+   "upi_vpas": [
+    "fathima.store@oksbi"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C005",
+   "name": "Raju General Store",
+   "owner": "Raju Prasad",
+   "city": "Kondotty",
+   "language": "hi",
+   "segment": "kirana",
+   "phone": "+91 9232931336",
+   "credit_limit": 40000,
+   "terms_days": 30,
+   "aliases": [
+    "raju store",
+    "raju bhai kondotty",
+    "राजू जनरल स्टोर"
+   ],
+   "bank_names": [
+    "RAJU GENL STR",
+    "RAJU PRASAD"
+   ],
+   "upi_vpas": [
+    "raju_store@paytm"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C006",
+   "name": "KPM Stores",
+   "owner": "Kunhimoideen P M",
+   "city": "Kuttippuram",
+   "language": "ml",
+   "segment": "kirana",
+   "phone": "+91 9728720317",
+   "credit_limit": 45000,
+   "terms_days": 21,
+   "aliases": [
+    "k p m stores",
+    "kpm kuttippuram",
+    "കെ.പി.എം സ്റ്റോഴ്സ്"
+   ],
+   "bank_names": [
+    "KPM STRS",
+    "KUNHIMOIDEEN P M"
+   ],
+   "upi_vpas": [
+    "kpmstore@paytm"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C007",
+   "name": "KPN Traders",
+   "owner": "Narayanan K P",
+   "city": "Thalassery",
+   "language": "ml",
+   "segment": "wholesale",
+   "phone": "+91 9697714383",
+   "credit_limit": 80000,
+   "terms_days": 30,
+   "aliases": [
+    "k p n traders",
+    "കെ.പി.എൻ ട്രേഡേഴ്സ്"
+   ],
+   "bank_names": [
+    "KPN TRDRS",
+    "NARAYANAN K P"
+   ],
+   "upi_vpas": [
+    "kpn.trd@okaxis"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C008",
+   "name": "Thaj Hotel",
+   "owner": "Sainudheen",
+   "city": "Kozhikode",
+   "language": "ml",
+   "segment": "hotel",
+   "phone": "+91 9680557051",
+   "credit_limit": 35000,
+   "terms_days": 15,
+   "aliases": [
+    "taj hotel calicut",
+    "thaj restaurant",
+    "താജ് ഹോട്ടൽ"
+   ],
+   "bank_names": [
+    "THAJ HOTEL",
+    "SAINUDHEEN"
+   ],
+   "upi_vpas": [
+    "thaj47@oksbi"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C009",
+   "name": "Ponnus Supermarket",
+   "owner": "Shaji Ponnan",
+   "city": "Vadakara",
+   "language": "ml",
+   "segment": "supermarket",
+   "phone": "+91 9976309003",
+   "credit_limit": 90000,
+   "terms_days": 30,
+   "aliases": [
+    "ponnu's super market",
+    "ponnus vadakara",
+    "പൊന്നൂസ് സൂപ്പർമാർക്കറ്റ്"
+   ],
+   "bank_names": [
+    "PONNUS SUPERMKT",
+    "SHAJI PONNAN"
+   ],
+   "upi_vpas": [
+    "ponnusvad@paytm"
+   ],
+   "notes": "Pays late; 2 bounced cheques in 2026. Owner promises often, pays partly."
+  },
+  {
+   "id": "C010",
+   "name": "Al Ameen Hypermarket",
+   "owner": "Mohammed Ali",
+   "city": "Malappuram",
+   "language": "ml",
+   "segment": "supermarket",
+   "phone": "+91 9713326042",
+   "credit_limit": 150000,
+   "terms_days": 30,
+   "aliases": [
+    "al-ameen hyper",
+    "alameen mpm",
+    "അൽ അമീൻ ഹൈപ്പർമാർക്കറ്റ്"
+   ],
+   "bank_names": [
+    "AL AMEEN HYPERMKT",
+    "MOHAMMED ALI"
+   ],
+   "upi_vpas": [
+    "al_store@paytm"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C011",
+   "name": "New India Bakery",
+   "owner": "Joseph Mathew",
+   "city": "Kalpetta",
+   "language": "ml",
+   "segment": "bakery",
+   "phone": "+91 9688136138",
+   "credit_limit": 40000,
+   "terms_days": 21,
+   "aliases": [
+    "new india bakers wayanad",
+    "ന്യൂ ഇന്ത്യ ബേക്കറി"
+   ],
+   "bank_names": [
+    "NEW INDIA BAKRY",
+    "JOSEPH MATHEW"
+   ],
+   "upi_vpas": [
+    "new_kal@okaxis"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C012",
+   "name": "Sharma Kirana",
+   "owner": "Deepak Sharma",
+   "city": "Kozhikode",
+   "language": "hi",
+   "segment": "kirana",
+   "phone": "+91 9321146487",
+   "credit_limit": 30000,
+   "terms_days": 21,
+   "aliases": [
+    "sharma kirana store",
+    "deepak sharma",
+    "शर्मा किराना"
+   ],
+   "bank_names": [
+    "SHARMA KIRANA",
+    "DEEPAK SHARMA"
+   ],
+   "upi_vpas": [
+    "sharma_store@paytm"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C013",
+   "name": "Bismi Stores",
+   "owner": "Hamza",
+   "city": "Kunnamangalam",
+   "language": "ml",
+   "segment": "kirana",
+   "phone": "+91 9599936196",
+   "credit_limit": 35000,
+   "terms_days": 21,
+   "aliases": [
+    "bismi store kmgm",
+    "ബിസ്മി സ്റ്റോഴ്സ്"
+   ],
+   "bank_names": [
+    "BISMI STRS",
+    "HAMZA"
+   ],
+   "upi_vpas": [
+    "bismi.97@okhdfcbank"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C014",
+   "name": "Lakshmi Provision Store",
+   "owner": "Suresh Babu",
+   "city": "Koyilandy",
+   "language": "ml",
+   "segment": "kirana",
+   "phone": "+91 9366746013",
+   "credit_limit": 30000,
+   "terms_days": 21,
+   "aliases": [
+    "lakshmi provisions",
+    "ലക്ഷ്മി പ്രൊവിഷൻ സ്റ്റോർ"
+   ],
+   "bank_names": [
+    "LAKSHMI PROVSN STR",
+    "SURESH BABU"
+   ],
+   "upi_vpas": [
+    "lakshmi_koy@okhdfcbank"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C015",
+   "name": "Gupta Traders",
+   "owner": "Ramesh Gupta",
+   "city": "Perinthalmanna",
+   "language": "hi",
+   "segment": "wholesale",
+   "phone": "+91 9716782763",
+   "credit_limit": 70000,
+   "terms_days": 30,
+   "aliases": [
+    "gupta trading co",
+    "गुप्ता ट्रेडर्स"
+   ],
+   "bank_names": [
+    "GUPTA TRDRS",
+    "RAMESH GUPTA"
+   ],
+   "upi_vpas": [
+    "guptatrd@okaxis"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C016",
+   "name": "Hotel Paragon",
+   "owner": "Sumesh",
+   "city": "Kozhikode",
+   "language": "ml",
+   "segment": "hotel",
+   "phone": "+91 9883235912",
+   "credit_limit": 60000,
+   "terms_days": 15,
+   "aliases": [
+    "paragon restaurant",
+    "ഹോട്ടൽ പാരഗൺ"
+   ],
+   "bank_names": [
+    "HOTEL PARAGON",
+    "SUMESH"
+   ],
+   "upi_vpas": [
+    "hotel.77@okhdfcbank"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C017",
+   "name": "Malabar Mart",
+   "owner": "Faisal",
+   "city": "Manjeri",
+   "language": "ml",
+   "segment": "supermarket",
+   "phone": "+91 9649683695",
+   "credit_limit": 80000,
+   "terms_days": 30,
+   "aliases": [
+    "malabar mart manjeri",
+    "മലബാർ മാർട്ട്"
+   ],
+   "bank_names": [
+    "MALABAR MART",
+    "FAISAL"
+   ],
+   "upi_vpas": [
+    "malabar.store@okaxis"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C018",
+   "name": "Krishna Bakery",
+   "owner": "Unnikrishnan",
+   "city": "Thrissur Road Kozhikode",
+   "language": "ml",
+   "segment": "bakery",
+   "phone": "+91 9625020128",
+   "credit_limit": 30000,
+   "terms_days": 21,
+   "aliases": [
+    "krishna bakers",
+    "കൃഷ്ണ ബേക്കറി"
+   ],
+   "bank_names": [
+    "KRISHNA BAKRY",
+    "UNNIKRISHNAN"
+   ],
+   "upi_vpas": [
+    "krishna.thr@oksbi"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C019",
+   "name": "Yadav Fancy Store",
+   "owner": "Sunil Yadav",
+   "city": "Tirur",
+   "language": "hi",
+   "segment": "kirana",
+   "phone": "+91 9715281916",
+   "credit_limit": 20000,
+   "terms_days": 21,
+   "aliases": [
+    "yadav store",
+    "यादव फैंसी स्टोर"
+   ],
+   "bank_names": [
+    "YADAV FANCY STR",
+    "SUNIL YADAV"
+   ],
+   "upi_vpas": [
+    "yadav.store@paytm"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C020",
+   "name": "Safa Supermarket",
+   "owner": "Abdul Salam",
+   "city": "Kottakkal",
+   "language": "ml",
+   "segment": "supermarket",
+   "phone": "+91 9633300498",
+   "credit_limit": 90000,
+   "terms_days": 30,
+   "aliases": [
+    "safa super kottakkal",
+    "സഫ സൂപ്പർമാർക്കറ്റ്"
+   ],
+   "bank_names": [
+    "SAFA SUPERMKT",
+    "ABDUL SALAM"
+   ],
+   "upi_vpas": [
+    "safa.kot@paytm"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C021",
+   "name": "Annapoorna Stores",
+   "owner": "Venugopal",
+   "city": "Kannur",
+   "language": "ml",
+   "segment": "kirana",
+   "phone": "+91 9389845088",
+   "credit_limit": 35000,
+   "terms_days": 21,
+   "aliases": [
+    "annapurna store",
+    "അന്നപൂർണ്ണ സ്റ്റോഴ്സ്"
+   ],
+   "bank_names": [
+    "ANNAPOORNA STRS",
+    "VENUGOPAL"
+   ],
+   "upi_vpas": [
+    "annapoorna_store@okaxis"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C022",
+   "name": "Kumar Traders",
+   "owner": "Anil Kumar",
+   "city": "Kozhikode",
+   "language": "hi",
+   "segment": "wholesale",
+   "phone": "+91 9885076355",
+   "credit_limit": 60000,
+   "terms_days": 30,
+   "aliases": [
+    "kumar trading",
+    "कुमार ट्रेडर्स"
+   ],
+   "bank_names": [
+    "KUMAR TRDRS",
+    "ANIL KUMAR"
+   ],
+   "upi_vpas": [
+    "kumar.store@okaxis"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C023",
+   "name": "Zam Zam Bakery",
+   "owner": "Musthafa",
+   "city": "Kondotty",
+   "language": "ml",
+   "segment": "bakery",
+   "phone": "+91 9869473236",
+   "credit_limit": 40000,
+   "terms_days": 21,
+   "aliases": [
+    "zamzam bakers",
+    "സംസം ബേക്കറി"
+   ],
+   "bank_names": [
+    "ZAM ZAM BAKRY",
+    "MUSTHAFA"
+   ],
+   "upi_vpas": [
+    "zam_49@okhdfcbank"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C024",
+   "name": "Thomas & Sons",
+   "owner": "Thomas Varghese",
+   "city": "Sulthan Bathery",
+   "language": "en",
+   "segment": "wholesale",
+   "phone": "+91 9595741540",
+   "credit_limit": 70000,
+   "terms_days": 30,
+   "aliases": [
+    "thomas and sons",
+    "thomas sons sbt"
+   ],
+   "bank_names": [
+    "THOMAS AND SONS",
+    "THOMAS VARGHESE"
+   ],
+   "upi_vpas": [
+    "thomas.sul@okaxis"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C025",
+   "name": "Green Valley Resort",
+   "owner": "Anita Menon",
+   "city": "Vythiri",
+   "language": "en",
+   "segment": "hotel",
+   "phone": "+91 9163301824",
+   "credit_limit": 100000,
+   "terms_days": 30,
+   "aliases": [
+    "green valley vythiri"
+   ],
+   "bank_names": [
+    "GREEN VALLEY RESORT",
+    "ANITA MENON"
+   ],
+   "upi_vpas": [
+    "green.store@ybl"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C026",
+   "name": "Sree Durga Stores",
+   "owner": "Prakashan",
+   "city": "Payyoli",
+   "language": "ml",
+   "segment": "kirana",
+   "phone": "+91 9365874400",
+   "credit_limit": 30000,
+   "terms_days": 21,
+   "aliases": [
+    "durga store payyoli",
+    "ശ്രീ ദുർഗ്ഗ സ്റ്റോഴ്സ്"
+   ],
+   "bank_names": [
+    "SREE DURGA STRS",
+    "PRAKASHAN"
+   ],
+   "upi_vpas": [
+    "sreetrd@ibl"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C027",
+   "name": "Pandian Stores",
+   "owner": "Selvam Pandian",
+   "city": "Palakkad",
+   "language": "ta",
+   "segment": "kirana",
+   "phone": "+91 9278634438",
+   "credit_limit": 40000,
+   "terms_days": 21,
+   "aliases": [
+    "pandiyan store",
+    "பாண்டியன் ஸ்டோர்ஸ்"
+   ],
+   "bank_names": [
+    "PANDIAN STRS",
+    "SELVAM PANDIAN"
+   ],
+   "upi_vpas": [
+    "pandian.60@okaxis"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C028",
+   "name": "Noor Hotel",
+   "owner": "Noorudheen",
+   "city": "Tirurangadi",
+   "language": "ml",
+   "segment": "hotel",
+   "phone": "+91 9979695030",
+   "credit_limit": 30000,
+   "terms_days": 15,
+   "aliases": [
+    "noor restaurant",
+    "നൂർ ഹോട്ടൽ"
+   ],
+   "bank_names": [
+    "NOOR HOTEL",
+    "NOORUDHEEN"
+   ],
+   "upi_vpas": [
+    "noor.tir@oksbi"
+   ],
+   "notes": "Slow payer since monsoon."
+  },
+  {
+   "id": "C029",
+   "name": "Singh Dhaba Kerala",
+   "owner": "Harpreet Singh",
+   "city": "Ramanattukara",
+   "language": "hi",
+   "segment": "hotel",
+   "phone": "+91 9545921235",
+   "credit_limit": 40000,
+   "terms_days": 15,
+   "aliases": [
+    "singh dhaba",
+    "सिंह ढाबा"
+   ],
+   "bank_names": [
+    "SINGH DHABA KERALA",
+    "HARPREET SINGH"
+   ],
+   "upi_vpas": [
+    "singh.ram@ibl"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C030",
+   "name": "City Mart",
+   "owner": "Rahul Nair",
+   "city": "Kozhikode",
+   "language": "en",
+   "segment": "supermarket",
+   "phone": "+91 9262050095",
+   "credit_limit": 120000,
+   "terms_days": 30,
+   "aliases": [
+    "citymart calicut"
+   ],
+   "bank_names": [
+    "CITY MART",
+    "RAHUL NAIR"
+   ],
+   "upi_vpas": [
+    "city.97@oksbi"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C031",
+   "name": "Ammu Stores",
+   "owner": "Saraswathi",
+   "city": "Mukkam",
+   "language": "ml",
+   "segment": "kirana",
+   "phone": "+91 9807076898",
+   "credit_limit": 20000,
+   "terms_days": 21,
+   "aliases": [
+    "ammu store mukkam",
+    "അമ്മു സ്റ്റോഴ്സ്"
+   ],
+   "bank_names": [
+    "AMMU STRS",
+    "SARASWATHI"
+   ],
+   "upi_vpas": [
+    "ammutrd@oksbi"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C032",
+   "name": "Bharath Bakery",
+   "owner": "Sreejith",
+   "city": "Vadakara",
+   "language": "ml",
+   "segment": "bakery",
+   "phone": "+91 9295789171",
+   "credit_limit": 30000,
+   "terms_days": 21,
+   "aliases": [
+    "bharat bakery",
+    "ഭാരത് ബേക്കറി"
+   ],
+   "bank_names": [
+    "BHARATH BAKRY",
+    "SREEJITH"
+   ],
+   "upi_vpas": [
+    "bharath11@paytm"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C033",
+   "name": "Mishra Kirana",
+   "owner": "Ajay Mishra",
+   "city": "Kondotty",
+   "language": "hi",
+   "segment": "kirana",
+   "phone": "+91 9549840379",
+   "credit_limit": 25000,
+   "terms_days": 21,
+   "aliases": [
+    "mishra general",
+    "मिश्रा किराना"
+   ],
+   "bank_names": [
+    "MISHRA KIRANA",
+    "AJAY MISHRA"
+   ],
+   "upi_vpas": [
+    "mishra.store@oksbi"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C034",
+   "name": "Peekay Agencies",
+   "owner": "P K Hameed",
+   "city": "Malappuram",
+   "language": "ml",
+   "segment": "wholesale",
+   "phone": "+91 9841411915",
+   "credit_limit": 100000,
+   "terms_days": 30,
+   "aliases": [
+    "p k agencies",
+    "pk agencies",
+    "പീക്കേ ഏജൻസീസ്"
+   ],
+   "bank_names": [
+    "PEEKAY AGNCS",
+    "P K HAMEED"
+   ],
+   "upi_vpas": [
+    "peekay_mal@oksbi"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C035",
+   "name": "Sea Shell Restaurant",
+   "owner": "Jaison",
+   "city": "Beypore",
+   "language": "en",
+   "segment": "hotel",
+   "phone": "+91 9937485860",
+   "credit_limit": 50000,
+   "terms_days": 15,
+   "aliases": [
+    "seashell beypore"
+   ],
+   "bank_names": [
+    "SEA SHELL RESTRNT",
+    "JAISON"
+   ],
+   "upi_vpas": [
+    "sea_store@ybl"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C036",
+   "name": "Kairali Stores",
+   "owner": "Gopalan",
+   "city": "Kasaragod",
+   "language": "ml",
+   "segment": "kirana",
+   "phone": "+91 9528400257",
+   "credit_limit": 30000,
+   "terms_days": 21,
+   "aliases": [
+    "kairali store ksd",
+    "കൈരളി സ്റ്റോഴ്സ്"
+   ],
+   "bank_names": [
+    "KAIRALI STRS",
+    "GOPALAN"
+   ],
+   "upi_vpas": [
+    "kairali_81@ybl"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C037",
+   "name": "Thangam Supermarket",
+   "owner": "Muthu",
+   "city": "Palakkad",
+   "language": "ta",
+   "segment": "supermarket",
+   "phone": "+91 9529972001",
+   "credit_limit": 70000,
+   "terms_days": 30,
+   "aliases": [
+    "thangam super",
+    "தங்கம் சூப்பர் மார்க்கெட்"
+   ],
+   "bank_names": [
+    "THANGAM SUPERMKT",
+    "MUTHU"
+   ],
+   "upi_vpas": [
+    "thangam.23@ibl"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C038",
+   "name": "Rahmath Hotel",
+   "owner": "Rahmathulla",
+   "city": "Kozhikode",
+   "language": "ml",
+   "segment": "hotel",
+   "phone": "+91 9573119500",
+   "credit_limit": 40000,
+   "terms_days": 15,
+   "aliases": [
+    "rahmath restaurant",
+    "റഹ്മത്ത് ഹോട്ടൽ"
+   ],
+   "bank_names": [
+    "RAHMATH HOTEL",
+    "RAHMATHULLA"
+   ],
+   "upi_vpas": [
+    "rahmathstore@oksbi"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C039",
+   "name": "Vijaya Stores",
+   "owner": "Vijayan",
+   "city": "Feroke",
+   "language": "ml",
+   "segment": "kirana",
+   "phone": "+91 9156452631",
+   "credit_limit": 30000,
+   "terms_days": 21,
+   "aliases": [
+    "vijaya store feroke",
+    "വിജയ സ്റ്റോഴ്സ്"
+   ],
+   "bank_names": [
+    "VIJAYA STRS",
+    "VIJAYAN"
+   ],
+   "upi_vpas": [
+    "vijayafer@paytm"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "C040",
+   "name": "Murali Traders",
+   "owner": "Murali Das",
+   "city": "Feroke",
+   "language": "ml",
+   "segment": "wholesale",
+   "phone": "+91 9208946535",
+   "credit_limit": 60000,
+   "terms_days": 30,
+   "aliases": [
+    "murali trading feroke",
+    "മുരളി ട്രേഡേഴ്സ്"
+   ],
+   "bank_names": [
+    "MURALI TRDRS",
+    "MURALI DAS"
+   ],
+   "upi_vpas": [
+    "muralitrd@paytm"
+   ],
+   "notes": ""
+  }
+ ],
+ "invoices": [
+  {
+   "id": "MFD/26-27/0101",
+   "customer_id": "C001",
+   "date": "2026-11-18",
+   "due_date": "2026-12-09",
+   "amount": 1934.43,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 1,
+     "rate": 1150
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 1,
+     "rate": 420
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0102",
+   "customer_id": "C001",
+   "date": "2026-11-21",
+   "due_date": "2026-12-12",
+   "amount": 8465.02,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 1,
+     "rate": 2150
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0103",
+   "customer_id": "C001",
+   "date": "2026-09-16",
+   "due_date": "2026-10-07",
+   "amount": 4522.18,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 1,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0104",
+   "customer_id": "C002",
+   "date": "2026-10-10",
+   "due_date": "2026-10-25",
+   "amount": 3673.48,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 1,
+     "rate": 1250
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 1,
+     "rate": 2150
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0105",
+   "customer_id": "C002",
+   "date": "2026-11-01",
+   "due_date": "2026-11-16",
+   "amount": 25071.03,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 3,
+     "rate": 2460
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 7,
+     "rate": 1150
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 18,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0106",
+   "customer_id": "C002",
+   "date": "2026-09-27",
+   "due_date": "2026-10-12",
+   "amount": 28588.38,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 8,
+     "rate": 1150
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 4,
+     "rate": 2150
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 3,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0107",
+   "customer_id": "C003",
+   "date": "2026-11-09",
+   "due_date": "2026-11-30",
+   "amount": 27527.4,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 7,
+     "rate": 1150
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 9,
+     "rate": 960
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 7,
+     "rate": 1250
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0108",
+   "customer_id": "C003",
+   "date": "2026-11-29",
+   "due_date": "2026-12-20",
+   "amount": 25548.89,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 7,
+     "rate": 1150
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 3,
+     "rate": 2150
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 3,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0109",
+   "customer_id": "C003",
+   "date": "2026-10-16",
+   "due_date": "2026-11-06",
+   "amount": 23431.81,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 6,
+     "rate": 1150
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 2,
+     "rate": 3900
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 3,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0110",
+   "customer_id": "C003",
+   "date": "2026-11-21",
+   "due_date": "2026-12-12",
+   "amount": 7623.6,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 2,
+     "rate": 1150
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 6,
+     "rate": 420
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0111",
+   "customer_id": "C004",
+   "date": "2026-09-30",
+   "due_date": "2026-10-21",
+   "amount": 6957.64,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 1,
+     "rate": 2150
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 5,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0112",
+   "customer_id": "C004",
+   "date": "2026-09-04",
+   "due_date": "2026-09-25",
+   "amount": 23955.29,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 5,
+     "rate": 1580
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 8,
+     "rate": 960
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 6,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0113",
+   "customer_id": "C004",
+   "date": "2026-11-28",
+   "due_date": "2026-12-19",
+   "amount": 18628.0,
+   "balance": 18628.0,
+   "status": "open",
+   "items": [
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 2,
+     "rate": 2150
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 3,
+     "rate": 1580
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0114",
+   "customer_id": "C004",
+   "date": "2026-10-17",
+   "due_date": "2026-11-07",
+   "amount": 3519.5,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 1,
+     "rate": 1250
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 1,
+     "rate": 1150
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0115",
+   "customer_id": "C005",
+   "date": "2026-10-14",
+   "due_date": "2026-11-13",
+   "amount": 7085.95,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 5,
+     "rate": 455
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0116",
+   "customer_id": "C005",
+   "date": "2026-11-23",
+   "due_date": "2026-12-23",
+   "amount": 11107.4,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 2,
+     "rate": 1250
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 8,
+     "rate": 420
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0117",
+   "customer_id": "C006",
+   "date": "2026-09-26",
+   "due_date": "2026-10-17",
+   "amount": 14967.34,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 11,
+     "rate": 420
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 2,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0118",
+   "customer_id": "C006",
+   "date": "2026-09-12",
+   "due_date": "2026-10-03",
+   "amount": 24263.72,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 19,
+     "rate": 420
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 5,
+     "rate": 1580
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 2,
+     "rate": 3900
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0119",
+   "customer_id": "C006",
+   "date": "2026-12-05",
+   "due_date": "2026-12-26",
+   "amount": 28467.75,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 3,
+     "rate": 2460
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 2,
+     "rate": 3900
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 8,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0120",
+   "customer_id": "C006",
+   "date": "2026-09-04",
+   "due_date": "2026-09-25",
+   "amount": 5553.14,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0121",
+   "customer_id": "C007",
+   "date": "2026-10-15",
+   "due_date": "2026-11-14",
+   "amount": 5690.28,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 1,
+     "rate": 1150
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 4,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0122",
+   "customer_id": "C007",
+   "date": "2026-09-02",
+   "due_date": "2026-10-02",
+   "amount": 24221.48,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 6,
+     "rate": 1250
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 7,
+     "rate": 1150
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 3,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0123",
+   "customer_id": "C007",
+   "date": "2026-10-26",
+   "due_date": "2026-11-25",
+   "amount": 29612.62,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 8,
+     "rate": 1150
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 2,
+     "rate": 3900
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 21,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0124",
+   "customer_id": "C007",
+   "date": "2026-10-03",
+   "due_date": "2026-11-02",
+   "amount": 7328.06,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 2,
+     "rate": 1150
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 2,
+     "rate": 1150
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 1,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0125",
+   "customer_id": "C008",
+   "date": "2026-11-09",
+   "due_date": "2026-11-24",
+   "amount": 13267.56,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 9,
+     "rate": 455
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 2,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0126",
+   "customer_id": "C008",
+   "date": "2026-10-29",
+   "due_date": "2026-11-13",
+   "amount": 20279.28,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 5,
+     "rate": 1150
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 16,
+     "rate": 420
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0127",
+   "customer_id": "C008",
+   "date": "2026-11-08",
+   "due_date": "2026-11-23",
+   "amount": 5572.89,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 1,
+     "rate": 1150
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 4,
+     "rate": 455
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0128",
+   "customer_id": "C009",
+   "date": "2026-11-17",
+   "due_date": "2026-12-17",
+   "amount": 1313.26,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 1,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0129",
+   "customer_id": "C009",
+   "date": "2026-10-31",
+   "due_date": "2026-11-30",
+   "amount": 19030.12,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 5,
+     "rate": 1250
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 5,
+     "rate": 1150
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 13,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0130",
+   "customer_id": "C010",
+   "date": "2026-11-27",
+   "due_date": "2026-12-27",
+   "amount": 16128.44,
+   "balance": 16128.44,
+   "status": "open",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 4,
+     "rate": 1150
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 3,
+     "rate": 1580
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 4,
+     "rate": 1250
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0131",
+   "customer_id": "C010",
+   "date": "2026-11-11",
+   "due_date": "2026-12-11",
+   "amount": 2836.49,
+   "balance": 2836.49,
+   "status": "open",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 1,
+     "rate": 1150
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 2,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0132",
+   "customer_id": "C010",
+   "date": "2026-09-13",
+   "due_date": "2026-10-13",
+   "amount": 15822.16,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 4,
+     "rate": 1150
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 11,
+     "rate": 455
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 4,
+     "rate": 1250
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0133",
+   "customer_id": "C011",
+   "date": "2026-10-12",
+   "due_date": "2026-11-02",
+   "amount": 18840.8,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 5,
+     "rate": 1150
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 5,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0134",
+   "customer_id": "C011",
+   "date": "2026-11-28",
+   "due_date": "2026-12-19",
+   "amount": 9182.94,
+   "balance": 9182.94,
+   "status": "open",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 2,
+     "rate": 1150
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0135",
+   "customer_id": "C011",
+   "date": "2026-11-04",
+   "due_date": "2026-11-25",
+   "amount": 28315.23,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 8,
+     "rate": 1150
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 9,
+     "rate": 960
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 8,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0136",
+   "customer_id": "C012",
+   "date": "2026-09-18",
+   "due_date": "2026-10-09",
+   "amount": 13199.15,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 10,
+     "rate": 420
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 2,
+     "rate": 1580
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 2,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0137",
+   "customer_id": "C012",
+   "date": "2026-09-10",
+   "due_date": "2026-10-01",
+   "amount": 20529.28,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 16,
+     "rate": 420
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 5,
+     "rate": 1250
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 5,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0138",
+   "customer_id": "C012",
+   "date": "2026-11-25",
+   "due_date": "2026-12-16",
+   "amount": 9920.07,
+   "balance": 9920.07,
+   "status": "open",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 2,
+     "rate": 1250
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 1,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0139",
+   "customer_id": "C013",
+   "date": "2026-10-03",
+   "due_date": "2026-10-24",
+   "amount": 26625.59,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 5,
+     "rate": 1580
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 7,
+     "rate": 1150
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 7,
+     "rate": 1250
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0140",
+   "customer_id": "C013",
+   "date": "2026-10-21",
+   "due_date": "2026-11-11",
+   "amount": 26686.07,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 3,
+     "rate": 2460
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 7,
+     "rate": 1150
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 2,
+     "rate": 3900
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0141",
+   "customer_id": "C014",
+   "date": "2026-10-26",
+   "due_date": "2026-11-16",
+   "amount": 29829.29,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 23,
+     "rate": 420
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 4,
+     "rate": 2150
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 2,
+     "rate": 3900
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0142",
+   "customer_id": "C014",
+   "date": "2026-09-26",
+   "due_date": "2026-10-17",
+   "amount": 11470.51,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 3,
+     "rate": 1250
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 1,
+     "rate": 2150
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 8,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0143",
+   "customer_id": "C014",
+   "date": "2026-10-14",
+   "due_date": "2026-11-04",
+   "amount": 17156.65,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 3,
+     "rate": 1580
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 12,
+     "rate": 455
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 13,
+     "rate": 420
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0144",
+   "customer_id": "C014",
+   "date": "2026-10-13",
+   "due_date": "2026-11-03",
+   "amount": 16102.1,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 5,
+     "rate": 960
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 4,
+     "rate": 1150
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 4,
+     "rate": 1250
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0145",
+   "customer_id": "C015",
+   "date": "2026-09-30",
+   "due_date": "2026-10-30",
+   "amount": 29184.84,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 7,
+     "rate": 1250
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 2,
+     "rate": 3900
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 10,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0146",
+   "customer_id": "C015",
+   "date": "2026-10-05",
+   "due_date": "2026-11-04",
+   "amount": 2340.14,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0147",
+   "customer_id": "C016",
+   "date": "2026-11-26",
+   "due_date": "2026-12-11",
+   "amount": 24786.59,
+   "balance": 24786.59,
+   "status": "open",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 8,
+     "rate": 960
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 19,
+     "rate": 420
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 3,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0148",
+   "customer_id": "C016",
+   "date": "2026-11-08",
+   "due_date": "2026-11-23",
+   "amount": 27672.14,
+   "balance": 27672.14,
+   "status": "open",
+   "items": [
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 2,
+     "rate": 3900
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 5,
+     "rate": 1580
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 4,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0149",
+   "customer_id": "C016",
+   "date": "2026-09-12",
+   "due_date": "2026-09-27",
+   "amount": 9236.99,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 7,
+     "rate": 420
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 2,
+     "rate": 1250
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0150",
+   "customer_id": "C017",
+   "date": "2026-09-03",
+   "due_date": "2026-10-03",
+   "amount": 19471.86,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 6,
+     "rate": 960
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 5,
+     "rate": 1250
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 5,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0151",
+   "customer_id": "C017",
+   "date": "2026-09-09",
+   "due_date": "2026-10-09",
+   "amount": 8816.19,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 2,
+     "rate": 1250
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 6,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0152",
+   "customer_id": "C017",
+   "date": "2026-10-14",
+   "due_date": "2026-11-13",
+   "amount": 29836.01,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 23,
+     "rate": 420
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 10,
+     "rate": 960
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 4,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0153",
+   "customer_id": "C018",
+   "date": "2026-11-07",
+   "due_date": "2026-11-28",
+   "amount": 21634.66,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 5,
+     "rate": 1250
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 7,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0154",
+   "customer_id": "C018",
+   "date": "2026-09-07",
+   "due_date": "2026-09-28",
+   "amount": 6417.0,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 2,
+     "rate": 960
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 1,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0155",
+   "customer_id": "C019",
+   "date": "2026-10-28",
+   "due_date": "2026-11-18",
+   "amount": 15602.55,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 5,
+     "rate": 960
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 2,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0156",
+   "customer_id": "C019",
+   "date": "2026-09-03",
+   "due_date": "2026-09-24",
+   "amount": 29841.57,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 21,
+     "rate": 455
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 2,
+     "rate": 3900
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 8,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0157",
+   "customer_id": "C019",
+   "date": "2026-12-03",
+   "due_date": "2026-12-24",
+   "amount": 15762.83,
+   "balance": 15762.83,
+   "status": "open",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 4,
+     "rate": 1150
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 4,
+     "rate": 1150
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 3,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0158",
+   "customer_id": "C020",
+   "date": "2026-10-28",
+   "due_date": "2026-11-27",
+   "amount": 4260.9,
+   "balance": 4260.9,
+   "status": "open",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 3,
+     "rate": 420
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0159",
+   "customer_id": "C020",
+   "date": "2026-11-04",
+   "due_date": "2026-12-04",
+   "amount": 10064.15,
+   "balance": 10064.15,
+   "status": "open",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 2,
+     "rate": 1150
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 1,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0160",
+   "customer_id": "C021",
+   "date": "2026-11-30",
+   "due_date": "2026-12-21",
+   "amount": 22190.71,
+   "balance": 22190.71,
+   "status": "open",
+   "items": [
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 3,
+     "rate": 2460
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 17,
+     "rate": 420
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 3,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0161",
+   "customer_id": "C021",
+   "date": "2026-09-07",
+   "due_date": "2026-09-28",
+   "amount": 25305.26,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 18,
+     "rate": 455
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 6,
+     "rate": 1250
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 8,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0162",
+   "customer_id": "C022",
+   "date": "2026-09-21",
+   "due_date": "2026-10-21",
+   "amount": 2795.55,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 2,
+     "rate": 420
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 1,
+     "rate": 1150
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0163",
+   "customer_id": "C022",
+   "date": "2026-11-16",
+   "due_date": "2026-12-16",
+   "amount": 8175.73,
+   "balance": 8175.73,
+   "status": "open",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 2,
+     "rate": 960
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 5,
+     "rate": 455
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0164",
+   "customer_id": "C022",
+   "date": "2026-09-24",
+   "due_date": "2026-10-24",
+   "amount": 5736.95,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 4,
+     "rate": 455
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0165",
+   "customer_id": "C023",
+   "date": "2026-10-13",
+   "due_date": "2026-11-03",
+   "amount": 29211.54,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 8,
+     "rate": 1150
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 4,
+     "rate": 2150
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 8,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0166",
+   "customer_id": "C023",
+   "date": "2026-09-05",
+   "due_date": "2026-09-26",
+   "amount": 29011.2,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 10,
+     "rate": 960
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 8,
+     "rate": 1150
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 4,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0167",
+   "customer_id": "C023",
+   "date": "2026-09-24",
+   "due_date": "2026-10-15",
+   "amount": 1230.78,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 1,
+     "rate": 420
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 1,
+     "rate": 1250
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0168",
+   "customer_id": "C024",
+   "date": "2026-11-04",
+   "due_date": "2026-12-04",
+   "amount": 20093.31,
+   "balance": 20093.31,
+   "status": "open",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 5,
+     "rate": 1150
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 5,
+     "rate": 1150
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 14,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0169",
+   "customer_id": "C024",
+   "date": "2026-09-12",
+   "due_date": "2026-10-12",
+   "amount": 8808.06,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 2,
+     "rate": 1250
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 6,
+     "rate": 420
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0170",
+   "customer_id": "C024",
+   "date": "2026-11-15",
+   "due_date": "2026-12-15",
+   "amount": 2400.01,
+   "balance": 2400.01,
+   "status": "open",
+   "items": [
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 1,
+     "rate": 455
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 1,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0171",
+   "customer_id": "C025",
+   "date": "2026-09-30",
+   "due_date": "2026-10-30",
+   "amount": 3633.1,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 1,
+     "rate": 1150
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 2,
+     "rate": 420
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0172",
+   "customer_id": "C025",
+   "date": "2026-10-12",
+   "due_date": "2026-11-11",
+   "amount": 21955.51,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 4,
+     "rate": 1580
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 7,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0173",
+   "customer_id": "C025",
+   "date": "2026-12-02",
+   "due_date": "2027-01-01",
+   "amount": 19018.77,
+   "balance": 19018.77,
+   "status": "open",
+   "items": [
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 13,
+     "rate": 455
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 15,
+     "rate": 420
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0174",
+   "customer_id": "C025",
+   "date": "2026-12-03",
+   "due_date": "2027-01-02",
+   "amount": 21390.33,
+   "balance": 21390.33,
+   "status": "open",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 6,
+     "rate": 1150
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 15,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0175",
+   "customer_id": "C026",
+   "date": "2026-11-14",
+   "due_date": "2026-12-05",
+   "amount": 24181.45,
+   "balance": 24181.45,
+   "status": "open",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 7,
+     "rate": 1150
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 6,
+     "rate": 1250
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 17,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0176",
+   "customer_id": "C026",
+   "date": "2026-09-06",
+   "due_date": "2026-09-27",
+   "amount": 5033.08,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 1,
+     "rate": 2150
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 1,
+     "rate": 1250
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 3,
+     "rate": 420
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0177",
+   "customer_id": "C026",
+   "date": "2026-10-28",
+   "due_date": "2026-11-18",
+   "amount": 17285.58,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 12,
+     "rate": 455
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 5,
+     "rate": 1150
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 5,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0178",
+   "customer_id": "C026",
+   "date": "2026-11-02",
+   "due_date": "2026-11-23",
+   "amount": 8797.24,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 2,
+     "rate": 1250
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 2,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0179",
+   "customer_id": "C027",
+   "date": "2026-11-07",
+   "due_date": "2026-11-28",
+   "amount": 3102.25,
+   "balance": 3102.25,
+   "status": "open",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 1,
+     "rate": 1250
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0180",
+   "customer_id": "C027",
+   "date": "2026-10-04",
+   "due_date": "2026-10-25",
+   "amount": 7961.83,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 2,
+     "rate": 1150
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0181",
+   "customer_id": "C027",
+   "date": "2026-11-03",
+   "due_date": "2026-11-24",
+   "amount": 25551.3,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 6,
+     "rate": 1250
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 5,
+     "rate": 1580
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 8,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0182",
+   "customer_id": "C027",
+   "date": "2026-09-06",
+   "due_date": "2026-09-27",
+   "amount": 18968.85,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 5,
+     "rate": 1150
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 5,
+     "rate": 1250
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0183",
+   "customer_id": "C028",
+   "date": "2026-10-03",
+   "due_date": "2026-10-18",
+   "amount": 19964.19,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 6,
+     "rate": 960
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 14,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0184",
+   "customer_id": "C028",
+   "date": "2026-11-01",
+   "due_date": "2026-11-16",
+   "amount": 2947.04,
+   "balance": 2947.04,
+   "status": "open",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 1,
+     "rate": 1250
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 1,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0185",
+   "customer_id": "C028",
+   "date": "2026-11-26",
+   "due_date": "2026-12-11",
+   "amount": 15300.89,
+   "balance": 15300.89,
+   "status": "open",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 4,
+     "rate": 1150
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 5,
+     "rate": 960
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 3,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0186",
+   "customer_id": "C029",
+   "date": "2026-10-30",
+   "due_date": "2026-11-14",
+   "amount": 23294.49,
+   "balance": 23294.49,
+   "status": "open",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 6,
+     "rate": 1150
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 6,
+     "rate": 1150
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 8,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0187",
+   "customer_id": "C029",
+   "date": "2026-09-11",
+   "due_date": "2026-09-26",
+   "amount": 28164.13,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 20,
+     "rate": 455
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 9,
+     "rate": 960
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 5,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0188",
+   "customer_id": "C029",
+   "date": "2026-09-10",
+   "due_date": "2026-09-25",
+   "amount": 24813.05,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 5,
+     "rate": 1580
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 8,
+     "rate": 960
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 19,
+     "rate": 420
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0189",
+   "customer_id": "C030",
+   "date": "2026-09-27",
+   "due_date": "2026-10-27",
+   "amount": 3348.85,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 1,
+     "rate": 1250
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0190",
+   "customer_id": "C030",
+   "date": "2026-10-17",
+   "due_date": "2026-11-16",
+   "amount": 5019.03,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 1,
+     "rate": 1150
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 1,
+     "rate": 1250
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0191",
+   "customer_id": "C031",
+   "date": "2026-10-17",
+   "due_date": "2026-11-07",
+   "amount": 7863.85,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 6,
+     "rate": 420
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 5,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0192",
+   "customer_id": "C031",
+   "date": "2026-09-21",
+   "due_date": "2026-10-12",
+   "amount": 1303.41,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 1,
+     "rate": 420
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0193",
+   "customer_id": "C031",
+   "date": "2026-10-09",
+   "due_date": "2026-10-30",
+   "amount": 22142.86,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 17,
+     "rate": 420
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 3,
+     "rate": 2150
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0194",
+   "customer_id": "C031",
+   "date": "2026-10-11",
+   "due_date": "2026-11-01",
+   "amount": 4682.19,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 1,
+     "rate": 2150
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 3,
+     "rate": 455
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0195",
+   "customer_id": "C032",
+   "date": "2026-10-21",
+   "due_date": "2026-11-11",
+   "amount": 4657.19,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 1,
+     "rate": 1150
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 3,
+     "rate": 455
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0196",
+   "customer_id": "C032",
+   "date": "2026-10-03",
+   "due_date": "2026-10-24",
+   "amount": 11919.99,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 9,
+     "rate": 420
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 3,
+     "rate": 1250
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0197",
+   "customer_id": "C032",
+   "date": "2026-10-17",
+   "due_date": "2026-11-07",
+   "amount": 27851.97,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 9,
+     "rate": 960
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 20,
+     "rate": 455
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 2,
+     "rate": 3900
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0198",
+   "customer_id": "C033",
+   "date": "2026-09-07",
+   "due_date": "2026-09-28",
+   "amount": 25238.67,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 8,
+     "rate": 960
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 3,
+     "rate": 2460
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 7,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0199",
+   "customer_id": "C033",
+   "date": "2026-10-05",
+   "due_date": "2026-10-26",
+   "amount": 13763.73,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 2,
+     "rate": 2150
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 3,
+     "rate": 1150
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0200",
+   "customer_id": "C034",
+   "date": "2026-09-04",
+   "due_date": "2026-10-04",
+   "amount": 24584.51,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 19,
+     "rate": 420
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 7,
+     "rate": 1150
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 7,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0201",
+   "customer_id": "C034",
+   "date": "2026-12-02",
+   "due_date": "2027-01-01",
+   "amount": 3520.61,
+   "balance": 3520.61,
+   "status": "open",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 2,
+     "rate": 420
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0202",
+   "customer_id": "C034",
+   "date": "2026-11-22",
+   "due_date": "2026-12-22",
+   "amount": 26240.99,
+   "balance": 26240.99,
+   "status": "open",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 5,
+     "rate": 1580
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 19,
+     "rate": 455
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 3,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0203",
+   "customer_id": "C035",
+   "date": "2026-10-31",
+   "due_date": "2026-11-15",
+   "amount": 13148.16,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 4,
+     "rate": 960
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 3,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0204",
+   "customer_id": "C035",
+   "date": "2026-12-04",
+   "due_date": "2026-12-19",
+   "amount": 22475.86,
+   "balance": 22475.86,
+   "status": "open",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 7,
+     "rate": 960
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 17,
+     "rate": 420
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 6,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0205",
+   "customer_id": "C036",
+   "date": "2026-11-01",
+   "due_date": "2026-11-22",
+   "amount": 17250.87,
+   "balance": 17250.87,
+   "status": "open",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 13,
+     "rate": 420
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 4,
+     "rate": 1250
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0206",
+   "customer_id": "C036",
+   "date": "2026-11-22",
+   "due_date": "2026-12-13",
+   "amount": 5855.72,
+   "balance": 5855.72,
+   "status": "open",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 1,
+     "rate": 1150
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 1,
+     "rate": 1150
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0207",
+   "customer_id": "C036",
+   "date": "2026-11-10",
+   "due_date": "2026-12-01",
+   "amount": 7536.73,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 1,
+     "rate": 2150
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 5,
+     "rate": 420
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0208",
+   "customer_id": "C037",
+   "date": "2026-11-10",
+   "due_date": "2026-12-10",
+   "amount": 6741.32,
+   "balance": 6741.32,
+   "status": "open",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 1,
+     "rate": 1250
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 1,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0209",
+   "customer_id": "C037",
+   "date": "2026-11-11",
+   "due_date": "2026-12-11",
+   "amount": 3823.52,
+   "balance": 3823.52,
+   "status": "open",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 1,
+     "rate": 1150
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 1,
+     "rate": 2150
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0210",
+   "customer_id": "C038",
+   "date": "2026-09-26",
+   "due_date": "2026-10-11",
+   "amount": 26752.84,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 21,
+     "rate": 420
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 2,
+     "rate": 3900
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 7,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0211",
+   "customer_id": "C038",
+   "date": "2026-12-05",
+   "due_date": "2026-12-20",
+   "amount": 16296.04,
+   "balance": 16296.04,
+   "status": "open",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 12,
+     "rate": 420
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 5,
+     "rate": 960
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 2,
+     "rate": 2150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0212",
+   "customer_id": "C038",
+   "date": "2026-09-08",
+   "due_date": "2026-09-23",
+   "amount": 15546.6,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 2,
+     "rate": 2150
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0213",
+   "customer_id": "C038",
+   "date": "2026-11-27",
+   "due_date": "2026-12-12",
+   "amount": 15697.8,
+   "balance": 15697.8,
+   "status": "open",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 4,
+     "rate": 1150
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 4,
+     "rate": 1250
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 5,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0214",
+   "customer_id": "C039",
+   "date": "2026-10-20",
+   "due_date": "2026-11-10",
+   "amount": 12713.01,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 2,
+     "rate": 1580
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 10,
+     "rate": 420
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 4,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0215",
+   "customer_id": "C039",
+   "date": "2026-09-03",
+   "due_date": "2026-09-24",
+   "amount": 4864.71,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 3,
+     "rate": 420
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 1,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0216",
+   "customer_id": "C040",
+   "date": "2026-09-10",
+   "due_date": "2026-10-10",
+   "amount": 12475.81,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 3,
+     "rate": 1150
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 2,
+     "rate": 1580
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0217",
+   "customer_id": "C040",
+   "date": "2026-10-02",
+   "due_date": "2026-11-01",
+   "amount": 23753.49,
+   "balance": 0.0,
+   "status": "paid",
+   "items": [
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 6,
+     "rate": 1150
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 3,
+     "rate": 2460
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 6,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0298",
+   "customer_id": "C009",
+   "date": "2026-09-03",
+   "due_date": "2026-10-03",
+   "amount": 38420.0,
+   "balance": 23420.0,
+   "status": "partial",
+   "items": [
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 30,
+     "rate": 420
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 13,
+     "rate": 960
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 11,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0356",
+   "customer_id": "C009",
+   "date": "2026-10-30",
+   "due_date": "2026-11-29",
+   "amount": 41880.0,
+   "balance": 41880.0,
+   "status": "open",
+   "items": [
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 3,
+     "rate": 3900
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 30,
+     "rate": 455
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 12,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0377",
+   "customer_id": "C008",
+   "date": "2026-11-24",
+   "due_date": "2026-12-09",
+   "amount": 7500.0,
+   "balance": 7500.0,
+   "status": "open",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 2,
+     "rate": 1150
+    },
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 2,
+     "rate": 1250
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 1,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0398",
+   "customer_id": "C006",
+   "date": "2026-11-20",
+   "due_date": "2026-12-11",
+   "amount": 14260.0,
+   "balance": 14260.0,
+   "status": "open",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 3,
+     "rate": 1250
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 4,
+     "rate": 1150
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 10,
+     "rate": 455
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0402",
+   "customer_id": "C005",
+   "date": "2026-10-28",
+   "due_date": "2026-11-27",
+   "amount": 8450.0,
+   "balance": 8450.0,
+   "status": "open",
+   "items": [
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 6,
+     "rate": 455
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 2,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0415",
+   "customer_id": "C003",
+   "date": "2026-11-21",
+   "due_date": "2026-12-12",
+   "amount": 4850.0,
+   "balance": 4850.0,
+   "status": "open",
+   "items": [
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 1,
+     "rate": 2460
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 1,
+     "rate": 960
+    },
+    {
+     "sku": "TEA1K",
+     "name": "Kannan Devan Tea 1kg",
+     "qty": 3,
+     "rate": 420
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0421",
+   "customer_id": "C001",
+   "date": "2026-11-22",
+   "due_date": "2026-12-13",
+   "amount": 18640.5,
+   "balance": 18640.5,
+   "status": "open",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 6,
+     "rate": 960
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 5,
+     "rate": 1150
+    },
+    {
+     "sku": "MAGGI",
+     "name": "Maggi 70g x96 carton",
+     "qty": 5,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0429",
+   "customer_id": "C003",
+   "date": "2026-11-25",
+   "due_date": "2026-12-16",
+   "amount": 4850.0,
+   "balance": 4850.0,
+   "status": "open",
+   "items": [
+    {
+     "sku": "RICE25",
+     "name": "Matta Rice 25kg",
+     "qty": 1,
+     "rate": 1250
+    },
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 1,
+     "rate": 1150
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0433",
+   "customer_id": "C005",
+   "date": "2026-11-26",
+   "due_date": "2026-12-26",
+   "amount": 11550.0,
+   "balance": 11550.0,
+   "status": "open",
+   "items": [
+    {
+     "sku": "DAL",
+     "name": "Toor Dal 30kg",
+     "qty": 1,
+     "rate": 3900
+    },
+    {
+     "sku": "ATTA10",
+     "name": "Aashirvaad Atta 10kg",
+     "qty": 8,
+     "rate": 455
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 4,
+     "rate": 960
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0441",
+   "customer_id": "C009",
+   "date": "2026-11-28",
+   "due_date": "2026-12-28",
+   "amount": 22350.0,
+   "balance": 22350.0,
+   "status": "open",
+   "items": [
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 6,
+     "rate": 1150
+    },
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 7,
+     "rate": 960
+    },
+    {
+     "sku": "SOAP",
+     "name": "Lifebuoy 125g x48",
+     "qty": 4,
+     "rate": 1580
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0218",
+   "customer_id": "C028",
+   "date": "2026-09-05",
+   "due_date": "2026-09-20",
+   "amount": 21301.51,
+   "balance": 21301.51,
+   "status": "open",
+   "items": [
+    {
+     "sku": "SUGAR",
+     "name": "Sugar 50kg",
+     "qty": 3,
+     "rate": 2150
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 6,
+     "rate": 1150
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    }
+   ]
+  },
+  {
+   "id": "MFD/26-27/0219",
+   "customer_id": "C029",
+   "date": "2026-09-05",
+   "due_date": "2026-09-20",
+   "amount": 16604.76,
+   "balance": 16604.76,
+   "status": "open",
+   "items": [
+    {
+     "sku": "PGLUC",
+     "name": "Parle-G 800g x12",
+     "qty": 5,
+     "rate": 960
+    },
+    {
+     "sku": "OIL1L",
+     "name": "Coconut Oil 1L x12",
+     "qty": 2,
+     "rate": 2460
+    },
+    {
+     "sku": "BRITB",
+     "name": "Britannia Good Day x48",
+     "qty": 4,
+     "rate": 1150
+    }
+   ]
+  }
+ ],
+ "payments": [
+  {
+   "id": "P0001",
+   "customer_id": "C001",
+   "date": "2026-12-03",
+   "amount": 1934.43,
+   "mode": "UPI",
+   "ref": "370083752908",
+   "applied_to": [
+    "MFD/26-27/0101"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0002",
+   "customer_id": "C001",
+   "date": "2026-12-03",
+   "amount": 8465.02,
+   "mode": "CHEQUE",
+   "ref": "702303742741",
+   "applied_to": [
+    "MFD/26-27/0102"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0003",
+   "customer_id": "C001",
+   "date": "2026-10-07",
+   "amount": 4522.18,
+   "mode": "UPI",
+   "ref": "555097372773",
+   "applied_to": [
+    "MFD/26-27/0103"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0004",
+   "customer_id": "C002",
+   "date": "2026-11-08",
+   "amount": 3673.48,
+   "mode": "CASH",
+   "ref": "161449805770",
+   "applied_to": [
+    "MFD/26-27/0104"
+   ],
+   "days_late": 14
+  },
+  {
+   "id": "P0005",
+   "customer_id": "C002",
+   "date": "2026-11-16",
+   "amount": 25071.03,
+   "mode": "UPI",
+   "ref": "811566401488",
+   "applied_to": [
+    "MFD/26-27/0105"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0006",
+   "customer_id": "C002",
+   "date": "2026-10-17",
+   "amount": 28588.38,
+   "mode": "UPI",
+   "ref": "350213009806",
+   "applied_to": [
+    "MFD/26-27/0106"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0007",
+   "customer_id": "C003",
+   "date": "2026-12-03",
+   "amount": 27527.4,
+   "mode": "NEFT",
+   "ref": "507700461323",
+   "applied_to": [
+    "MFD/26-27/0107"
+   ],
+   "days_late": 3
+  },
+  {
+   "id": "P0008",
+   "customer_id": "C003",
+   "date": "2026-12-03",
+   "amount": 25548.89,
+   "mode": "NEFT",
+   "ref": "864650626009",
+   "applied_to": [
+    "MFD/26-27/0108"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0009",
+   "customer_id": "C003",
+   "date": "2026-11-08",
+   "amount": 23431.81,
+   "mode": "CASH",
+   "ref": "496943269121",
+   "applied_to": [
+    "MFD/26-27/0109"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0010",
+   "customer_id": "C003",
+   "date": "2026-12-03",
+   "amount": 7623.6,
+   "mode": "NEFT",
+   "ref": "105145712893",
+   "applied_to": [
+    "MFD/26-27/0110"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0011",
+   "customer_id": "C004",
+   "date": "2026-10-23",
+   "amount": 6957.64,
+   "mode": "CASH",
+   "ref": "657680671595",
+   "applied_to": [
+    "MFD/26-27/0111"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0012",
+   "customer_id": "C004",
+   "date": "2026-09-25",
+   "amount": 23955.29,
+   "mode": "UPI",
+   "ref": "440163187119",
+   "applied_to": [
+    "MFD/26-27/0112"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0013",
+   "customer_id": "C004",
+   "date": "2026-11-07",
+   "amount": 3519.5,
+   "mode": "NEFT",
+   "ref": "388713898465",
+   "applied_to": [
+    "MFD/26-27/0114"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0014",
+   "customer_id": "C005",
+   "date": "2026-11-15",
+   "amount": 7085.95,
+   "mode": "UPI",
+   "ref": "786988294896",
+   "applied_to": [
+    "MFD/26-27/0115"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0015",
+   "customer_id": "C005",
+   "date": "2026-12-03",
+   "amount": 11107.4,
+   "mode": "CHEQUE",
+   "ref": "633535114578",
+   "applied_to": [
+    "MFD/26-27/0116"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0016",
+   "customer_id": "C006",
+   "date": "2026-10-22",
+   "amount": 14967.34,
+   "mode": "CASH",
+   "ref": "261468445814",
+   "applied_to": [
+    "MFD/26-27/0117"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0017",
+   "customer_id": "C006",
+   "date": "2026-10-08",
+   "amount": 24263.72,
+   "mode": "UPI",
+   "ref": "126684413116",
+   "applied_to": [
+    "MFD/26-27/0118"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0018",
+   "customer_id": "C006",
+   "date": "2026-12-03",
+   "amount": 28467.75,
+   "mode": "UPI",
+   "ref": "157618639555",
+   "applied_to": [
+    "MFD/26-27/0119"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0019",
+   "customer_id": "C006",
+   "date": "2026-10-09",
+   "amount": 5553.14,
+   "mode": "UPI",
+   "ref": "530287453810",
+   "applied_to": [
+    "MFD/26-27/0120"
+   ],
+   "days_late": 14
+  },
+  {
+   "id": "P0020",
+   "customer_id": "C007",
+   "date": "2026-11-19",
+   "amount": 5690.28,
+   "mode": "CASH",
+   "ref": "447392346516",
+   "applied_to": [
+    "MFD/26-27/0121"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0021",
+   "customer_id": "C007",
+   "date": "2026-10-16",
+   "amount": 24221.48,
+   "mode": "UPI",
+   "ref": "190183703839",
+   "applied_to": [
+    "MFD/26-27/0122"
+   ],
+   "days_late": 14
+  },
+  {
+   "id": "P0022",
+   "customer_id": "C007",
+   "date": "2026-11-25",
+   "amount": 29612.62,
+   "mode": "UPI",
+   "ref": "302682442424",
+   "applied_to": [
+    "MFD/26-27/0123"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0023",
+   "customer_id": "C007",
+   "date": "2026-11-16",
+   "amount": 7328.06,
+   "mode": "CHEQUE",
+   "ref": "614306478560",
+   "applied_to": [
+    "MFD/26-27/0124"
+   ],
+   "days_late": 14
+  },
+  {
+   "id": "P0024",
+   "customer_id": "C008",
+   "date": "2026-11-24",
+   "amount": 13267.56,
+   "mode": "UPI",
+   "ref": "897422654277",
+   "applied_to": [
+    "MFD/26-27/0125"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0025",
+   "customer_id": "C008",
+   "date": "2026-11-18",
+   "amount": 20279.28,
+   "mode": "UPI",
+   "ref": "465007722115",
+   "applied_to": [
+    "MFD/26-27/0126"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0026",
+   "customer_id": "C008",
+   "date": "2026-11-28",
+   "amount": 5572.89,
+   "mode": "UPI",
+   "ref": "100467969499",
+   "applied_to": [
+    "MFD/26-27/0127"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0027",
+   "customer_id": "C009",
+   "date": "2026-12-03",
+   "amount": 1313.26,
+   "mode": "UPI",
+   "ref": "482598963659",
+   "applied_to": [
+    "MFD/26-27/0128"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0028",
+   "customer_id": "C009",
+   "date": "2026-12-03",
+   "amount": 19030.12,
+   "mode": "UPI",
+   "ref": "330892309201",
+   "applied_to": [
+    "MFD/26-27/0129"
+   ],
+   "days_late": 3
+  },
+  {
+   "id": "P0029",
+   "customer_id": "C010",
+   "date": "2026-10-15",
+   "amount": 15822.16,
+   "mode": "NEFT",
+   "ref": "151916535023",
+   "applied_to": [
+    "MFD/26-27/0132"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0030",
+   "customer_id": "C011",
+   "date": "2026-11-16",
+   "amount": 18840.8,
+   "mode": "NEFT",
+   "ref": "508862486209",
+   "applied_to": [
+    "MFD/26-27/0133"
+   ],
+   "days_late": 14
+  },
+  {
+   "id": "P0031",
+   "customer_id": "C011",
+   "date": "2026-11-30",
+   "amount": 28315.23,
+   "mode": "UPI",
+   "ref": "500820560923",
+   "applied_to": [
+    "MFD/26-27/0135"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0032",
+   "customer_id": "C012",
+   "date": "2026-10-23",
+   "amount": 13199.15,
+   "mode": "NEFT",
+   "ref": "791619795100",
+   "applied_to": [
+    "MFD/26-27/0136"
+   ],
+   "days_late": 14
+  },
+  {
+   "id": "P0033",
+   "customer_id": "C012",
+   "date": "2026-10-06",
+   "amount": 20529.28,
+   "mode": "UPI",
+   "ref": "790681527156",
+   "applied_to": [
+    "MFD/26-27/0137"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0034",
+   "customer_id": "C013",
+   "date": "2026-10-24",
+   "amount": 26625.59,
+   "mode": "NEFT",
+   "ref": "606955839386",
+   "applied_to": [
+    "MFD/26-27/0139"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0035",
+   "customer_id": "C013",
+   "date": "2026-11-11",
+   "amount": 26686.07,
+   "mode": "UPI",
+   "ref": "311557272634",
+   "applied_to": [
+    "MFD/26-27/0140"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0036",
+   "customer_id": "C014",
+   "date": "2026-11-30",
+   "amount": 29829.29,
+   "mode": "UPI",
+   "ref": "769579181433",
+   "applied_to": [
+    "MFD/26-27/0141"
+   ],
+   "days_late": 14
+  },
+  {
+   "id": "P0037",
+   "customer_id": "C014",
+   "date": "2026-10-19",
+   "amount": 11470.51,
+   "mode": "UPI",
+   "ref": "466241802743",
+   "applied_to": [
+    "MFD/26-27/0142"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0038",
+   "customer_id": "C014",
+   "date": "2026-11-13",
+   "amount": 17156.65,
+   "mode": "UPI",
+   "ref": "921464775743",
+   "applied_to": [
+    "MFD/26-27/0143"
+   ],
+   "days_late": 9
+  },
+  {
+   "id": "P0039",
+   "customer_id": "C014",
+   "date": "2026-11-17",
+   "amount": 16102.1,
+   "mode": "CASH",
+   "ref": "427601337750",
+   "applied_to": [
+    "MFD/26-27/0144"
+   ],
+   "days_late": 14
+  },
+  {
+   "id": "P0040",
+   "customer_id": "C015",
+   "date": "2026-10-30",
+   "amount": 29184.84,
+   "mode": "CASH",
+   "ref": "756080531206",
+   "applied_to": [
+    "MFD/26-27/0145"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0041",
+   "customer_id": "C015",
+   "date": "2026-11-18",
+   "amount": 2340.14,
+   "mode": "UPI",
+   "ref": "216968564931",
+   "applied_to": [
+    "MFD/26-27/0146"
+   ],
+   "days_late": 14
+  },
+  {
+   "id": "P0042",
+   "customer_id": "C016",
+   "date": "2026-10-02",
+   "amount": 9236.99,
+   "mode": "NEFT",
+   "ref": "378270067224",
+   "applied_to": [
+    "MFD/26-27/0149"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0043",
+   "customer_id": "C017",
+   "date": "2026-10-08",
+   "amount": 19471.86,
+   "mode": "NEFT",
+   "ref": "299701121294",
+   "applied_to": [
+    "MFD/26-27/0150"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0044",
+   "customer_id": "C017",
+   "date": "2026-10-09",
+   "amount": 8816.19,
+   "mode": "CASH",
+   "ref": "949081146850",
+   "applied_to": [
+    "MFD/26-27/0151"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0045",
+   "customer_id": "C017",
+   "date": "2026-11-13",
+   "amount": 29836.01,
+   "mode": "CHEQUE",
+   "ref": "457496509940",
+   "applied_to": [
+    "MFD/26-27/0152"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0046",
+   "customer_id": "C018",
+   "date": "2026-11-30",
+   "amount": 21634.66,
+   "mode": "NEFT",
+   "ref": "960547629362",
+   "applied_to": [
+    "MFD/26-27/0153"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0047",
+   "customer_id": "C018",
+   "date": "2026-10-07",
+   "amount": 6417.0,
+   "mode": "UPI",
+   "ref": "316946893214",
+   "applied_to": [
+    "MFD/26-27/0154"
+   ],
+   "days_late": 9
+  },
+  {
+   "id": "P0048",
+   "customer_id": "C019",
+   "date": "2026-11-23",
+   "amount": 15602.55,
+   "mode": "UPI",
+   "ref": "547738776477",
+   "applied_to": [
+    "MFD/26-27/0155"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0049",
+   "customer_id": "C019",
+   "date": "2026-09-24",
+   "amount": 29841.57,
+   "mode": "CASH",
+   "ref": "628426420964",
+   "applied_to": [
+    "MFD/26-27/0156"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0050",
+   "customer_id": "C021",
+   "date": "2026-10-03",
+   "amount": 25305.26,
+   "mode": "UPI",
+   "ref": "181552082381",
+   "applied_to": [
+    "MFD/26-27/0161"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0051",
+   "customer_id": "C022",
+   "date": "2026-10-23",
+   "amount": 2795.55,
+   "mode": "CHEQUE",
+   "ref": "327994398715",
+   "applied_to": [
+    "MFD/26-27/0162"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0052",
+   "customer_id": "C022",
+   "date": "2026-10-29",
+   "amount": 5736.95,
+   "mode": "NEFT",
+   "ref": "881634364284",
+   "applied_to": [
+    "MFD/26-27/0164"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0053",
+   "customer_id": "C023",
+   "date": "2026-11-08",
+   "amount": 29211.54,
+   "mode": "UPI",
+   "ref": "247034753533",
+   "applied_to": [
+    "MFD/26-27/0165"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0054",
+   "customer_id": "C023",
+   "date": "2026-10-01",
+   "amount": 29011.2,
+   "mode": "NEFT",
+   "ref": "360593312241",
+   "applied_to": [
+    "MFD/26-27/0166"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0055",
+   "customer_id": "C023",
+   "date": "2026-10-29",
+   "amount": 1230.78,
+   "mode": "CHEQUE",
+   "ref": "954041306381",
+   "applied_to": [
+    "MFD/26-27/0167"
+   ],
+   "days_late": 14
+  },
+  {
+   "id": "P0056",
+   "customer_id": "C024",
+   "date": "2026-10-12",
+   "amount": 8808.06,
+   "mode": "UPI",
+   "ref": "406204462739",
+   "applied_to": [
+    "MFD/26-27/0169"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0057",
+   "customer_id": "C025",
+   "date": "2026-11-01",
+   "amount": 3633.1,
+   "mode": "UPI",
+   "ref": "908545016022",
+   "applied_to": [
+    "MFD/26-27/0171"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0058",
+   "customer_id": "C025",
+   "date": "2026-11-13",
+   "amount": 21955.51,
+   "mode": "UPI",
+   "ref": "372470138685",
+   "applied_to": [
+    "MFD/26-27/0172"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0059",
+   "customer_id": "C026",
+   "date": "2026-09-27",
+   "amount": 5033.08,
+   "mode": "UPI",
+   "ref": "308642127159",
+   "applied_to": [
+    "MFD/26-27/0176"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0060",
+   "customer_id": "C026",
+   "date": "2026-11-20",
+   "amount": 17285.58,
+   "mode": "UPI",
+   "ref": "376579012916",
+   "applied_to": [
+    "MFD/26-27/0177"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0061",
+   "customer_id": "C026",
+   "date": "2026-11-23",
+   "amount": 8797.24,
+   "mode": "CHEQUE",
+   "ref": "355663549337",
+   "applied_to": [
+    "MFD/26-27/0178"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0062",
+   "customer_id": "C027",
+   "date": "2026-10-25",
+   "amount": 7961.83,
+   "mode": "CASH",
+   "ref": "211828162882",
+   "applied_to": [
+    "MFD/26-27/0180"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0063",
+   "customer_id": "C027",
+   "date": "2026-11-24",
+   "amount": 25551.3,
+   "mode": "NEFT",
+   "ref": "144555459413",
+   "applied_to": [
+    "MFD/26-27/0181"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0064",
+   "customer_id": "C027",
+   "date": "2026-09-29",
+   "amount": 18968.85,
+   "mode": "UPI",
+   "ref": "152051639094",
+   "applied_to": [
+    "MFD/26-27/0182"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0065",
+   "customer_id": "C028",
+   "date": "2026-11-27",
+   "amount": 19964.19,
+   "mode": "CHEQUE",
+   "ref": "312958195649",
+   "applied_to": [
+    "MFD/26-27/0183"
+   ],
+   "days_late": 40
+  },
+  {
+   "id": "P0066",
+   "customer_id": "C029",
+   "date": "2026-11-03",
+   "amount": 28164.13,
+   "mode": "NEFT",
+   "ref": "386057888025",
+   "applied_to": [
+    "MFD/26-27/0187"
+   ],
+   "days_late": 38
+  },
+  {
+   "id": "P0067",
+   "customer_id": "C029",
+   "date": "2026-11-02",
+   "amount": 24813.05,
+   "mode": "UPI",
+   "ref": "800533991158",
+   "applied_to": [
+    "MFD/26-27/0188"
+   ],
+   "days_late": 38
+  },
+  {
+   "id": "P0068",
+   "customer_id": "C030",
+   "date": "2026-11-05",
+   "amount": 3348.85,
+   "mode": "CASH",
+   "ref": "484914745646",
+   "applied_to": [
+    "MFD/26-27/0189"
+   ],
+   "days_late": 9
+  },
+  {
+   "id": "P0069",
+   "customer_id": "C030",
+   "date": "2026-11-16",
+   "amount": 5019.03,
+   "mode": "UPI",
+   "ref": "475245745942",
+   "applied_to": [
+    "MFD/26-27/0190"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0070",
+   "customer_id": "C031",
+   "date": "2026-11-07",
+   "amount": 7863.85,
+   "mode": "UPI",
+   "ref": "139749551558",
+   "applied_to": [
+    "MFD/26-27/0191"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0071",
+   "customer_id": "C031",
+   "date": "2026-10-21",
+   "amount": 1303.41,
+   "mode": "CASH",
+   "ref": "994226973404",
+   "applied_to": [
+    "MFD/26-27/0192"
+   ],
+   "days_late": 9
+  },
+  {
+   "id": "P0072",
+   "customer_id": "C031",
+   "date": "2026-10-30",
+   "amount": 22142.86,
+   "mode": "UPI",
+   "ref": "844785961898",
+   "applied_to": [
+    "MFD/26-27/0193"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0073",
+   "customer_id": "C031",
+   "date": "2026-11-03",
+   "amount": 4682.19,
+   "mode": "UPI",
+   "ref": "441969650322",
+   "applied_to": [
+    "MFD/26-27/0194"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0074",
+   "customer_id": "C032",
+   "date": "2026-11-11",
+   "amount": 4657.19,
+   "mode": "UPI",
+   "ref": "972013509040",
+   "applied_to": [
+    "MFD/26-27/0195"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0075",
+   "customer_id": "C032",
+   "date": "2026-10-29",
+   "amount": 11919.99,
+   "mode": "CHEQUE",
+   "ref": "170796123635",
+   "applied_to": [
+    "MFD/26-27/0196"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0076",
+   "customer_id": "C032",
+   "date": "2026-11-12",
+   "amount": 27851.97,
+   "mode": "UPI",
+   "ref": "537209820308",
+   "applied_to": [
+    "MFD/26-27/0197"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0077",
+   "customer_id": "C033",
+   "date": "2026-10-12",
+   "amount": 25238.67,
+   "mode": "CHEQUE",
+   "ref": "800743465729",
+   "applied_to": [
+    "MFD/26-27/0198"
+   ],
+   "days_late": 14
+  },
+  {
+   "id": "P0078",
+   "customer_id": "C033",
+   "date": "2026-11-04",
+   "amount": 13763.73,
+   "mode": "UPI",
+   "ref": "278898523400",
+   "applied_to": [
+    "MFD/26-27/0199"
+   ],
+   "days_late": 9
+  },
+  {
+   "id": "P0079",
+   "customer_id": "C034",
+   "date": "2026-10-09",
+   "amount": 24584.51,
+   "mode": "CASH",
+   "ref": "547841251628",
+   "applied_to": [
+    "MFD/26-27/0200"
+   ],
+   "days_late": 5
+  },
+  {
+   "id": "P0080",
+   "customer_id": "C035",
+   "date": "2026-11-17",
+   "amount": 13148.16,
+   "mode": "NEFT",
+   "ref": "159928489758",
+   "applied_to": [
+    "MFD/26-27/0203"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0081",
+   "customer_id": "C036",
+   "date": "2026-12-03",
+   "amount": 7536.73,
+   "mode": "NEFT",
+   "ref": "118968488499",
+   "applied_to": [
+    "MFD/26-27/0207"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0082",
+   "customer_id": "C038",
+   "date": "2026-10-11",
+   "amount": 26752.84,
+   "mode": "NEFT",
+   "ref": "545508503838",
+   "applied_to": [
+    "MFD/26-27/0210"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0083",
+   "customer_id": "C038",
+   "date": "2026-09-23",
+   "amount": 15546.6,
+   "mode": "NEFT",
+   "ref": "275671165720",
+   "applied_to": [
+    "MFD/26-27/0212"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0084",
+   "customer_id": "C039",
+   "date": "2026-11-10",
+   "amount": 12713.01,
+   "mode": "UPI",
+   "ref": "733104884163",
+   "applied_to": [
+    "MFD/26-27/0214"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0085",
+   "customer_id": "C039",
+   "date": "2026-09-26",
+   "amount": 4864.71,
+   "mode": "NEFT",
+   "ref": "279413902895",
+   "applied_to": [
+    "MFD/26-27/0215"
+   ],
+   "days_late": 2
+  },
+  {
+   "id": "P0086",
+   "customer_id": "C040",
+   "date": "2026-10-10",
+   "amount": 12475.81,
+   "mode": "UPI",
+   "ref": "705812418798",
+   "applied_to": [
+    "MFD/26-27/0216"
+   ],
+   "days_late": 0
+  },
+  {
+   "id": "P0087",
+   "customer_id": "C040",
+   "date": "2026-11-01",
+   "amount": 23753.49,
+   "mode": "CASH",
+   "ref": "196193176273",
+   "applied_to": [
+    "MFD/26-27/0217"
+   ],
+   "days_late": 0
+  }
+ ]
+}

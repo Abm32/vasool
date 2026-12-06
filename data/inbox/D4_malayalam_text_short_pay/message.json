@@ -1,0 +1,14 @@
+{
+ "case_id": "D4_malayalam_text_short_pay",
+ "channel": "whatsapp",
+ "from_phone": "+91 9728720317",
+ "from_name_as_saved": "KPM Kuttippuram",
+ "received_at": "2026-12-06T12:55:00",
+ "text": "ബിൽ നമ്പർ 0398 ന്റെ പൈസ ഇട്ടിട്ടുണ്ട്. 500 രൂപ കുറച്ചിട്ടുണ്ട്, കഴിഞ്ഞ ലോഡിലെ ബിസ്കറ്റ് പെട്ടി പൊട്ടിയിരുന്നു.",
+ "attachments": [
+  {
+   "type": "image",
+   "path": "upi_receipt.png"
+  }
+ ]
+}

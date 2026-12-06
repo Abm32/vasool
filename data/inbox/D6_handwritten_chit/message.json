@@ -1,0 +1,14 @@
+{
+ "case_id": "D6_handwritten_chit",
+ "channel": "whatsapp",
+ "from_phone": "+91 9447001234",
+ "from_name_as_saved": "Sajeer (salesman)",
+ "received_at": "2026-12-05T19:02:00",
+ "text": "Thaj cash collection",
+ "attachments": [
+  {
+   "type": "image",
+   "path": "collection_slip.png"
+  }
+ ]
+}

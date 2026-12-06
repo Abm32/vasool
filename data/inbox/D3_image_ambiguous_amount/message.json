@@ -1,0 +1,14 @@
+{
+ "case_id": "D3_image_ambiguous_amount",
+ "channel": "whatsapp",
+ "from_phone": "+91 9192285142",
+ "from_name_as_saved": "Fathima Bakery Rasheed",
+ "received_at": "2026-12-06T11:40:00",
+ "text": "payment done",
+ "attachments": [
+  {
+   "type": "image",
+   "path": "upi_receipt.png"
+  }
+ ]
+}

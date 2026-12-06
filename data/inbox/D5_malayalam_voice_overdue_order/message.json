@@ -1,0 +1,14 @@
+{
+ "case_id": "D5_malayalam_voice_overdue_order",
+ "channel": "whatsapp",
+ "from_phone": "+91 9976309003",
+ "from_name_as_saved": "Ponnus Shaji",
+ "received_at": "2026-12-06T16:20:00",
+ "text": null,
+ "attachments": [
+  {
+   "type": "audio",
+   "path": "voice_ponnus.mp3"
+  }
+ ]
+}

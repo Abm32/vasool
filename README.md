@@ -21,7 +21,7 @@ Indian SMEs take 73 days on average to pay invoices, though 82.6% of invoices ca
 | D2 | Voice note | Hindi | Transcribes, books ₹12,000 oldest-first, records the promise to pay ₹8,000 by Saturday, replies in Hindi |
 | D3 | Payment screenshot | English | ₹4,850 equals two open bills and no bill number: **asks which one** instead of guessing |
 | D4 | Text + screenshot | Malayalam | Customer short-paid ₹500 for damaged biscuits: allocation proposed, **deduction waits for approval** |
-| D5 | Voice note | Malayalam | Pays ₹5,000 and orders 30 bags of atta, but has a bill 60+ days overdue: **order held by rule**, polite Malayalam reply |
+| D5 | Voice note | Malayalam | Pays ₹5,000 and orders 30 bags of atta, but has a bill 64 days overdue: **order held by rule**, polite Malayalam reply |
 | D6 | Photo of handwritten cash slip | English + Malayalam | Reads the slip, books cash against bill 0377 |
 | D7 | Text from an unknown number | English | No customer matches: **says so** and asks who is paying |
 

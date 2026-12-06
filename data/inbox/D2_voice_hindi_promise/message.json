@@ -1,0 +1,14 @@
+{
+ "case_id": "D2_voice_hindi_promise",
+ "channel": "whatsapp",
+ "from_phone": "+91 9232931336",
+ "from_name_as_saved": "Raju Kondotty",
+ "received_at": "2026-12-06T10:12:00",
+ "text": null,
+ "attachments": [
+  {
+   "type": "audio",
+   "path": "voice_raju.mp3"
+  }
+ ]
+}
