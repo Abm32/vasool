@@ -23,13 +23,18 @@
  "payer_match": {
   "status": "matched",
   "customer_id": "C009",
-  "confidence": 0.9976,
-  "margin": 12.69,
+  "confidence": 0.9961,
+  "margin": 11.04,
   "candidates": [
    {
     "customer_id": "C009",
     "name": "Ponnus Supermarket",
-    "score": 0.998
+    "score": 0.996
+   },
+   {
+    "customer_id": "C030",
+    "name": "City Mart",
+    "score": 0.004
    },
    {
     "customer_id": "C024",
@@ -37,13 +42,8 @@
     "score": 0.001
    },
    {
-    "customer_id": "C010",
-    "name": "Al Ameen Hypermarket",
-    "score": 0.001
-   },
-   {
-    "customer_id": "C020",
-    "name": "Safa Supermarket",
+    "customer_id": "C021",
+    "name": "Annapoorna Stores",
     "score": 0.001
    }
   ],
@@ -111,9 +111,9 @@
  "decision": {
   "action": "hold_by_rule",
   "reasons": [
-   "The sender and registered phone both match C009.",
-   "No bill was named; ₹5,000 was allocated to the oldest bill, MFD/26-27/0298, leaving ₹18,420 on that bill.",
-   "The order remains on hold because that bill is 64 days overdue, beyond the 60-day limit."
+   "Payer and registered phone both match Ponnus Supermarket (C009).",
+   "No bill was specified; ₹5,000 was allocated to the oldest bill, MFD/26-27/0298, leaving ₹18,420 on it.",
+   "Order held: the oldest bill remains 64 days overdue, beyond the 60-day limit."
   ],
   "promise_to_pay": null,
   "order_request": "30 sacks of atta and 10 cartons of Maggi for delivery on 2026-12-07"
@@ -139,8 +139,8 @@
  "reply": {
   "to": "+91 9976309003",
   "language": "ml",
-  "text": "നന്ദി, ഷാജി ചേട്ടാ. ഗൂഗിൾ പേ വഴി അയച്ച ₹5,000 ബിൽ MFD/26-27/0298-ൽ വരവ് വെച്ചു. ആ ബില്ലിൽ ഇനി ₹18,420 ബാക്കിയുണ്ട്. ബിൽ അടയ്ക്കേണ്ട തീയതി കഴിഞ്ഞ് 64 ദിവസമായതിനാൽ നാളത്തേക്ക് ചോദിച്ച 30 ചാക്ക് ആട്ടയും 10 കാർട്ടൺ മാഗിയും ഇപ്പോൾ കടമായി അയയ്ക്കാനാവില്ല. തുടർനടപടി അക്കൗണ്ട്സ് ടീം അറിയിക്കും.",
-  "english": "Thank you, Shaji. The ₹5,000 sent via Google Pay has been credited to bill MFD/26-27/0298. That bill has ₹18,420 remaining. Since it is 64 days past due, we cannot currently send the 30 sacks of atta and 10 cartons of Maggi requested for tomorrow on credit. The accounts team will let you know the next step.",
+  "text": "നന്ദി, ഷാജി! ഗൂഗിൾ പേ വഴി അയച്ച ₹5,000 ബിൽ MFD/26-27/0298-ൽ വരവ് വെച്ചു. ആ ബില്ലിൽ ഇനി ₹18,420 ബാക്കിയുണ്ട്. ബിൽ അടയ്ക്കേണ്ട തീയതി കഴിഞ്ഞിട്ട് 64 ദിവസമായി; അനുവദിച്ച പരിധി 60 ദിവസമാണ്. അതിനാൽ നാളത്തേക്ക് ആവശ്യപ്പെട്ട 30 ചാക്ക് ആട്ടയും 10 കാർട്ടൺ മാഗിയും ഇപ്പോൾ കടമായി അയയ്ക്കാനാവില്ല. തുടർനടപടി അക്കൗണ്ട്സ് ടീം അറിയിക്കും.",
+  "english": "Thank you, Shaji! The ₹5,000 sent via Google Pay has been credited to bill MFD/26-27/0298. That bill has ₹18,420 remaining. It is 64 days past due; the allowed limit is 60 days. So we cannot currently send the 30 sacks of atta and 10 cartons of Maggi requested for tomorrow on credit. The accounts team will let you know the next step.",
   "question": null,
   "guard": {
    "model": "Qwen/Qwen3Guard-Gen-4B",
@@ -157,57 +157,50 @@
   }
  ],
  "llm": "gpt-6.2-astra",
- "generated_at": "2026-12-07T01:17:01",
+ "generated_at": "2026-12-07T01:20:17",
  "sie_calls": [
   {
    "op": "transcribe",
    "model": "openai/whisper-large-v3-turbo",
-   "ms": 5368,
+   "ms": 4985,
    "ok": true,
    "summary": "നമസകാരം പോന്നൂ സൂപരമാരകടില് നിന്ന ശാജിയാന് ഇന്ന അയായായിരം രൂബ ഗൂഗള പേചെയതിടുണ് നാലേ മുപത് ചാക ആടെയും പത്ത് കാര്ടന മാഗിയും ആയകണ്"
   },
   {
    "op": "decide",
    "model": "fastino/GLiNER2.5-Decide",
-   "ms": 395,
+   "ms": 385,
    "ok": true,
    "summary": "{'payment_proof': 0.1718155390148046, 'promise_to_pay': 0.10031703452013473, 'deduction_or_dispute': 0.16734445052910898, 'new_order': 0.10…"
   },
   {
    "op": "fields",
    "model": "fastino/gliner2-large-v1",
-   "ms": 464,
-   "ok": false,
-   "summary": "The model ran, but the response could not be returned because of an internal error. You can retry the request."
-  },
-  {
-   "op": "fields",
-   "model": "fastino/gliner2-large-v1",
-   "ms": 509,
-   "ok": false,
-   "summary": "The model ran, but the response could not be returned because of an internal error. You can retry the request."
+   "ms": 465,
+   "ok": true,
+   "summary": "no fields found"
   },
   {
    "op": "embed",
    "model": "Qwen/Qwen3-Embedding-4B",
-   "ms": 393,
+   "ms": 410,
    "ok": true,
    "summary": "1 vectors"
   },
   {
    "op": "rerank",
    "model": "Qwen/Qwen3-Reranker-4B",
-   "ms": 399,
+   "ms": 414,
    "ok": true,
-   "summary": "C009=1.00, C024=0.00, C010=0.00"
+   "summary": "C009=1.00, C030=0.00, C024=0.00"
   },
   {
    "op": "guard",
    "model": "Qwen/Qwen3Guard-Gen-4B",
-   "ms": 1170,
+   "ms": 1180,
    "ok": true,
    "summary": "Safety: Safe Categories: None"
   }
  ],
- "seconds": 28.4
+ "seconds": 27.8
 }
