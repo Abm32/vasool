@@ -72,15 +72,15 @@ def main() -> None:
         ranked = sie.rerank(q, [(cs[i]["id"], matcher.profile(cs[i])) for i in order], matcher.RERANK_INSTRUCTION)
         raw.append(ranked)
         top, second = ranked[0][1], ranked[1][1]
-        full.append(ranked[0][0] if top >= matcher.MIN_SCORE and top - second >= matcher.MIN_MARGIN else None)
+        full.append(ranked[0][0] if top >= matcher.MIN_SCORE and matcher.logit(top) - matcher.logit(second) >= matcher.MIN_MARGIN else None)
     out["methods"]["SIE Qwen3-Embedding-4B + Qwen3-Reranker-4B (Vasool)"] = score(full, golds) | {
         "ms_per_case": round((time.time() - t) * 1000 / len(cases), 1)}
 
     # How the abstain thresholds trade accuracy against wrong picks (reranker scores).
     sweep = []
-    for ms in (0.3, 0.4, 0.5, 0.6, 0.7, 0.8):
-        for mm in (0.0, 0.1, 0.15, 0.25):
-            p = [r[0][0] if r[0][1] >= ms and r[0][1] - r[1][1] >= mm else None for r in raw]
+    for ms in (0.3, 0.5, 0.7, 0.9):
+        for mm in (0.0, 1.0, 2.0, 3.0, 4.0):  # log-odds margin
+            p = [r[0][0] if r[0][1] >= ms and matcher.logit(r[0][1]) - matcher.logit(r[1][1]) >= mm else None for r in raw]
             sweep.append({"min_score": ms, "min_margin": mm} | score(p, golds))
     out["threshold_sweep"] = sweep
     out["thresholds_used"] = {"min_score": matcher.MIN_SCORE, "min_margin": matcher.MIN_MARGIN,
