@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vasool · Infer-a-Thon deck</title>
+<style>
+:root{--desk:#f5f2e9;--paper:#fffdf7;--ink:#202e26;--muted:#58665b;--green:#1f6f4a;--gd:#194c39;--mint:#e7f1e6;--red:#973831;--rule:#d8d8c9;
+--serif:Georgia,"Noto Serif Malayalam","Noto Serif Devanagari",serif;--sans:"Segoe UI","Noto Sans Malayalam","Noto Sans Devanagari",Arial,sans-serif;--mono:Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#1b2a22;font-family:var(--sans);color:var(--ink)}
+.deck{height:100%;display:grid;place-items:center}
+.slide{display:none;width:min(100vw,177.78vh);aspect-ratio:16/9;background:var(--desk);position:relative;overflow:hidden;padding:4.2% 5.5%;font-size:min(1.55vw,2.76vh)}
+.slide.on{display:flex;flex-direction:column}
+h1,h2{font-family:var(--serif);font-weight:500;margin:0 0 .5em;line-height:1.15}
+h1{font-size:3.6em}h2{font-size:2.1em}
+p,li{line-height:1.45;margin:.25em 0}ul{margin:.3em 0;padding-left:1.2em}
+.kicker{color:var(--green);font-weight:700;font-size:.8em;margin-bottom:.6em}
+.cover{background:var(--gd);color:#f3efe2}.cover .kicker{color:#a9d3b8}.cover h1{color:#fff}
+.big{font-size:1.35em;max-width:30em}
+.two{display:grid;grid-template-columns:1fr 1.25fr;gap:4%;align-items:center;flex:1;min-height:0}
+.shot{width:100%;border:1px solid var(--rule);border-radius:6px;box-shadow:0 6px 24px #0002;display:block}
+.lines{display:grid;grid-template-columns:7em 1fr;gap:.55em 1.2em;font-size:1.05em}
+.lines b{color:var(--green)}
+table{border-collapse:collapse;width:100%;font-size:.95em}th,td{text-align:left;padding:.45em .6em;border-bottom:1px solid var(--rule)}
+th{color:var(--muted);font-weight:600;font-size:.85em}tr.us td{background:var(--mint);font-weight:700}
+code{font-family:var(--mono);font-size:.88em;background:var(--paper);border:1px solid var(--rule);padding:.05em .3em;border-radius:3px}
+.tag{display:inline-block;background:var(--mint);color:var(--gd);border-radius:4px;padding:.05em .45em;font-weight:700;font-size:.85em}
+.tag.red{background:#f6e3df;color:var(--red)}
+.foot{position:absolute;bottom:2.6%;left:5.5%;right:5.5%;display:flex;justify-content:space-between;color:var(--muted);font-size:.7em}
+.cover .foot{color:#a9d3b8}
+.flow{display:flex;gap:.6em;align-items:stretch;margin:.8em 0}
+.flow div{flex:1;background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:.6em .7em;font-size:.86em}
+.flow div b{display:block;color:var(--green);margin-bottom:.2em}
+a{color:var(--green)}.cover a{color:#cde8d6}
+.nav{position:fixed;bottom:10px;right:14px;color:#cfd8cf;font:12px var(--sans)}
+</style>
+</head>
+<body>
+<div class="deck">
+
+<section class="slide cover on">
+  <div class="kicker">Infer-a-Thon · Track 1: Agentic Businesses in India</div>
+  <h1>Vasool</h1>
+  <p class="big">A collections agent for Indian distributors. Payments arrive as Hindi voice notes, GPay screenshots and bank lines like <code style="color:var(--ink)">SRI MURUGAN TRDRS</code>. Vasool works out who paid for which bill, books it under the credit rules, and replies in the customer's language.</p>
+  <p style="margin-top:1.4em">Built on Superlinked SIE · <a href="https://github.com/Abm32/vasool">github.com/Abm32/vasool</a></p>
+  <div class="foot"><span>Team Anukriti AI · Abhimanyu R B</span><span>1 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">The problem</div>
+  <h2>Who paid what, for which bill?</h2>
+  <div class="two">
+    <div>
+      <ul>
+        <li>Indian SMEs take <b>73 days</b> on average to get paid, though most invoices carry 0–30 day terms (Recordent, 2026).</li>
+        <li>An estimated <b>₹8.1 lakh crore</b> is stuck in delayed MSME payments (India Today, Apr 2026).</li>
+        <li>At a distributor, the work starts earlier: matching each payment to a shop and a bill. The bank shows a truncated name. The shop sends a Malayalam voice note. The salesman photographs a cash slip. <b>Nobody writes the bill number.</b></li>
+        <li>Today this is done by one clerk with a phone, a bank app, a notebook and Tally.</li>
+      </ul>
+    </div>
+    <img class="shot" src="img/d1.jpg" alt="Bank statement matched row by row">
+  </div>
+  <div class="foot"><span>Vasool</span><span>2 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">The four lines</div>
+  <h2>Workflow · Input · Action · Proof</h2>
+  <div class="lines">
+    <b>Workflow</b><span>An accounts clerk at an FMCG distributor (Malabar Fresh, Kozhikode, 40 shops) matches incoming payments to shops and invoices by hand, chases the rest on WhatsApp, and decides whether a late payer gets more goods on credit.</span>
+    <b>Input</b><span>WhatsApp voice notes, payment screenshots, photos of handwritten slips and text in Malayalam, Hindi, Hinglish and English, plus the bank's UPI/NEFT statement CSV.</span>
+    <b>Action</b><span>Identifies the payer or says it can't. Allocates to invoices by rule and holds or releases orders. Writes a Tally-style receipt voucher (JSON) and a reply in the sender's language. Every reply is guard-checked, and money actions wait for a person.</span>
+    <b>Proof</b><span>On 80 labelled payer references: <b>96.3% right, zero wrong picks</b>. String matching scores 86.3% with 2 wrong picks.</span>
+  </div>
+  <div class="foot"><span>Vasool</span><span>3 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">How it works</div>
+  <h2>SIE perceives and matches. Rules decide. People approve money.</h2>
+  <div class="flow">
+    <div><b>1 · Read</b>Whisper (voice), LightOnOCR (screenshots, slips), bank CSV</div>
+    <div><b>2 · Understand</b>GLiNER2.5-Decide (intent), GLiNER2 (amount, bill no., UTR, promise date)</div>
+    <div><b>3 · Who paid?</b>Qwen3-Embedding shortlist → Qwen3-Reranker decides with confidence, or abstains</div>
+    <div><b>4 · Rules</b>Named bill → exact match → combination → oldest first; ₹50/1% tolerance; 60-day / credit-limit hold</div>
+    <div><b>5 · Reply</b>In the sender's language, checked by Qwen3Guard; voucher JSON; approval queue</div>
+  </div>
+  <p>An OpenAI model plans the tool calls (<code>match_payer</code>, <code>get_account</code>, <code>allocate_payment</code>, <code>check_order_policy</code>, <code>finish</code>) and writes the reply. It never picks the customer or the amount. When it disagrees with the rules, the rules win and the override is logged.</p>
+  <div class="foot"><span>Vasool</span><span>4 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Superlinked SIE: 7 models, every call traced in the UI</div>
+  <h2>How SIE is used</h2>
+  <table>
+    <tr><th>Job</th><th>SIE model</th><th>Code</th></tr>
+    <tr><td>Voice notes, Hindi and Malayalam</td><td><code>openai/whisper-large-v3-turbo</code></td><td><code>SIE.transcribe</code></td></tr>
+    <tr><td>Screenshots, handwritten slips</td><td><code>lightonai/LightOnOCR-3-4B</code></td><td><code>SIE.ocr</code></td></tr>
+    <tr><td>Intent: paid / promise / deduction / order</td><td><code>fastino/GLiNER2.5-Decide</code></td><td><code>SIE.decide</code></td></tr>
+    <tr><td>Typed fields</td><td><code>fastino/gliner2-large-v1</code></td><td><code>SIE.fields</code></td></tr>
+    <tr><td>Customer shortlist</td><td><code>Qwen/Qwen3-Embedding-4B</code></td><td><code>matcher.match</code></td></tr>
+    <tr><td>Payer decision and confidence</td><td><code>Qwen/Qwen3-Reranker-4B</code></td><td><code>matcher.match</code></td></tr>
+    <tr><td>Outbound message guard</td><td><code>Qwen/Qwen3Guard-Gen-4B</code></td><td><code>SIE.guard</code></td></tr>
+  </table>
+  <div class="foot"><span>Vasool</span><span>5 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Demo · Hindi voice note (live run)</div>
+  <h2>Transcribe, match, allocate, promise, reply</h2>
+  <div class="two">
+    <div>
+      <p>Raju: <i>"Sent twelve thousand by GPay this morning; the remaining eight thousand by Saturday."</i></p>
+      <ul>
+        <li>Whisper transcribes the Hindi; Qwen3-Reranker matches Raju General Store at 100%.</li>
+        <li>The rules close bill 0402 (₹8,450) and put ₹3,550 on 0433, oldest first.</li>
+        <li>A promise to pay ₹8,000 by 12 Dec is recorded.</li>
+        <li>The Hindi reply passes Qwen3Guard as <span class="tag">Safe</span>.</li>
+      </ul>
+    </div>
+    <img class="shot" src="img/d2.jpg" alt="Hindi voice note decision">
+  </div>
+  <div class="foot"><span>Vasool</span><span>6 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Demo · when not to act alone</div>
+  <h2>Asks, holds, and waits for a person</h2>
+  <div class="two" style="grid-template-columns:1.1fr 1fr;font-size:.9em">
+    <div>
+      <ul>
+        <li><span class="tag">Ask</span> A GPay screenshot for ₹4,850 matches two open bills, with no bill number. Vasool asks which one.</li>
+        <li><span class="tag red">Hold</span> A Malayalam voice note pays ₹5,000 and orders 30 bags of atta. One bill is 64 days overdue, so the order is held by rule and the reply in Malayalam explains why.</li>
+        <li><span class="tag">Approve</span> A shop short-pays ₹500 for damaged biscuits. The deduction waits in the approval queue, and decisions go to an append-only log.</li>
+        <li><span class="tag">No match</span> Unknown number: Vasool says so and asks who is paying.</li>
+      </ul>
+    </div>
+    <img class="shot" src="img/d4.jpg" alt="Deduction waiting for approval">
+  </div>
+  <div class="foot"><span>Vasool</span><span>7 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Measured</div>
+  <h2>Who-paid accuracy on 80 labelled references</h2>
+  <table>
+    <tr><th>Method</th><th>Accuracy</th><th>Wrong picks</th><th>Correct "no match"</th><th>Time / case</th></tr>
+    <tr><td>String matching (rapidfuzz)</td><td>86.3%</td><td>2</td><td>9/10</td><td>0.2 ms</td></tr>
+    <tr><td>SIE Qwen3-Embedding-4B only</td><td>82.5%</td><td>2</td><td>8/10</td><td>62 ms</td></tr>
+    <tr class="us"><td>SIE embed + Qwen3-Reranker-4B (Vasool)</td><td>96.3%</td><td>0</td><td>10/10</td><td>444 ms</td></tr>
+  </table>
+  <p style="margin-top:1em">The references are bank narrations, UPI handles and WhatsApp names in Latin, Malayalam and Devanagari script; 10 are non-customers. A wrong pick books money to the wrong shop, so Vasool abstains instead (log-odds margin ≥ 3.0).</p>
+  <p style="color:var(--muted);font-size:.85em">Caveat: the data is synthetic and the thresholds were tuned on the same set. Reproduce with <code>python -m eval.run_eval</code>.</p>
+  <div class="foot"><span>Vasool</span><span>8 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Why this, not that</div>
+  <h2>Closest existing product</h2>
+  <div class="two">
+    <div>
+      <p><b>HighRadius Cash Application</b> matches remittances to invoices for SAP/NetSuite-scale AR teams. It assumes the remittance names invoices. It does not take WhatsApp voice notes, handwritten slips or Malayalam chat.</p>
+      <p><b>Tally, Vyapar, Khatabook</b> record what the clerk types and send reminders, but they read and match nothing.</p>
+      <p><b>Vasool</b> is for the distributor whose remittance advice is a voice note. It ends in a Tally-style receipt voucher the clerk already understands.</p>
+    </div>
+    <img class="shot" src="img/json.jpg" alt="Structured output JSON">
+  </div>
+  <div class="foot"><span>Vasool</span><span>9 / 10</span></div>
+</section>
+
+<section class="slide cover">
+  <div class="kicker">Try it</div>
+  <h1 style="font-size:2.8em">Rules beat the model.<br>Money waits for a person.</h1>
+  <p class="big">Code: <a href="https://github.com/Abm32/vasool">github.com/Abm32/vasool</a> (MIT)</p>
+  <p><code style="color:var(--ink)">python scripts/make_data.py && uvicorn vasool.server:app</code>, then open the inbox and press Re-run on any case to watch the SIE calls live.</p>
+  <p style="margin-top:1em;color:#a9d3b8;font-size:.85em">Superlinked has permission to republish this project as an example. Synthetic data only.</p>
+  <div class="foot"><span>Team Anukriti AI</span><span>10 / 10</span></div>
+</section>
+
+</div>
+<div class="nav">← → or click · <span id="n"></span></div>
+<script>
+const s=[...document.querySelectorAll('.slide')];let i=Math.max(0,Math.min(s.length-1,(+location.hash.slice(1)||1)-1));
+function go(k){s[i].classList.remove('on');i=Math.max(0,Math.min(s.length-1,k));s[i].classList.add('on');history.replaceState(null,'','#'+(i+1));document.getElementById('n').textContent=(i+1)+'/'+s.length}
+s.forEach(x=>x.classList.remove("on"));s[i].classList.add("on");go(i);
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))go(i+1);if(['ArrowLeft','PageUp'].includes(e.key))go(i-1)});
+addEventListener('click',e=>{if(e.target.closest('a'))return;go(e.clientX>innerWidth/2?i+1:i-1)});
+</script>
+</body>
+</html>
