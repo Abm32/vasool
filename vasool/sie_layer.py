@@ -29,8 +29,6 @@ MODELS = {
     "translate": "tencent/Hy-MT2-1.8B",
 }
 WAIT_S = 600  # cold Serverless models can take minutes to start
-# SIE Serverless answers an output_schema call that finds nothing with HTTP 500 and this text.
-EMPTY_RESULT = "without a valid conserved billing settlement"
 
 
 @dataclass
@@ -111,17 +109,16 @@ class SIE:
     def fields(self, text: str, schema: dict[str, str]) -> dict[str, str]:
         """GLiNER2 schema extraction. Values not literally present in the text are dropped."""
         sch = {"type": "object", "properties": {k: {"type": "string", "description": v} for k, v in schema.items()}}
-        try:
-            out = self._run(
-                "fields",
-                lambda: self.client.extract(MODELS["fields"], Item(text=text[:1500]), output_schema=sch,
-                                            provision_timeout_s=WAIT_S),
-                lambda r: _clip(str(r.get("data"))),
-            )
-        except Exception as e:  # noqa: BLE001
-            if EMPTY_RESULT in str(e):
-                return {}
-            raise
+        def call():
+            try:
+                return self.client.extract(MODELS["fields"], Item(text=text[:1500]), output_schema=sch,
+                                           provision_timeout_s=WAIT_S)
+            except ServerError:
+                # SIE Serverless answers HTTP 500 when GLiNER2 finds no field (see the SIE cookbook).
+                return {"data": {}, "empty": True}
+
+        out = self._run("fields", call,
+                        lambda r: "no fields found" if r.get("empty") else _clip(str(r.get("data"))))
         data = out.get("data") if isinstance(out.get("data"), dict) else {}
         squash = lambda s: re.sub(r"\s+", " ", s).strip().casefold()  # noqa: E731
         return {k: v for k, v in data.items() if isinstance(v, str) and v and squash(v) in squash(text)}
