@@ -141,6 +141,7 @@ def read_bank_csv(path: Path) -> list[dict]:
 
 def payer_from_narration(n: str) -> str:
     """UPI/CR/634512987123/SRI MURUGAN TRDRS/SBIN/murugan.trd@okaxis/Payment -> 'SRI MURUGAN TRDRS murugan.trd@okaxis'"""
+    n = re.sub(r"MALABAR\s+FRESH(\s+DISTRIBUTORS)?", " ", n, flags=re.I)  # our own name as beneficiary
     parts = [p for p in re.split(r"[/\-]", n) if p.strip()]
     keep = [p for p in parts if not re.fullmatch(r"\s*(UPI|CR|NEFT|IMPS|CHQ|DEP|RTGS|[A-Z]{4}0?\w{6}|\d{6,}|[A-Z]{4})\s*", p)]
     return " ".join(keep).strip() or n
@@ -194,8 +195,12 @@ def run_case(case_dir: Path, emit: Callable[[dict], None] | None = None) -> dict
 def run_message(sie: SIE, msg: dict, ev: list[dict], emit) -> dict:
     text = "\n".join(e["text"] for e in ev if e.get("text"))
     emit({"type": "step", "text": "Classifying intent (GLiNER2.5-Decide) and pulling fields (GLiNER2)"})
-    intent = sie.decide(text, "What is the customer telling the distributor?", INTENTS) if text else {}
-    fields = sie.fields(text, FIELDS) if text else {}
+    intent, fields = {}, {}
+    try:  # helpful signals for the LLM, not required: a failure is logged in the trace and skipped
+        intent = sie.decide(text, "What is the customer telling the distributor?", INTENTS) if text else {}
+        fields = sie.fields(text, FIELDS) if text else {}
+    except Exception as e:  # noqa: BLE001
+        emit({"type": "step", "text": f"SIE extraction skipped: {str(e)[:120]}"})
     known = ledger.by_phone(msg.get("from_phone"))
     sender_lang = next((e["language"] for e in ev if e.get("language") and e["language"] != "en"), None) \
         or (known or {}).get("language") or "en"
@@ -279,7 +284,8 @@ def assemble(sie: SIE, msg: dict, ev, intent, fields, state, final: dict, emit) 
     verdict, cats = sie.guard(final["reply"])
     english = final["reply_english"]
     money = action in ("needs_approval",) or (alloc and alloc.get("short_by")) or (pol and not pol["release"])
-    send = "blocked" if verdict != "Safe" else ("after_approval" if money else "auto")
+    # Unsafe never goes out; Controversial (or an unreadable verdict) waits for a person to read it.
+    send = "blocked" if verdict == "Unsafe" else ("after_approval" if money or verdict != "Safe" else "auto")
 
     cust = ledger.customer(final["customer_id"]) if final.get("customer_id") and action != "no_match" else None
     voucher = None
