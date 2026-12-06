@@ -1,0 +1,10 @@
+sie-sdk>=0.11.6
+openai>=2.0
+fastapi
+uvicorn
+python-multipart
+pillow
+numpy
+rapidfuzz
+python-dotenv
+edge-tts
