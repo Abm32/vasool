@@ -1,0 +1,1582 @@
+{
+ "cases": 80,
+ "customers": 40,
+ "methods": {
+  "String matching (rapidfuzz token_set)": {
+   "accuracy": 0.863,
+   "wrong_pick_rate": 0.025,
+   "abstain_rate": 0.225,
+   "recall_on_real_customers": 0.857,
+   "correct_no_match": "9/10",
+   "ms_per_case": 0.2
+  },
+  "SIE Qwen3-Embedding-4B only": {
+   "accuracy": 0.825,
+   "wrong_pick_rate": 0.025,
+   "abstain_rate": 0.25,
+   "recall_on_real_customers": 0.829,
+   "correct_no_match": "8/10",
+   "ms_per_case": 61.8
+  },
+  "SIE Qwen3-Embedding-4B + Qwen3-Reranker-4B (Vasool)": {
+   "accuracy": 0.963,
+   "wrong_pick_rate": 0.0,
+   "abstain_rate": 0.163,
+   "recall_on_real_customers": 0.957,
+   "correct_no_match": "10/10",
+   "ms_per_case": 444.4
+  }
+ },
+ "per_case": [
+  {
+   "case_id": "E001",
+   "language": "en",
+   "query": "CHQ DEP 360568 SELVAM PANDIAN CLG",
+   "gold": "C027",
+   "fuzzy": "C027",
+   "embed": "C027",
+   "vasool": "C027",
+   "top": [
+    "C027",
+    0.9982230067253113
+   ],
+   "second": [
+    "C021",
+    0.029453687369823456
+   ]
+  },
+  {
+   "case_id": "E002",
+   "language": "en",
+   "query": "RAHMATH HOTEL rahmathstore@oksbi Payment",
+   "gold": "C038",
+   "fuzzy": "C038",
+   "embed": null,
+   "vasool": "C038",
+   "top": [
+    "C038",
+    0.9999195337295532
+   ],
+   "second": [
+    "C004",
+    0.037953320890665054
+   ]
+  },
+  {
+   "case_id": "E003",
+   "language": "en",
+   "query": "SAFA SUPERMKT safa.kot@paytm Payment",
+   "gold": "C020",
+   "fuzzy": "C020",
+   "embed": "C020",
+   "vasool": "C020",
+   "top": [
+    "C020",
+    0.9997159242630005
+   ],
+   "second": [
+    "C009",
+    0.20576883852481842
+   ]
+  },
+  {
+   "case_id": "E004",
+   "language": "en",
+   "query": "PONNUS SUPERMKT ponnusvad@paytm Payment",
+   "gold": "C009",
+   "fuzzy": "C009",
+   "embed": "C009",
+   "vasool": "C009",
+   "top": [
+    "C009",
+    0.9999430179595947
+   ],
+   "second": [
+    "C030",
+    0.1791234016418457
+   ]
+  },
+  {
+   "case_id": "E005",
+   "language": "en",
+   "query": "LAKSHMI PROVSN STR lakshmi_koy@okhdfcbank Payment",
+   "gold": "C014",
+   "fuzzy": "C014",
+   "embed": "C014",
+   "vasool": "C014",
+   "top": [
+    "C014",
+    0.9999397993087769
+   ],
+   "second": [
+    "C026",
+    0.02082793414592743
+   ]
+  },
+  {
+   "case_id": "E006",
+   "language": "en",
+   "query": "THOMAS AND SONS thomas.sul@okaxis Payment",
+   "gold": "C024",
+   "fuzzy": "C024",
+   "embed": "C024",
+   "vasool": "C024",
+   "top": [
+    "C024",
+    0.9999187588691711
+   ],
+   "second": [
+    "C022",
+    0.007190615404397249
+   ]
+  },
+  {
+   "case_id": "E007",
+   "language": "en",
+   "query": "ammutrd@oksbi Payment",
+   "gold": "C031",
+   "fuzzy": null,
+   "embed": "C031",
+   "vasool": "C031",
+   "top": [
+    "C031",
+    0.9997362494468689
+   ],
+   "second": [
+    "C010",
+    0.3482450246810913
+   ]
+  },
+  {
+   "case_id": "E008",
+   "language": "en",
+   "query": "CHQ DEP 184387 JOSEPH MATHEW CLG",
+   "gold": "C011",
+   "fuzzy": "C011",
+   "embed": null,
+   "vasool": "C011",
+   "top": [
+    "C011",
+    0.9941496849060059
+   ],
+   "second": [
+    "C017",
+    0.14110206067562103
+   ]
+  },
+  {
+   "case_id": "E009",
+   "language": "en",
+   "query": "CHQ DEP 374125 THANGAM SUPERMKT CLG",
+   "gold": "C037",
+   "fuzzy": "C037",
+   "embed": null,
+   "vasool": "C037",
+   "top": [
+    "C037",
+    0.9987561702728271
+   ],
+   "second": [
+    "C010",
+    0.07841865718364716
+   ]
+  },
+  {
+   "case_id": "E010",
+   "language": "en",
+   "query": "SREE MURUGAN TRDRS sree.29@ibl Payment",
+   "gold": "C001",
+   "fuzzy": "C001",
+   "embed": "C001",
+   "vasool": "C001",
+   "top": [
+    "C001",
+    0.9998800754547119
+   ],
+   "second": [
+    "C026",
+    0.8890960812568665
+   ]
+  },
+  {
+   "case_id": "E011",
+   "language": "en",
+   "query": "NEFT CR CITY MART",
+   "gold": "C030",
+   "fuzzy": "C030",
+   "embed": "C030",
+   "vasool": "C030",
+   "top": [
+    "C030",
+    0.9983031153678894
+   ],
+   "second": [
+    "C017",
+    0.23565489053726196
+   ]
+  },
+  {
+   "case_id": "E012",
+   "language": "en",
+   "query": "NEFT CR SREE DURGA STRS",
+   "gold": "C026",
+   "fuzzy": "C026",
+   "embed": "C026",
+   "vasool": "C026",
+   "top": [
+    "C026",
+    0.9995023012161255
+   ],
+   "second": [
+    "C031",
+    0.8934738636016846
+   ]
+  },
+  {
+   "case_id": "E013",
+   "language": "en",
+   "query": "THAJ HOTEL thaj47@oksbi Payment",
+   "gold": "C008",
+   "fuzzy": "C008",
+   "embed": null,
+   "vasool": "C008",
+   "top": [
+    "C008",
+    0.999886691570282
+   ],
+   "second": [
+    "C024",
+    0.06358552724123001
+   ]
+  },
+  {
+   "case_id": "E014",
+   "language": "en",
+   "query": "MUSTHAFA zam_49@okhdfcbank Payment",
+   "gold": "C023",
+   "fuzzy": "C023",
+   "embed": "C023",
+   "vasool": "C023",
+   "top": [
+    "C023",
+    0.9998028874397278
+   ],
+   "second": [
+    "C013",
+    0.625034511089325
+   ]
+  },
+  {
+   "case_id": "E015",
+   "language": "en",
+   "query": "RAJU PRASAD raju_store@paytm Payment",
+   "gold": "C005",
+   "fuzzy": "C005",
+   "embed": "C005",
+   "vasool": "C005",
+   "top": [
+    "C005",
+    0.9997469186782837
+   ],
+   "second": [
+    "C019",
+    0.024607254192233086
+   ]
+  },
+  {
+   "case_id": "E016",
+   "language": "en",
+   "query": "RAMESH GUPTA guptatrd@okaxis Payment",
+   "gold": "C015",
+   "fuzzy": "C015",
+   "embed": "C015",
+   "vasool": "C015",
+   "top": [
+    "C015",
+    0.9998860955238342
+   ],
+   "second": [
+    "C022",
+    0.041451435536146164
+   ]
+  },
+  {
+   "case_id": "E017",
+   "language": "en",
+   "query": "NEFT CR FATHIMA BEEVI",
+   "gold": "C004",
+   "fuzzy": "C004",
+   "embed": "C004",
+   "vasool": "C004",
+   "top": [
+    "C004",
+    0.999782383441925
+   ],
+   "second": [
+    "C003",
+    0.9831493496894836
+   ]
+  },
+  {
+   "case_id": "E018",
+   "language": "en",
+   "query": "FATHIMA BAKRY fathimatrd@okaxis Payment",
+   "gold": "C003",
+   "fuzzy": "C003",
+   "embed": null,
+   "vasool": "C003",
+   "top": [
+    "C003",
+    0.9998770952224731
+   ],
+   "second": [
+    "C004",
+    0.9853439927101135
+   ]
+  },
+  {
+   "case_id": "E019",
+   "language": "en",
+   "query": "ANNAPOORNA STRS annapoorna_store@okaxis Payment",
+   "gold": "C021",
+   "fuzzy": "C021",
+   "embed": "C021",
+   "vasool": "C021",
+   "top": [
+    "C021",
+    0.9999203085899353
+   ],
+   "second": [
+    "C031",
+    0.057579949498176575
+   ]
+  },
+  {
+   "case_id": "E020",
+   "language": "en",
+   "query": "SINGH DHABA KERALA singh.ram@ibl Payment",
+   "gold": "C029",
+   "fuzzy": "C029",
+   "embed": "C029",
+   "vasool": "C029",
+   "top": [
+    "C029",
+    0.9998999238014221
+   ],
+   "second": [
+    "C012",
+    0.00804140418767929
+   ]
+  },
+  {
+   "case_id": "E021",
+   "language": "en",
+   "query": "BHARATH BAKRY bharath11@paytm Payment",
+   "gold": "C032",
+   "fuzzy": "C032",
+   "embed": "C032",
+   "vasool": "C032",
+   "top": [
+    "C032",
+    0.9999120235443115
+   ],
+   "second": [
+    "C012",
+    0.059254564344882965
+   ]
+  },
+  {
+   "case_id": "E022",
+   "language": "en",
+   "query": "BISMI STRS bismi.97@okhdfcbank Payment",
+   "gold": "C013",
+   "fuzzy": "C013",
+   "embed": "C013",
+   "vasool": "C013",
+   "top": [
+    "C013",
+    0.9998476505279541
+   ],
+   "second": [
+    "C014",
+    0.05666593089699745
+   ]
+  },
+  {
+   "case_id": "E023",
+   "language": "en",
+   "query": "VIJAYA STRS vijayafer@paytm Payment",
+   "gold": "C039",
+   "fuzzy": "C039",
+   "embed": "C039",
+   "vasool": "C039",
+   "top": [
+    "C039",
+    0.9998679161071777
+   ],
+   "second": [
+    "C021",
+    0.1851712018251419
+   ]
+  },
+  {
+   "case_id": "E024",
+   "language": "en",
+   "query": "NEFT CR PEEKAY AGNCS",
+   "gold": "C034",
+   "fuzzy": "C034",
+   "embed": "C034",
+   "vasool": "C034",
+   "top": [
+    "C034",
+    0.999791145324707
+   ],
+   "second": [
+    "C021",
+    0.07986733317375183
+   ]
+  },
+  {
+   "case_id": "E025",
+   "language": "en",
+   "query": "MURUGAN HOTEL muruganstore@okhdfcbank Payment",
+   "gold": "C002",
+   "fuzzy": "C002",
+   "embed": null,
+   "vasool": "C002",
+   "top": [
+    "C002",
+    0.9998687505722046
+   ],
+   "second": [
+    "C001",
+    0.9188446998596191
+   ]
+  },
+  {
+   "case_id": "E026",
+   "language": "en",
+   "query": "NEFT CR MISHRA KIRANA",
+   "gold": "C033",
+   "fuzzy": "C033",
+   "embed": "C033",
+   "vasool": "C033",
+   "top": [
+    "C033",
+    0.9991288185119629
+   ],
+   "second": [
+    "C012",
+    0.17249353229999542
+   ]
+  },
+  {
+   "case_id": "E027",
+   "language": "en",
+   "query": "NEFT CR GOPALAN",
+   "gold": "C036",
+   "fuzzy": "C036",
+   "embed": null,
+   "vasool": "C036",
+   "top": [
+    "C036",
+    0.9868578314781189
+   ],
+   "second": [
+    "C021",
+    0.6880456805229187
+   ]
+  },
+  {
+   "case_id": "E028",
+   "language": "en",
+   "query": "KRISHNA BAKRY krishna.thr@oksbi Payment",
+   "gold": "C018",
+   "fuzzy": "C018",
+   "embed": "C018",
+   "vasool": "C018",
+   "top": [
+    "C018",
+    0.9998735189437866
+   ],
+   "second": [
+    "C032",
+    0.5544176697731018
+   ]
+  },
+  {
+   "case_id": "E029",
+   "language": "en",
+   "query": "KPM STRS kpmstore@paytm Payment",
+   "gold": "C006",
+   "fuzzy": "C006",
+   "embed": "C006",
+   "vasool": "C006",
+   "top": [
+    "C006",
+    0.999890148639679
+   ],
+   "second": [
+    "C013",
+    0.29224643111228943
+   ]
+  },
+  {
+   "case_id": "E030",
+   "language": "en",
+   "query": "MOHAMMED ALI al_store@paytm Payment",
+   "gold": "C010",
+   "fuzzy": "C010",
+   "embed": "C010",
+   "vasool": "C010",
+   "top": [
+    "C010",
+    0.9990586638450623
+   ],
+   "second": [
+    "C013",
+    0.00994064286351204
+   ]
+  },
+  {
+   "case_id": "E031",
+   "language": "manglish",
+   "query": "P Malappuram - 18500 transfer cheythitund",
+   "gold": "C034",
+   "fuzzy": null,
+   "embed": null,
+   "vasool": null,
+   "top": [
+    "C010",
+    0.8866128921508789
+   ],
+   "second": [
+    "C034",
+    0.765951931476593
+   ]
+  },
+  {
+   "case_id": "E032",
+   "language": "manglish",
+   "query": "bill paisa ittu, bismi store kmgm, 4000",
+   "gold": "C013",
+   "fuzzy": "C013",
+   "embed": "C013",
+   "vasool": "C013",
+   "top": [
+    "C013",
+    0.9996219873428345
+   ],
+   "second": [
+    "C019",
+    0.014204863458871841
+   ]
+  },
+  {
+   "case_id": "E033",
+   "language": "hinglish",
+   "query": "Yadav Tirur Tirur wala, 3500 transfer kar diya",
+   "gold": "C019",
+   "fuzzy": null,
+   "embed": "C019",
+   "vasool": "C019",
+   "top": [
+    "C019",
+    0.9959258437156677
+   ],
+   "second": [
+    "C004",
+    0.36160752177238464
+   ]
+  },
+  {
+   "case_id": "E034",
+   "language": "ml",
+   "query": "ഫാത്തിമ സ്റ്റോഴ്സ് നിന്ന് 12500 രൂപ അയച്ചിട്ടുണ്ട്",
+   "gold": "C004",
+   "fuzzy": "C004",
+   "embed": "C004",
+   "vasool": "C004",
+   "top": [
+    "C004",
+    0.9995588064193726
+   ],
+   "second": [
+    "C003",
+    0.9581310749053955
+   ]
+  },
+  {
+   "case_id": "E035",
+   "language": "manglish",
+   "query": "murugan feroke il ninnu 14500 gpay cheythu",
+   "gold": "C001",
+   "fuzzy": "C001",
+   "embed": "C001",
+   "vasool": null,
+   "top": [
+    "C001",
+    0.996040940284729
+   ],
+   "second": [
+    "C040",
+    0.9771397709846497
+   ]
+  },
+  {
+   "case_id": "E036",
+   "language": "manglish",
+   "query": "zamzam bakers il ninnu 8000 gpay cheythu",
+   "gold": "C023",
+   "fuzzy": "C023",
+   "embed": "C023",
+   "vasool": "C023",
+   "top": [
+    "C023",
+    0.999065101146698
+   ],
+   "second": [
+    "C032",
+    0.15415392816066742
+   ]
+  },
+  {
+   "case_id": "E037",
+   "language": "manglish",
+   "query": "njan Sreejith aanu, Bharath Vadakara ninnu. 20000 ayachittund",
+   "gold": "C032",
+   "fuzzy": "C032",
+   "embed": "C032",
+   "vasool": "C032",
+   "top": [
+    "C032",
+    0.9991554021835327
+   ],
+   "second": [
+    "C021",
+    0.19146758317947388
+   ]
+  },
+  {
+   "case_id": "E038",
+   "language": "ml",
+   "query": "കെ.പി.എൻ ട്രേഡേഴ്സ് നിന്ന് 19500 രൂപ അയച്ചിട്ടുണ്ട്",
+   "gold": "C007",
+   "fuzzy": "C007",
+   "embed": "C007",
+   "vasool": "C007",
+   "top": [
+    "C007",
+    0.9997018575668335
+   ],
+   "second": [
+    "C006",
+    0.8663864135742188
+   ]
+  },
+  {
+   "case_id": "E039",
+   "language": "manglish",
+   "query": "Murali Feroke - 15000 transfer cheythitund",
+   "gold": "C040",
+   "fuzzy": null,
+   "embed": "C040",
+   "vasool": "C040",
+   "top": [
+    "C040",
+    0.9995206594467163
+   ],
+   "second": [
+    "C039",
+    0.9676474332809448
+   ]
+  },
+  {
+   "case_id": "E040",
+   "language": "en",
+   "query": "Jaison from Sea Shell Restaurant, transferred 15500",
+   "gold": "C035",
+   "fuzzy": "C035",
+   "embed": "C035",
+   "vasool": "C035",
+   "top": [
+    "C035",
+    0.9990842342376709
+   ],
+   "second": [
+    "C024",
+    0.014911129139363766
+   ]
+  },
+  {
+   "case_id": "E041",
+   "language": "manglish",
+   "query": "Sree Payyoli il ninnu 9000 gpay cheythu",
+   "gold": "C026",
+   "fuzzy": null,
+   "embed": "C026",
+   "vasool": "C026",
+   "top": [
+    "C026",
+    0.8909301161766052
+   ],
+   "second": [
+    "C036",
+    0.08347713947296143
+   ]
+  },
+  {
+   "case_id": "E042",
+   "language": "en",
+   "query": "payment 15500 done - pandiyan store Palakkad",
+   "gold": "C027",
+   "fuzzy": "C027",
+   "embed": "C027",
+   "vasool": "C027",
+   "top": [
+    "C027",
+    0.9998950362205505
+   ],
+   "second": [
+    "C013",
+    0.04697003588080406
+   ]
+  },
+  {
+   "case_id": "E043",
+   "language": "manglish",
+   "query": "Kunhimoideen Kuttippuram - 8500 transfer cheythitund",
+   "gold": "C006",
+   "fuzzy": "C006",
+   "embed": "C006",
+   "vasool": "C006",
+   "top": [
+    "C006",
+    0.9885136485099792
+   ],
+   "second": [
+    "C022",
+    0.01724795065820217
+   ]
+  },
+  {
+   "case_id": "E044",
+   "language": "manglish",
+   "query": "paragon restaurant il ninnu 5500 gpay cheythu",
+   "gold": "C016",
+   "fuzzy": "C016",
+   "embed": "C016",
+   "vasool": "C016",
+   "top": [
+    "C016",
+    0.9872986674308777
+   ],
+   "second": [
+    "C035",
+    0.025071322917938232
+   ]
+  },
+  {
+   "case_id": "E045",
+   "language": "manglish",
+   "query": "Rahmathulla Kozhikode - 11000 transfer cheythitund",
+   "gold": "C038",
+   "fuzzy": "C038",
+   "embed": null,
+   "vasool": "C038",
+   "top": [
+    "C038",
+    0.9868215322494507
+   ],
+   "second": [
+    "C030",
+    0.23058576881885529
+   ]
+  },
+  {
+   "case_id": "E046",
+   "language": "hi",
+   "query": "शर्मा किराना से 8500 रुपये भेजे हैं",
+   "gold": "C012",
+   "fuzzy": "C012",
+   "embed": "C012",
+   "vasool": "C012",
+   "top": [
+    "C012",
+    0.9997298717498779
+   ],
+   "second": [
+    "C033",
+    0.17924796044826508
+   ]
+  },
+  {
+   "case_id": "E047",
+   "language": "manglish",
+   "query": "njan Faisal aanu, Malabar Mart ninnu. 9000 ayachittund",
+   "gold": "C017",
+   "fuzzy": "C017",
+   "embed": "C017",
+   "vasool": "C017",
+   "top": [
+    "C017",
+    0.9970470666885376
+   ],
+   "second": [
+    "C030",
+    0.17727208137512207
+   ]
+  },
+  {
+   "case_id": "E048",
+   "language": "ml",
+   "query": "പൊന്നൂസ് സൂപ്പർമാർക്കറ്റ് നിന്ന് 4000 രൂപ അയച്ചിട്ടുണ്ട്",
+   "gold": "C009",
+   "fuzzy": "C009",
+   "embed": "C009",
+   "vasool": "C009",
+   "top": [
+    "C009",
+    0.9997472167015076
+   ],
+   "second": [
+    "C021",
+    0.02063349448144436
+   ]
+  },
+  {
+   "case_id": "E049",
+   "language": "en",
+   "query": "Rahul from City Mart, transferred 5500",
+   "gold": "C030",
+   "fuzzy": null,
+   "embed": "C030",
+   "vasool": "C030",
+   "top": [
+    "C030",
+    0.9982118606567383
+   ],
+   "second": [
+    "C017",
+    0.17067936062812805
+   ]
+  },
+  {
+   "case_id": "E050",
+   "language": "manglish",
+   "query": "Noor Tirurangadi il ninnu 10500 gpay cheythu",
+   "gold": "C028",
+   "fuzzy": null,
+   "embed": null,
+   "vasool": "C028",
+   "top": [
+    "C028",
+    0.9991069436073303
+   ],
+   "second": [
+    "C004",
+    0.18608929216861725
+   ]
+  },
+  {
+   "case_id": "E051",
+   "language": "ml",
+   "query": "അൽ അമീൻ ഹൈപ്പർമാർക്കറ്റ് നിന്ന് 4000 രൂപ അയച്ചിട്ടുണ്ട്",
+   "gold": "C010",
+   "fuzzy": "C010",
+   "embed": "C010",
+   "vasool": "C010",
+   "top": [
+    "C010",
+    0.9997649192810059
+   ],
+   "second": [
+    "C013",
+    0.0288518238812685
+   ]
+  },
+  {
+   "case_id": "E052",
+   "language": "hi",
+   "query": "मिश्रा किराना से 15500 रुपये भेजे हैं",
+   "gold": "C033",
+   "fuzzy": "C033",
+   "embed": "C033",
+   "vasool": "C033",
+   "top": [
+    "C033",
+    0.9996421337127686
+   ],
+   "second": [
+    "C026",
+    0.008647880516946316
+   ]
+  },
+  {
+   "case_id": "E053",
+   "language": "manglish",
+   "query": "Sainudheen Kozhikode - 14500 transfer cheythitund",
+   "gold": "C008",
+   "fuzzy": "C008",
+   "embed": null,
+   "vasool": "C008",
+   "top": [
+    "C008",
+    0.988921046257019
+   ],
+   "second": [
+    "C030",
+    0.5127926468849182
+   ]
+  },
+  {
+   "case_id": "E054",
+   "language": "hi",
+   "query": "सिंह ढाबा से 1500 रुपये भेजे हैं",
+   "gold": "C029",
+   "fuzzy": "C029",
+   "embed": "C029",
+   "vasool": "C029",
+   "top": [
+    "C029",
+    0.9997255802154541
+   ],
+   "second": [
+    "C024",
+    0.005524033214896917
+   ]
+  },
+  {
+   "case_id": "E055",
+   "language": "ml",
+   "query": "അന്നപൂർണ്ണ സ്റ്റോഴ്സ് നിന്ന് 13500 രൂപ അയച്ചിട്ടുണ്ട്",
+   "gold": "C021",
+   "fuzzy": "C021",
+   "embed": "C021",
+   "vasool": "C021",
+   "top": [
+    "C021",
+    0.9996431469917297
+   ],
+   "second": [
+    "C019",
+    0.029648607596755028
+   ]
+  },
+  {
+   "case_id": "E056",
+   "language": "manglish",
+   "query": "bill paisa ittu, Murugan Hotel, 14500",
+   "gold": "C002",
+   "fuzzy": "C001",
+   "embed": null,
+   "vasool": "C002",
+   "top": [
+    "C002",
+    0.9976633787155151
+   ],
+   "second": [
+    "C001",
+    0.7984994053840637
+   ]
+  },
+  {
+   "case_id": "E057",
+   "language": "manglish",
+   "query": "New India Bakery il ninnu 19500 gpay cheythu",
+   "gold": "C011",
+   "fuzzy": "C011",
+   "embed": "C011",
+   "vasool": "C011",
+   "top": [
+    "C011",
+    0.9966633319854736
+   ],
+   "second": [
+    "C032",
+    0.6501211524009705
+   ]
+  },
+  {
+   "case_id": "E058",
+   "language": "manglish",
+   "query": "Vijayan Feroke - 4500 transfer cheythitund",
+   "gold": "C039",
+   "fuzzy": "C039",
+   "embed": "C039",
+   "vasool": "C039",
+   "top": [
+    "C039",
+    0.9994707703590393
+   ],
+   "second": [
+    "C040",
+    0.9426183104515076
+   ]
+  },
+  {
+   "case_id": "E059",
+   "language": "hinglish",
+   "query": "bhai gupta trading co se 4000 bheja hai",
+   "gold": "C015",
+   "fuzzy": "C015",
+   "embed": "C015",
+   "vasool": "C015",
+   "top": [
+    "C015",
+    0.9966796040534973
+   ],
+   "second": [
+    "C012",
+    0.030422594398260117
+   ]
+  },
+  {
+   "case_id": "E060",
+   "language": "ml",
+   "query": "കൃഷ്ണ ബേക്കറി നിന്ന് 6000 രൂപ അയച്ചിട്ടുണ്ട്",
+   "gold": "C018",
+   "fuzzy": "C018",
+   "embed": "C018",
+   "vasool": "C018",
+   "top": [
+    "C018",
+    0.9995168447494507
+   ],
+   "second": [
+    "C003",
+    0.046177469193935394
+   ]
+  },
+  {
+   "case_id": "E061",
+   "language": "en",
+   "query": "FATHIMA STRS x@oksbi Payment",
+   "gold": "C004",
+   "fuzzy": "C004",
+   "embed": "C004",
+   "vasool": "C004",
+   "top": [
+    "C004",
+    0.9996123909950256
+   ],
+   "second": [
+    "C003",
+    0.9806175231933594
+   ]
+  },
+  {
+   "case_id": "E062",
+   "language": "manglish",
+   "query": "fathima bakery kondotty ninnu rasheed, 4850 ayachu",
+   "gold": "C003",
+   "fuzzy": "C003",
+   "embed": "C003",
+   "vasool": "C003",
+   "top": [
+    "C003",
+    0.9997119307518005
+   ],
+   "second": [
+    "C023",
+    0.9564454555511475
+   ]
+  },
+  {
+   "case_id": "E063",
+   "language": "en",
+   "query": "NEFT CR K P N TRADERS",
+   "gold": "C007",
+   "fuzzy": "C007",
+   "embed": "C007",
+   "vasool": "C007",
+   "top": [
+    "C007",
+    0.9994184970855713
+   ],
+   "second": [
+    "C022",
+    0.6846895217895508
+   ]
+  },
+  {
+   "case_id": "E064",
+   "language": "en",
+   "query": "KPM kuttippuram here, paid 13760",
+   "gold": "C006",
+   "fuzzy": "C006",
+   "embed": "C006",
+   "vasool": "C006",
+   "top": [
+    "C006",
+    0.9992807507514954
+   ],
+   "second": [
+    "C012",
+    0.197526216506958
+   ]
+  },
+  {
+   "case_id": "E065",
+   "language": "manglish",
+   "query": "murugan hotel kannur, rajan aanu, 6000 ittu",
+   "gold": "C002",
+   "fuzzy": "C002",
+   "embed": "C002",
+   "vasool": "C002",
+   "top": [
+    "C002",
+    0.9989030957221985
+   ],
+   "second": [
+    "C001",
+    0.04386032372713089
+   ]
+  },
+  {
+   "case_id": "E066",
+   "language": "en",
+   "query": "MURUGAN K murugan@okaxis bill",
+   "gold": "C001",
+   "fuzzy": "C001",
+   "embed": "C001",
+   "vasool": null,
+   "top": [
+    "C001",
+    0.9973661303520203
+   ],
+   "second": [
+    "C002",
+    0.9533184766769409
+   ]
+  },
+  {
+   "case_id": "E067",
+   "language": "en",
+   "query": "This is Shaji, Ponnus Vadakara. Sent 5000.",
+   "gold": "C009",
+   "fuzzy": null,
+   "embed": "C009",
+   "vasool": "C009",
+   "top": [
+    "C009",
+    0.9996897578239441
+   ],
+   "second": [
+    "C012",
+    0.11930990219116211
+   ]
+  },
+  {
+   "case_id": "E068",
+   "language": "en",
+   "query": "RAJU PRASAD rajuprasad@ybl Payment",
+   "gold": "C005",
+   "fuzzy": "C005",
+   "embed": "C005",
+   "vasool": "C005",
+   "top": [
+    "C005",
+    0.9995887875556946
+   ],
+   "second": [
+    "C026",
+    0.06701071560382843
+   ]
+  },
+  {
+   "case_id": "E069",
+   "language": "hinglish",
+   "query": "Harpreet bol raha, dhaba ka 4000 bheja",
+   "gold": "C029",
+   "fuzzy": null,
+   "embed": "C029",
+   "vasool": "C029",
+   "top": [
+    "C029",
+    0.9983335733413696
+   ],
+   "second": [
+    "C012",
+    0.0029471612069755793
+   ]
+  },
+  {
+   "case_id": "E070",
+   "language": "en",
+   "query": "Taj hotel calicut cash 7500 given to Sajeer",
+   "gold": "C008",
+   "fuzzy": "C008",
+   "embed": "C008",
+   "vasool": "C008",
+   "top": [
+    "C008",
+    0.9995545744895935
+   ],
+   "second": [
+    "C029",
+    0.03900683671236038
+   ]
+  },
+  {
+   "case_id": "E071",
+   "language": "en",
+   "query": "SHIBU K shibuk1987@oksbi sent",
+   "gold": null,
+   "fuzzy": null,
+   "embed": null,
+   "vasool": null,
+   "top": [
+    "C014",
+    0.040085919201374054
+   ],
+   "second": [
+    "C022",
+    0.03095458261668682
+   ]
+  },
+  {
+   "case_id": "E072",
+   "language": "en",
+   "query": "ANEESH T aneesh.t@ybl Payment",
+   "gold": null,
+   "fuzzy": null,
+   "embed": null,
+   "vasool": null,
+   "top": [
+    "C022",
+    0.09060025215148926
+   ],
+   "second": [
+    "C010",
+    0.0611681193113327
+   ]
+  },
+  {
+   "case_id": "E073",
+   "language": "en",
+   "query": "sent 3200 for last week order pls check",
+   "gold": null,
+   "fuzzy": null,
+   "embed": null,
+   "vasool": null,
+   "top": [
+    "C012",
+    0.6773906350135803
+   ],
+   "second": [
+    "C022",
+    0.6287734508514404
+   ]
+  },
+  {
+   "case_id": "E074",
+   "language": "manglish",
+   "query": "Suhail aanu, Nadapuram Fresh Mart, 2500 ayachu",
+   "gold": null,
+   "fuzzy": null,
+   "embed": null,
+   "vasool": null,
+   "top": [
+    "C030",
+    0.28537192940711975
+   ],
+   "second": [
+    "C017",
+    0.07787877321243286
+   ]
+  },
+  {
+   "case_id": "E075",
+   "language": "en",
+   "query": "NEFT CR ROYAL CATERERS",
+   "gold": null,
+   "fuzzy": null,
+   "embed": null,
+   "vasool": null,
+   "top": [
+    "C029",
+    0.2488422840833664
+   ],
+   "second": [
+    "C024",
+    0.0974639356136322
+   ]
+  },
+  {
+   "case_id": "E076",
+   "language": "hinglish",
+   "query": "Verma ji ka 6000 bhej diya hai",
+   "gold": null,
+   "fuzzy": null,
+   "embed": null,
+   "vasool": null,
+   "top": [
+    "C012",
+    0.07361766695976257
+   ],
+   "second": [
+    "C021",
+    0.05824093520641327
+   ]
+  },
+  {
+   "case_id": "E077",
+   "language": "en",
+   "query": "CHQ DEP 552019 SUNRISE BAKERS CLG",
+   "gold": null,
+   "fuzzy": null,
+   "embed": null,
+   "vasool": null,
+   "top": [
+    "C023",
+    0.2559399902820587
+   ],
+   "second": [
+    "C011",
+    0.19747090339660645
+   ]
+  },
+  {
+   "case_id": "E078",
+   "language": "ml",
+   "query": "അനുഗ്രഹ സ്റ്റോഴ്സ് നിന്ന് 3000 അയച്ചു",
+   "gold": null,
+   "fuzzy": "C039",
+   "embed": null,
+   "vasool": null,
+   "top": [
+    "C021",
+    0.05391350015997887
+   ],
+   "second": [
+    "C024",
+    0.030975932255387306
+   ]
+  },
+  {
+   "case_id": "E079",
+   "language": "en",
+   "query": "MURUGESAN S murugesan@paytm Payment",
+   "gold": null,
+   "fuzzy": null,
+   "embed": "C001",
+   "vasool": null,
+   "top": [
+    "C001",
+    0.9909818172454834
+   ],
+   "second": [
+    "C040",
+    0.8532962203025818
+   ]
+  },
+  {
+   "case_id": "E080",
+   "language": "en",
+   "query": "Paid 1800, Kumar Bakery Kannur",
+   "gold": null,
+   "fuzzy": null,
+   "embed": "C022",
+   "vasool": null,
+   "top": [
+    "C032",
+    0.0883307084441185
+   ],
+   "second": [
+    "C018",
+    0.05531981959939003
+   ]
+  }
+ ],
+ "threshold_sweep": [
+  {
+   "min_score": 0.3,
+   "min_margin": 0.0,
+   "accuracy": 0.963,
+   "wrong_pick_rate": 0.037,
+   "abstain_rate": 0.1,
+   "recall_on_real_customers": 0.986,
+   "correct_no_match": "8/10"
+  },
+  {
+   "min_score": 0.3,
+   "min_margin": 1.0,
+   "accuracy": 0.975,
+   "wrong_pick_rate": 0.013,
+   "abstain_rate": 0.125,
+   "recall_on_real_customers": 0.986,
+   "correct_no_match": "9/10"
+  },
+  {
+   "min_score": 0.3,
+   "min_margin": 2.0,
+   "accuracy": 0.963,
+   "wrong_pick_rate": 0.013,
+   "abstain_rate": 0.138,
+   "recall_on_real_customers": 0.971,
+   "correct_no_match": "9/10"
+  },
+  {
+   "min_score": 0.3,
+   "min_margin": 3.0,
+   "accuracy": 0.963,
+   "wrong_pick_rate": 0.0,
+   "abstain_rate": 0.163,
+   "recall_on_real_customers": 0.957,
+   "correct_no_match": "10/10"
+  },
+  {
+   "min_score": 0.3,
+   "min_margin": 4.0,
+   "accuracy": 0.938,
+   "wrong_pick_rate": 0.0,
+   "abstain_rate": 0.188,
+   "recall_on_real_customers": 0.929,
+   "correct_no_match": "10/10"
+  },
+  {
+   "min_score": 0.5,
+   "min_margin": 0.0,
+   "accuracy": 0.963,
+   "wrong_pick_rate": 0.037,
+   "abstain_rate": 0.1,
+   "recall_on_real_customers": 0.986,
+   "correct_no_match": "8/10"
+  },
+  {
+   "min_score": 0.5,
+   "min_margin": 1.0,
+   "accuracy": 0.975,
+   "wrong_pick_rate": 0.013,
+   "abstain_rate": 0.125,
+   "recall_on_real_customers": 0.986,
+   "correct_no_match": "9/10"
+  },
+  {
+   "min_score": 0.5,
+   "min_margin": 2.0,
+   "accuracy": 0.963,
+   "wrong_pick_rate": 0.013,
+   "abstain_rate": 0.138,
+   "recall_on_real_customers": 0.971,
+   "correct_no_match": "9/10"
+  },
+  {
+   "min_score": 0.5,
+   "min_margin": 3.0,
+   "accuracy": 0.963,
+   "wrong_pick_rate": 0.0,
+   "abstain_rate": 0.163,
+   "recall_on_real_customers": 0.957,
+   "correct_no_match": "10/10"
+  },
+  {
+   "min_score": 0.5,
+   "min_margin": 4.0,
+   "accuracy": 0.938,
+   "wrong_pick_rate": 0.0,
+   "abstain_rate": 0.188,
+   "recall_on_real_customers": 0.929,
+   "correct_no_match": "10/10"
+  },
+  {
+   "min_score": 0.7,
+   "min_margin": 0.0,
+   "accuracy": 0.975,
+   "wrong_pick_rate": 0.025,
+   "abstain_rate": 0.113,
+   "recall_on_real_customers": 0.986,
+   "correct_no_match": "9/10"
+  },
+  {
+   "min_score": 0.7,
+   "min_margin": 1.0,
+   "accuracy": 0.975,
+   "wrong_pick_rate": 0.013,
+   "abstain_rate": 0.125,
+   "recall_on_real_customers": 0.986,
+   "correct_no_match": "9/10"
+  },
+  {
+   "min_score": 0.7,
+   "min_margin": 2.0,
+   "accuracy": 0.963,
+   "wrong_pick_rate": 0.013,
+   "abstain_rate": 0.138,
+   "recall_on_real_customers": 0.971,
+   "correct_no_match": "9/10"
+  },
+  {
+   "min_score": 0.7,
+   "min_margin": 3.0,
+   "accuracy": 0.963,
+   "wrong_pick_rate": 0.0,
+   "abstain_rate": 0.163,
+   "recall_on_real_customers": 0.957,
+   "correct_no_match": "10/10"
+  },
+  {
+   "min_score": 0.7,
+   "min_margin": 4.0,
+   "accuracy": 0.938,
+   "wrong_pick_rate": 0.0,
+   "abstain_rate": 0.188,
+   "recall_on_real_customers": 0.929,
+   "correct_no_match": "10/10"
+  },
+  {
+   "min_score": 0.9,
+   "min_margin": 0.0,
+   "accuracy": 0.963,
+   "wrong_pick_rate": 0.013,
+   "abstain_rate": 0.138,
+   "recall_on_real_customers": 0.971,
+   "correct_no_match": "9/10"
+  },
+  {
+   "min_score": 0.9,
+   "min_margin": 1.0,
+   "accuracy": 0.963,
+   "wrong_pick_rate": 0.013,
+   "abstain_rate": 0.138,
+   "recall_on_real_customers": 0.971,
+   "correct_no_match": "9/10"
+  },
+  {
+   "min_score": 0.9,
+   "min_margin": 2.0,
+   "accuracy": 0.95,
+   "wrong_pick_rate": 0.013,
+   "abstain_rate": 0.15,
+   "recall_on_real_customers": 0.957,
+   "correct_no_match": "9/10"
+  },
+  {
+   "min_score": 0.9,
+   "min_margin": 3.0,
+   "accuracy": 0.95,
+   "wrong_pick_rate": 0.0,
+   "abstain_rate": 0.175,
+   "recall_on_real_customers": 0.943,
+   "correct_no_match": "10/10"
+  },
+  {
+   "min_score": 0.9,
+   "min_margin": 4.0,
+   "accuracy": 0.925,
+   "wrong_pick_rate": 0.0,
+   "abstain_rate": 0.2,
+   "recall_on_real_customers": 0.914,
+   "correct_no_match": "10/10"
+  }
+ ],
+ "thresholds_used": {
+  "min_score": 0.5,
+  "min_margin": 3.0,
+  "fuzzy_min": 0.8,
+  "embed_min": 0.55,
+  "embed_margin": 0.03
+ },
+ "sie_calls": 81
+}
