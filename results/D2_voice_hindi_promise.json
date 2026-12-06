@@ -17,34 +17,34 @@
   "payment_proof": 0.17765451181827674,
   "deduction_or_dispute": 0.1497462630175644,
   "new_order": 0.1202070556195849,
-  "promise_to_pay": 0.1019188243649563
+  "promise_to_pay": 0.10191882436495632
  },
  "fields": {},
  "payer_match": {
   "status": "matched",
   "customer_id": "C005",
-  "confidence": 0.9994,
-  "margin": 7.6,
+  "confidence": 0.9995,
+  "margin": 8.52,
   "candidates": [
    {
     "customer_id": "C005",
     "name": "Raju General Store",
-    "score": 0.999
+    "score": 1.0
    },
    {
     "customer_id": "C033",
     "name": "Mishra Kirana",
-    "score": 0.477
-   },
-   {
-    "customer_id": "C003",
-    "name": "Fathima Bakery",
-    "score": 0.077
+    "score": 0.303
    },
    {
     "customer_id": "C030",
     "name": "City Mart",
-    "score": 0.035
+    "score": 0.018
+   },
+   {
+    "customer_id": "C021",
+    "name": "Annapoorna Stores",
+    "score": 0.003
    }
   ],
   "phone_match": "C005",
@@ -102,9 +102,8 @@
  "decision": {
   "action": "auto_allocate",
   "reasons": [
-   "The payer name and location match the registered customer C005.",
-   "No bill was specified. Oldest-first allocation closes MFD/26-27/0402 with ₹8,450 and applies ₹3,550 to MFD/26-27/0433, leaving ₹8,000 due.",
-   "The sender promised the remaining ₹8,000 by Saturday, 12 December 2026."
+   "Payer name and registered phone both match C005.",
+   "No bill was named. Oldest-first allocation clears bill MFD/26-27/0402 with ₹8,450 and applies ₹3,550 to MFD/26-27/0433, leaving ₹8,000 outstanding."
   ],
   "promise_to_pay": {
    "amount": 8000,
@@ -138,8 +137,8 @@
  "reply": {
   "to": "+91 9232931336",
   "language": "hi",
-  "text": "धन्यवाद, राजू जी! जीपे से भेजे गए ₹12,000 आपके खाते में दर्ज कर लिए हैं। इसमें से ₹8,450 से बिल MFD/26-27/0402 पूरा चुक गया है। बाकी ₹3,550 बिल MFD/26-27/0433 में दर्ज किए हैं। इस बिल के बचे ₹8,000 आप शनिवार, 12 दिसंबर तक देंगे, यह भी नोट कर लिया है।",
-  "english": "Thank you, Raju! We’ve recorded the ₹12,000 you sent via GPay in your account. Of that, ₹8,450 settled bill MFD/26-27/0402 in full. The other ₹3,550 was applied to bill MFD/26-27/0433. We’ve also noted that you’ll pay the ₹8,000 remaining on that bill by Saturday, 12 December.",
+  "text": "धन्यवाद, राजू जी। गूगल पे से भेजे आपके ₹12,000 खाते में दर्ज कर दिए हैं। बिल MFD/26-27/0402 के ₹8,450 पूरे चुक गए हैं और ₹3,550 बिल MFD/26-27/0433 में दर्ज हुए हैं। इसी बिल पर ₹8,000 बाकी हैं। शनिवार, 12 दिसंबर तक इन्हें चुकाने की आपकी बात नोट कर ली है।",
+  "english": "Thank you, Raju. We’ve recorded the ₹12,000 you sent by Google Pay. Bill MFD/26-27/0402 is fully paid at ₹8,450, and ₹3,550 has been applied to bill MFD/26-27/0433. That bill has ₹8,000 remaining. We’ve noted your commitment to pay it by Saturday, 12 December.",
   "question": null,
   "guard": {
    "model": "Qwen/Qwen3Guard-Gen-4B",
@@ -156,50 +155,50 @@
   }
  ],
  "llm": "gpt-6.2-astra",
- "generated_at": "2026-12-07T01:15:46",
+ "generated_at": "2026-12-07T01:44:03",
  "sie_calls": [
   {
    "op": "transcribe",
    "model": "openai/whisper-large-v3-turbo",
-   "ms": 3677,
+   "ms": 3519,
    "ok": true,
    "summary": "नमस्ते भाईया, राजु जेनरल स्टोर कोंडो टी से बोल रहा हूं। आज सुबाह जीपे से बारा हजार रुपए भेजे हैं। बाकी आठ हजार शनिवार तक दे दूंगा।"
   },
   {
    "op": "decide",
    "model": "fastino/GLiNER2.5-Decide",
-   "ms": 368,
+   "ms": 513,
    "ok": true,
-   "summary": "{'payment_proof': 0.17765451181827674, 'promise_to_pay': 0.1019188243649563, 'deduction_or_dispute': 0.1497462630175644, 'new_order': 0.120…"
+   "summary": "{'payment_proof': 0.17765451181827674, 'promise_to_pay': 0.10191882436495632, 'deduction_or_dispute': 0.1497462630175644, 'new_order': 0.12…"
   },
   {
    "op": "fields",
    "model": "fastino/gliner2-large-v1",
-   "ms": 476,
+   "ms": 440,
    "ok": true,
    "summary": "None"
   },
   {
    "op": "embed",
    "model": "Qwen/Qwen3-Embedding-4B",
-   "ms": 383,
+   "ms": 959,
    "ok": true,
    "summary": "1 vectors"
   },
   {
    "op": "rerank",
    "model": "Qwen/Qwen3-Reranker-4B",
-   "ms": 389,
+   "ms": 411,
    "ok": true,
-   "summary": "C005=1.00, C033=0.48, C003=0.08"
+   "summary": "C005=1.00, C033=0.30, C030=0.02"
   },
   {
    "op": "guard",
    "model": "Qwen/Qwen3Guard-Gen-4B",
-   "ms": 1133,
+   "ms": 1085,
    "ok": true,
    "summary": "Safety: Safe Categories: None"
   }
  ],
- "seconds": 24.3
+ "seconds": 28.7
 }
